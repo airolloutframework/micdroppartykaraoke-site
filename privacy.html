@@ -30,22 +30,26 @@
 
     <h2>3. YouTube API Services &amp; Third-Party Content</h2>
     <p>The app uses <strong>YouTube API Services</strong> and the official YouTube IFrame Player to search for and play karaoke videos. By using search and playback you agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. YouTube and Google may use cookies or similar technologies and collect information about your use of embedded videos, as described in their policies. MicDrop Party Karaoke does not download, store, or cache YouTube audio or video streams.</p>
-    <p><strong>In-app search:</strong> when you search for a song inside the app, the words you type are sent to our search server, which runs on Cloudflare and asks YouTube on the app's behalf. To stay within YouTube's daily limits, the search words and the list of matching videos are kept in a shared cache for up to 30 days. The app does not send a name, account, or device identifier with a search. Cloudflare receives your IP address to deliver the request, and our server uses it only to count new searches per internet connection per minute (people on the same Wi-Fi share that limit). We do not save IP addresses or keep logs of searches. Cloudflare's own handling of this data is described in the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.</p>
+    <p><strong>In-app search:</strong> when you search for a song inside the app, the words you type are sent to our search server, which runs on Cloudflare and asks YouTube on the app's behalf. To stay within YouTube's daily limits, the search words and the list of matching videos are kept in a shared cache for up to 30 days. The same applies to searches on the Party Room join page. The app does not send a name, account, or device identifier with a search. Cloudflare receives your IP address to deliver the request, and our server uses it only to count new searches per internet connection per minute (people on the same Wi-Fi share that limit). We do not save IP addresses or keep logs of searches. Cloudflare's own handling of this data is described in the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.</p>
 
-    <h2>4. Party Rooms &amp; Real-Time Sync (when available)</h2>
-    <p>When you host or join a live <strong>Party Room</strong> with a temporary room code, song requests, display nicknames, and crowd reactions are relayed in real time to participants in that session through our service provider, Supabase. They are not kept as permanent user profiles.</p>
+    <h2>4. Party Rooms</h2>
+    <p>A host can open a <strong>Party Room</strong> with a temporary four-letter code. Guests join from the app, or from the join page at micdroppartykaraoke.com/join without installing anything. No account is needed.</p>
+    <p><strong>What is shared in a room:</strong> the nickname each guest types, the songs they request (title, artist and YouTube video ID), Showdown votes, emoji reactions, a random session ID, and a public key the device makes for that room so messages can be checked as genuine. The host's phone sends everyone in the room the Up Next list (singer nicknames and song titles).</p>
+    <p><strong>How it travels:</strong> these messages are relayed live through our service provider, Supabase, in its Canada (Central) region. We do not store them in a database and keep no room history; when the room ends, the relay stops. Supabase receives each device's IP address to make the connection, as described in the <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>.</p>
+    <p><strong>What stays on devices:</strong> songs that guests request are added to the host's Up Next and saved on the host's device, like any song the host adds. The join page remembers the nickname you typed in your browser so you don't have to type it again; clear your browser's site data to remove it. The join page itself is served by our web host, Netlify, which receives your IP address to deliver the page.</p>
+    <p>The host can remove a guest or lock a room at any time.</p>
 
     <h2>5. In-App Purchases</h2>
     <p>The optional one-time <strong>MicDrop Pro Host</strong> upgrade is processed by the Apple App Store or Google Play, with RevenueCat used to verify purchase receipts. We never receive or store your payment card or billing details.</p>
 
     <h2>6. Device Permissions</h2>
     <ul>
-      <li><strong>Camera (optional):</strong> Used only if you scan a Party Room QR code. No photos or video are recorded or uploaded.</li>
-      <li><strong>Network access:</strong> Used to play YouTube videos, search karaoke tracks, and sync optional Party Rooms.</li>
+      <li><strong>Camera:</strong> Not used. MicDrop Party Karaoke does not ask for camera access. Guests scan a Party Room QR code with their phone's own camera app, which opens the join page.</li>
+      <li><strong>Network access:</strong> Used to play YouTube videos, search karaoke tracks, and run optional Party Rooms.</li>
     </ul>
 
     <h2>7. Children's Privacy</h2>
-    <p>MicDrop Party Karaoke does not knowingly collect personal information from children under 13. Singer nicknames remain on the host device.</p>
+    <p>MicDrop Party Karaoke does not knowingly collect personal information from children under 13. Singer nicknames are saved only on the host's device; in a Party Room, guest nicknames are also relayed live to the others in that room, as described above, and are not stored by us.</p>
 
     <h2>8. Contact Us</h2>
     <p>Questions about this policy? Email <a href="mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Privacy">support@micdroppartykaraoke.com</a>.</p>
