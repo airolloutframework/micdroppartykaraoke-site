@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MicDrop Party Karaoke player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hidden}
+#player,iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+</style>
+</head>
+<body>
+<div id="player"></div>
+<script>
+/* MicDrop Party Karaoke hosted player, protocol v1 (see docs/player-page-spec.md in the app repo).
+   Runs the official YouTube IFrame Player API on a real https origin and talks to the app with postMessage.
+   Backward compatible: shipped apps keep using v1. A breaking change needs a new "v" or a new file. */
+(function () {
+  'use strict';
+  var NS = 'mpk.player';
+  var VERSION = 1;
+  var PAGE_VERSION = '1.0.0';
+  var ALLOWED_ORIGINS = [
+    'capacitor://localhost',
+    'https://localhost',
+    'http://localhost:5173',
+    'http://localhost:4173'
+  ];
+  var STATE_NAMES = { '-1': 'unstarted', '0': 'ended', '1': 'playing', '2': 'paused', '3': 'buffering', '5': 'cued' };
+
+  // Opened directly in a browser: do nothing.
+  if (window.parent === window) { return; }
+
+  var parentOrigin = null;
+  var helloSeen = false;
+  var apiReady = false;
+  var apiFailed = false;
+  var player = null;
+  var playerReady = false;
+  var pendingLoad = null;   // newest load received before the API was ready
+  var queued = [];          // commands received before the player was ready
+  var currentLoadId = null;
+  var currentVideoId = null;
+  var progressTimer = null;
+
+  function send(msg) {
+    if (!parentOrigin) { return; }
+    msg.ns = NS;
+    msg.v = VERSION;
+    window.parent.postMessage(msg, parentOrigin);
+  }
+
+  function sendError(kind, code, loadId, videoId) {
+    send({ type: 'error', loadId: loadId == null ? null : loadId, videoId: videoId || null, kind: kind, code: code == null ? null : code });
+  }
+
+  function isFiniteNonNeg(n) { return typeof n === 'number' && isFinite(n) && n >= 0; }
+
+  function safeTime() { try { var t = player.getCurrentTime(); return isFinite(t) ? t : 0; } catch (e) { return 0; } }
+  function safeDuration() { try { var d = player.getDuration(); return isFinite(d) ? d : 0; } catch (e) { return 0; } }
+
+  // True when the player's current video matches the last one the app asked for.
+  // Guards against a late event from the previous song reaching the app with the new loadId.
+  function isCurrentVideo() {
+    try {
+      var data = player.getVideoData && player.getVideoData();
+      if (data && data.video_id && currentVideoId) { return data.video_id === currentVideoId; }
+    } catch (e) { /* ignore */ }
+    return true;
+  }
+
+  function stopProgress() { if (progressTimer) { clearInterval(progressTimer); progressTimer = null; } }
+  function startProgress() {
+    if (progressTimer) { return; }
+    progressTimer = setInterval(function () {
+      if (!player || !playerReady) { return; }
+      send({ type: 'progress', loadId: currentLoadId, currentTime: safeTime(), duration: safeDuration() });
+    }, 1000);
+  }
+
+  function sendState(name) {
+    send({ type: 'state', loadId: currentLoadId, videoId: currentVideoId, state: name, currentTime: safeTime(), duration: safeDuration() });
+  }
+
+  function maybeReady() {
+    if (!helloSeen) { return; }
+    if (apiReady) { send({ type: 'ready', pageVersion: PAGE_VERSION }); }
+    else if (apiFailed) { sendError('api-load-failed', null, null, null); }
+  }
+
+  function onStateChange(e) {
+    var name = STATE_NAMES[String(e.data)];
+    if (!name) { return; }
+    if (!isCurrentVideo()) { return; }
+    if (name === 'playing') { startProgress(); } else { stopProgress(); }
+    sendState(name);
+  }
+
+  function onError(e) {
+    var code = e.data;
+    var kind;
+    if (code === 2) { kind = 'invalid-id'; }
+    else if (code === 5) { kind = 'html5'; }
+    else if (code === 100) { kind = 'not-found'; }
+    else if (code === 101 || code === 150) { kind = 'embed-blocked'; }
+    else if (code === 153) { kind = 'no-referrer'; }
+    else { kind = 'unknown'; }
+    stopProgress();
+    sendError(kind, code, currentLoadId, currentVideoId);
+  }
+
+  function onAutoplayBlocked() { send({ type: 'autoplay-blocked', loadId: currentLoadId }); }
+
+  function onPlayerReady() {
+    playerReady = true;
+    var jobs = queued; queued = [];
+    for (var i = 0; i < jobs.length; i++) { try { jobs[i](); } catch (e) { /* ignore */ } }
+  }
+
+  function doLoad(cmd) {
+    currentLoadId = cmd.loadId;
+    currentVideoId = cmd.videoId;
+    stopProgress();
+    var start = typeof cmd.startSeconds === 'number' ? cmd.startSeconds : 0;
+    if (!player) {
+      // The YouTube player is created on the first load, with that videoId.
+      var vars = {
+        autoplay: cmd.autoplay ? 1 : 0,
+        controls: 1,
+        playsinline: 1,
+        rel: 0,
+        fs: 1,
+        enablejsapi: 1,
+        origin: location.origin
+      };
+      if (start > 0) { vars.start = Math.floor(start); }
+      player = new YT.Player('player', {
+        width: '100%',
+        height: '100%',
+        videoId: cmd.videoId,
+        playerVars: vars,
+        events: {
+          onReady: onPlayerReady,
+          onStateChange: onStateChange,
+          onError: onError,
+          onAutoplayBlocked: onAutoplayBlocked
+        }
+      });
+      return;
+    }
+    var args = { videoId: cmd.videoId, startSeconds: start };
+    if (cmd.autoplay) { player.loadVideoById(args); } else { player.cueVideoById(args); }
+  }
+
+  function whenPlayerReady(fn) {
+    if (playerReady) { fn(); } else { queued.push(fn); }
+  }
+
+  function handle(cmd) {
+    switch (cmd.type) {
+      case 'hello':
+        helloSeen = true;
+        maybeReady();
+        break;
+      case 'load':
+        if (typeof cmd.loadId !== 'number' || !isFinite(cmd.loadId) ||
+            typeof cmd.videoId !== 'string' || !/^[A-Za-z0-9_-]{11}$/.test(cmd.videoId) ||
+            typeof cmd.autoplay !== 'boolean' ||
+            (cmd.startSeconds !== undefined && !isFiniteNonNeg(cmd.startSeconds))) {
+          sendError('bad-command', null, null, null);
+          return;
+        }
+        if (!apiReady) { pendingLoad = cmd; return; }
+        // A load before the player finished creating replaces anything queued for it.
+        if (player && !playerReady) { queued = []; whenPlayerReady(function () { doLoad(cmd); }); return; }
+        doLoad(cmd);
+        break;
+      case 'play':
+        whenPlayerReady(function () { player.playVideo(); });
+        break;
+      case 'pause':
+        whenPlayerReady(function () { player.pauseVideo(); });
+        break;
+      case 'stop':
+        whenPlayerReady(function () { stopProgress(); player.stopVideo(); });
+        break;
+      case 'seek':
+        if (!isFiniteNonNeg(cmd.seconds)) { sendError('bad-command', null, null, null); return; }
+        whenPlayerReady(function () { player.seekTo(cmd.seconds, true); });
+        break;
+      case 'status':
+        if (player && playerReady) {
+          var name = 'unstarted';
+          try { name = STATE_NAMES[String(player.getPlayerState())] || 'unstarted'; } catch (e) { /* ignore */ }
+          sendState(name);
+        } else {
+          sendState('unstarted');
+        }
+        break;
+      default:
+        break; // unknown types are ignored
+    }
+  }
+
+  window.addEventListener('message', function (event) {
+    if (event.source !== window.parent) { return; }
+    if (ALLOWED_ORIGINS.indexOf(event.origin) === -1) { return; }
+    var d = event.data;
+    if (!d || typeof d !== 'object' || d.ns !== NS || d.v !== VERSION || typeof d.type !== 'string') { return; }
+    if (parentOrigin === null) {
+      // Remember the origin of the first accepted hello; ignore everything before it.
+      if (d.type !== 'hello') { return; }
+      parentOrigin = event.origin;
+    } else if (event.origin !== parentOrigin) {
+      return;
+    }
+    handle(d);
+  }, false);
+
+  window.onYouTubeIframeAPIReady = function () {
+    apiReady = true;
+    maybeReady();
+    if (pendingLoad) { var cmd = pendingLoad; pendingLoad = null; doLoad(cmd); }
+  };
+
+  var tag = document.createElement('script');
+  tag.src = 'https://www.youtube.com/iframe_api';
+  tag.async = true;
+  tag.onerror = function () { apiFailed = true; maybeReady(); };
+  document.head.appendChild(tag);
+})();
+</script>
+</body>
+</html>
