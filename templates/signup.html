@@ -3,21 +3,32 @@
   <div class="wrap">
     <span class="kicker" style="--accent:var(--gold-hi)">Launch list</span>
     <h2 id="signup-h">Be first on the <span class="kw">stage</span></h2>
-    <p>MicDrop Party Karaoke is coming to iPhone, iPad, Android and your browser. Leave your email and we’ll tell you the day it goes live. One email at launch, no spam.</p>
+    <p>MicDrop Party Karaoke is coming to iPhone, iPad, Android and your browser. Leave your email and we’ll tell you the day it goes live. Launch news only, no spam.</p>
     <!--
-      ============ MAILERLITE SLOT ============
-      When the MailerLite form is ready, replace this <form> with its embed (or point
-      action= at its endpoint and remove data-signup). Add NO API keys here: the embed's
-      public form ID is all a page needs. Until then the button says "Signup opens soon"
-      and nothing is sent anywhere.
-      =========================================
+      Launch list signup. The form posts to /api/signup, a Netlify Function
+      (netlify/functions/signup.mjs) that adds the email to the MailerLite launch group with
+      double opt-in. The MailerLite key lives ONLY in Netlify's environment variables:
+      never put a key in this file. Works without JavaScript too (the function returns a small page).
     -->
-    <form data-signup novalidate>
-      <label class="vh" for="signup-email">Email address</label>
-      <input id="signup-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email">
-      <button class="btn btn-gold ping" type="submit">Signup opens soon</button>
+    <form class="signup-form" data-signup action="/api/signup" method="post" novalidate>
+      <div class="signup-row">
+        <label class="vh" for="signup-email">Email address</label>
+        <input id="signup-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="signup-msg">
+        <button class="btn btn-gold ping signup-btn" type="submit">
+          <span class="lbl">Get notified</span><span class="busy" aria-hidden="true"><span class="spin">🎤</span> Joining…</span>
+        </button>
+      </div>
+      <label class="consent" for="signup-consent">
+        <input id="signup-consent" type="checkbox" name="consent" value="true" required>
+        <span class="box" aria-hidden="true"></span>
+        <span>Email me when MicDrop Party Karaoke launches. No spam. Unsubscribe any time.</span>
+      </label>
+      <div class="hp" aria-hidden="true">
+        <label for="signup-website">Leave this empty</label>
+        <input id="signup-website" type="text" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <p class="msg" id="signup-msg" role="status" aria-live="polite"></p>
     </form>
-    <p class="msg" role="status" aria-live="polite"></p>
-    <p class="note">The launch list isn’t open yet, so this form doesn’t send anything. Your email stays on your device.</p>
+    <p class="note">We’ll send a quick email to confirm it’s you. See our <a href="/privacy#8-launch-email-list-website">privacy policy</a>.</p>
   </div>
 </section>

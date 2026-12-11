@@ -128,12 +128,30 @@
     })
   }
 
-  /* ---------- signup: the slot is not connected yet, so nothing is sent ---------- */
-  $$('form[data-signup]').forEach(f => f.addEventListener('submit', e => {
-    e.preventDefault()
-    const msg = $('.msg', f.parentElement); if (msg) msg.textContent = 'Signup opens soon. Nothing was sent: check back in a few days!'
-    burst(...centre($('button', f)), 70)
-  }))
+  /* ---------- signup: posts to /api/signup (Netlify Function -> MailerLite, double opt-in) ---------- */
+  $$('form[data-signup]').forEach(f => {
+    const email = $('input[type=email]', f), consent = $('input[name=consent]', f), btn = $('button', f), msg = $('.msg', f)
+    const say = (text, kind) => { msg.textContent = text; f.dataset.state = kind; email.setAttribute('aria-invalid', kind === 'bad-email' ? 'true' : 'false') }
+    f.addEventListener('submit', async e => {
+      e.preventDefault()
+      if (f.dataset.state === 'busy') return
+      const value = email.value.trim()
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(value)) { say('Please enter a valid email address.', 'bad-email'); email.focus(); return }
+      if (!consent.checked) { say('Please tick the box so we can email you.', 'bad-consent'); consent.focus(); return }
+      say('', 'busy'); btn.disabled = true; btn.setAttribute('aria-busy', 'true')
+      let ok = false, text = 'Something went wrong. Please try again later.'
+      try {
+        const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, website: $('input[name=website]', f).value }) })
+        const j = await r.json().catch(() => ({}))
+        ok = r.ok && j.ok === true; if (j.message) text = j.message
+      } catch {}
+      btn.disabled = false; btn.removeAttribute('aria-busy')
+      if (ok) {
+        say(text, 'done'); email.value = ''; consent.checked = false
+        if (!reduce) burst(...centre(btn), 110)
+      } else say(text, /valid email/.test(text) ? 'bad-email' : 'error')
+    })
+  })
 
   /* ---------- guide videos: click to load, nothing downloads before that ---------- */
   $$('.facade[data-video]').forEach(b => b.addEventListener('click', () => {

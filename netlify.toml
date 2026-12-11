@@ -1,5 +1,11 @@
 # MicDrop Party Karaoke site. Netlify runs no build: the finished site is committed in public/.
 # To change a page: edit content/ or templates/, run `node build.mjs` and `node check.mjs`, commit.
+# The launch-list signup is a Netlify Function (no packages, Netlify bundles it on deploy):
+# netlify/functions/signup.mjs, served at /api/signup. Its MailerLite key lives only in Netlify's
+# environment variables (MAILERLITE_API_KEY, MAILERLITE_GROUP_ID), never in this repo.
 [build]
   publish = "public"
   command = ""
+
+[functions]
+  directory = "netlify/functions"

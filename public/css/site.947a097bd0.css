@@ -280,7 +280,31 @@ p{margin:0 0 1em}
 .signup{position:relative;overflow:hidden;padding:clamp(80px,11vw,140px) 0;text-align:center;background:radial-gradient(60% 70% at 50% 0%,rgba(217,155,38,.28),transparent 70%),var(--deep)}
 .signup h2{font-size:clamp(32px,5.4vw,64px);font-weight:900}
 .signup p{color:var(--muted);max-width:600px;margin:0 auto 28px;font-size:18px}
-.signup form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:620px;margin:0 auto}
+.signup-form{max-width:640px;margin:0 auto}
+.signup-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.signup-btn{min-height:58px;min-width:190px;position:relative}
+.signup-btn .busy{display:none}
+.signup-form[data-state=busy] .signup-btn .lbl{display:none}
+.signup-form[data-state=busy] .signup-btn .busy{display:inline-flex;gap:8px;align-items:center}
+.signup-btn .spin{display:inline-block;animation:micspin .8s linear infinite}
+@keyframes micspin{to{transform:rotate(360deg)}}
+.signup-btn:disabled{cursor:progress;filter:saturate(.8)}
+.consent{display:flex;gap:12px;align-items:flex-start;justify-content:center;text-align:left;max-width:520px;margin:18px auto 0;min-height:44px;padding:8px 4px;color:var(--muted);font-size:16px;line-height:1.45;cursor:pointer}
+.consent input{position:absolute;opacity:0;width:28px;height:28px;margin:0}
+.consent .box{flex:0 0 28px;height:28px;border-radius:9px;border:2px solid rgba(255,210,122,.6);background:rgba(255,255,255,.06);display:grid;place-items:center;transition:background .2s,border-color .2s,transform .2s}
+.consent .box::after{content:"";width:12px;height:7px;border:3px solid #1a1205;border-top:0;border-right:0;transform:rotate(-45deg) scale(0);transition:transform .2s cubic-bezier(.3,1.6,.5,1);margin-top:-3px}
+.consent input:checked+.box{background:linear-gradient(180deg,var(--gold-hi),var(--gold));border-color:var(--gold-hi);transform:scale(1.06)}
+.consent input:checked+.box::after{transform:rotate(-45deg) scale(1)}
+.consent input:focus-visible+.box{box-shadow:0 0 0 4px rgba(255,210,122,.35)}
+.signup-form[data-state=bad-consent] .consent .box{border-color:#ff7a9a;animation:nudge .35s}
+.signup-form[data-state=bad-email] input[type=email]{border-color:#ff7a9a}
+@keyframes nudge{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.signup .signup-form .msg{min-height:28px;margin:14px auto 0;font-size:17px}
+.signup-form[data-state=bad-email] .msg,.signup-form[data-state=bad-consent] .msg,.signup-form[data-state=error] .msg{color:#ffb3c4}
+.signup-form[data-state=done] .msg{font-family:var(--display);font-size:clamp(18px,2.4vw,24px);color:var(--gold-hi);text-shadow:0 0 18px rgba(255,210,122,.55);animation:popin .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes popin{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+.signup .note a{color:var(--gold-hi)}
 .signup input{flex:1 1 260px;min-height:58px;border-radius:999px;border:2px solid rgba(255,210,122,.45);background:rgba(255,255,255,.06);color:#fff;font:500 17px var(--body);padding:0 22px}
 .signup input::placeholder{color:#9aa6bd}
 .signup input:focus{outline:none;border-color:var(--gold-hi);box-shadow:0 0 0 4px rgba(255,210,122,.25)}
@@ -410,7 +434,7 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}
-  .beam,.halo,.wheel,.kw,.glitch::before,.glitch::after,.plan.pro::before,.eq i,.page-hero .eqbar i,.btn-gold.ping::after,.soon .dot{animation:none!important}
+  .beam,.halo,.wheel,.kw,.glitch::before,.glitch::after,.plan.pro::before,.eq i,.page-hero .eqbar i,.btn-gold.ping::after,.soon .dot,.signup-btn .spin,.consent .box,.signup-form .msg{animation:none!important;transition:none!important}
   .ticker ul{animation:none;flex-wrap:wrap;justify-content:center;gap:6px 28px}
   .ticker{height:auto;min-height:52px;padding:8px 0}
   .spot{display:none}
