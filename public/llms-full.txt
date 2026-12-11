@@ -1178,7 +1178,11 @@ The optional one-time **MicDrop Pro Host** upgrade is processed by the Apple App
 
 MicDrop Party Karaoke does not knowingly collect personal information from children under 13. Singer nicknames are saved only on the host's device; in a Party Room, guest nicknames are also relayed live to the others in that room, as described above, and are not stored by us.
 
-## 8. Contact Us
+## 8. Launch Email List (Website)
+
+If you join the launch list on micdroppartykaraoke.com, we collect your email address, and only when you submit the signup form. We first send one email asking you to confirm it. We use your email address only to send launch news for MicDrop Party Karaoke. It is stored with our email provider, **MailerLite**, as described in the [MailerLite Privacy Policy](https://www.mailerlite.com/legal/privacy-policy). You can unsubscribe using the link in any email we send, or write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Launch%20List) and we will remove you.
+
+## 9. Contact Us
 
 Questions about this policy? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Privacy).
 
