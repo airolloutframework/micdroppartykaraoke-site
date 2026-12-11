@@ -253,15 +253,15 @@ ${preload}
 <meta name="twitter:image" content="${URL0}/og-image.png">
 <script type="application/ld+json">${graph(p)}</script>
 <script>document.documentElement.classList.add('js')</script>
-<script src="${AJS}" defer></script>
-<script src="${JS}" defer></script>
+${p.layout === 'notfound' ? '' : `<script src="${AJS}" defer></script>
+`}<script src="${JS}" defer></script>
 </head>
 <body class="${p.layout}">
 ${header(p)}
 <main id="main">
 ${main}
 </main>
-${footer()}
+${p.layout === 'notfound' ? footer().replace(' data-analytics-choices', '') : footer()}
 </body>
 </html>
 `
