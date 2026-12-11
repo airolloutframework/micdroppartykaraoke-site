@@ -37,8 +37,19 @@
       .catch(() => (region = 'eea_uk_ca'))
 
   const whenIdle = fn => {
-    const go = () => setTimeout(() => ('requestIdleCallback' in W ? requestIdleCallback(fn, { timeout: 3000 }) : fn()), 1200)
-    D.readyState === 'complete' ? go() : addEventListener('load', go, { once: true })
+    // Start on the first scroll, tap or key press, or 5 s after the page has loaded, whichever comes
+    // first, so the tags never compete with the page while it is starting up.
+    let done = false
+    const evs = ['pointerdown', 'keydown', 'scroll', 'touchstart']
+    const run = () => {
+      if (done) return
+      done = true
+      evs.forEach(e => removeEventListener(e, run, true))
+      'requestIdleCallback' in W ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 0)
+    }
+    evs.forEach(e => addEventListener(e, run, { capture: true, passive: true, once: true }))
+    const later = () => setTimeout(run, 5000)
+    D.readyState === 'complete' ? later() : addEventListener('load', later, { once: true })
   }
   const addScript = src => { const s = D.createElement('script'); s.async = true; s.src = src; D.head.appendChild(s) }
 
@@ -103,7 +114,8 @@
   <div class="cb-btns"><button type="button" class="cb-btn" data-choice="denied">Decline</button><button type="button" class="cb-btn" data-choice="granted">Accept</button></div>
 </div>`
     banner.addEventListener('click', e => { const b = e.target.closest('[data-choice]'); if (b) choose(b.dataset.choice) })
-    D.body.appendChild(banner)
+    const skip = D.querySelector('.skip') // right after the skip link in tab order, so keyboard users reach it first
+    skip && skip.parentNode === D.body ? skip.after(banner) : D.body.prepend(banner)
     // Let the footer scroll clear of the banner. Padding at the very end of the page moves nothing on screen.
     const pad = () => { if (banner) D.body.style.paddingBottom = banner.offsetHeight + 24 + 'px' }
     requestAnimationFrame(() => { banner.classList.add('in'); pad() })
