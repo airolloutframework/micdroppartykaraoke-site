@@ -51,6 +51,11 @@
     const later = () => setTimeout(run, 5000)
     D.readyState === 'complete' ? later() : addEventListener('load', later, { once: true })
   }
+  // The banner waits until the page has loaded and the browser is idle, so it never slows start-up.
+  const afterLoad = fn => {
+    const go = () => ('requestIdleCallback' in W ? requestIdleCallback(fn, { timeout: 1500 }) : setTimeout(fn, 300))
+    D.readyState === 'complete' ? go() : addEventListener('load', go, { once: true })
+  }
   const addScript = src => { const s = D.createElement('script'); s.async = true; s.src = src; D.head.appendChild(s) }
 
   function load() {
@@ -185,5 +190,5 @@
   const choice = store.get()
   if (signal) return
   if (choice === 'granted') grant()
-  else if (choice !== 'denied') getRegion().then(r => (r === 'other' ? grant() : showBanner()))
+  else if (choice !== 'denied') getRegion().then(r => (r === 'other' ? grant() : afterLoad(showBanner)))
 })()
