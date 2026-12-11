@@ -117,7 +117,7 @@ const ORG = {
   email: SITE.email, contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: SITE.email, availableLanguage: 'English' },
   brand: { '@id': `${URL0}/#brand` }, sameAs: [],
 }
-const BRAND = { '@type': 'Brand', '@id': `${URL0}/#brand`, name: NAME, logo: `${URL0}/img/logo-512.png`, slogan: 'The karaoke party app for your TV' }
+const BRAND = { '@type': 'Brand', '@id': `${URL0}/#brand`, name: NAME, logo: `${URL0}/img/logo-512.png`, slogan: 'The karaoke party app that turns any room into a stage' }
 const WEBSITE = { '@type': 'WebSite', '@id': `${URL0}/#website`, name: NAME, alternateName: 'MicDrop', url: `${URL0}/`, inLanguage: 'en-US', publisher: { '@id': `${URL0}/#org` } }
 const APP = {
   '@type': 'SoftwareApplication', '@id': `${URL0}/#app`, name: NAME, url: `${URL0}/`,
@@ -204,7 +204,7 @@ function footer() {
   return `<footer class="foot"><div class="wrap">
   <div class="foot-grid">
     <div><a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop</b></a>
-      <p style="margin-top:12px">${NAME} turns your TV into a karaoke stage, with party games and Party Rooms guests join from their phones. Made by ${SITE.org}.</p>
+      <p style="margin-top:12px">${NAME} turns any room into a karaoke stage, with party games and Party Rooms guests join from their phones. Made by ${SITE.org}.</p>
       <p><a href="mailto:${SITE.email}">${SITE.email}</a></p></div>
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette']])}
     ${col('The app', [['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/guides', 'Video guides'], ['/join', 'Join a Party Room'], ['/#signup', 'Get notified at launch']])}
@@ -247,7 +247,7 @@ ${preload}
 <meta property="og:image" content="${URL0}/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${NAME}: the karaoke party app for your TV">
+<meta property="og:image:alt" content="${NAME}: the karaoke party app that turns any room into a stage">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(p.ogTitle || title)}">

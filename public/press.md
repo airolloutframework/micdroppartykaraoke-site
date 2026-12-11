@@ -13,7 +13,7 @@ publisher: Blair Apps
 
 ## One line
 
-MicDrop Party Karaoke is the karaoke party app that turns your TV into a stage, with party games and Party Rooms that guests join from their phones, no app needed.
+MicDrop Party Karaoke is the karaoke party app that turns any room into a stage, with party games and Party Rooms that guests join from their phones, no app needed.
 
 ## Short description
 
