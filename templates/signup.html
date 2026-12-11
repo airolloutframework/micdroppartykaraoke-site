@@ -10,7 +10,7 @@
       double opt-in. The MailerLite key lives ONLY in Netlify's environment variables:
       never put a key in this file. Works without JavaScript too (the function returns a small page).
     -->
-    <form class="signup-form" data-signup action="/api/signup" method="post" novalidate>
+    <form class="signup-form" data-signup data-clarity-mask="True" action="/api/signup" method="post" novalidate>
       <div class="signup-row">
         <label class="vh" for="signup-email">Email address</label>
         <input id="signup-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="signup-msg">
