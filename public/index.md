@@ -1,5 +1,5 @@
 ---
-title: MicDrop Party Karaoke: The Karaoke Party App for Your TV
+title: MicDrop Party Karaoke: The Karaoke Party App for Any Room
 url: https://micdroppartykaraoke.com/
 updated: 2026-12-11
 publisher: Blair Apps
@@ -7,9 +7,9 @@ publisher: Blair Apps
 
 MicDrop Party Karaoke · coming soon 
 
-# The karaoke party app that turns your TV into a stage.
+# The karaoke party app that turns any room into a stage.
 
-Pick from 300+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
+Sing from your phone or tablet, or put it on the big screen. Pick from 300+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
 
 
 🎤 Get notified at launch 
@@ -44,7 +44,7 @@ Coming soon on Google Play
 How it works
 ## From couch to main stage in three steps
 
-No karaoke machine, no microphones you have to buy, no account to make. If you have a TV and a phone, you have a karaoke party.
+No karaoke machine, no microphones you have to buy, no account to make. If you have a phone or tablet, you have a karaoke party. A TV makes it even bigger.
 
 
 
@@ -363,7 +363,7 @@ FAQ
 
 
 ### What is MicDrop Party Karaoke?
-MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your TV from a songbook of 300+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
+MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your phone, tablet or TV from a songbook of 300+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
 
 ### Do my guests need to download the app?
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.

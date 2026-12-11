@@ -70,7 +70,7 @@ def font(name, size, wght):
 D = ImageDraw.Draw(og)
 D.text((380, 150), "MicDrop", font=font("Unbounded.ttf", 84, 900), fill=(255, 210, 122))
 D.text((384, 250), "Party Karaoke", font=font("Unbounded.ttf", 52, 800), fill=(255, 255, 255))
-D.text((386, 336), "The karaoke party app for your TV", font=font("Inter.ttf", 34, 600), fill=(201, 210, 227))
+D.text((386, 336), "The karaoke party app for any room", font=font("Inter.ttf", 34, 600), fill=(201, 210, 227))
 chips = ["300+ songs", "Roulette", "Showdown", "Party Rooms"]
 x = 386
 for i, c in enumerate(chips):

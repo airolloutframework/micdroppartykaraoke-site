@@ -1,6 +1,6 @@
 # MicDrop Party Karaoke
 
-> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 300+ karaoke tracks in 10 genres on your TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
+> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 300+ karaoke tracks in 10 genres on your phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
 
 ## Brand facts
 
@@ -45,7 +45,7 @@
 ## The app
 
 - [Guides](https://micdroppartykaraoke.com/guides): Seven short MicDrop Party Karaoke video guides: quick start, putting karaoke on your TV, sound setup, party games, Party Rooms, quick fixes and Chaos mode. Markdown: https://micdroppartykaraoke.com/guides.md
-- [Home](https://micdroppartykaraoke.com/): The karaoke party app for your TV: 300+ tracks in 10 genres, Karaoke Roulette, Showdowns, Chaos mode, and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
+- [Home](https://micdroppartykaraoke.com/): The karaoke party app for any room: 300+ tracks in 10 genres, Karaoke Roulette, Showdowns, Chaos mode, and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
 - [Join a Party Room](https://micdroppartykaraoke.com/join): the web page guests use to join a room by its 4-letter code. No app needed.
 
 ## About and policies
