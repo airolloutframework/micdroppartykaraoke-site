@@ -1,0 +1,62 @@
+# MicDrop Party Karaoke
+
+> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 300+ karaoke tracks in 10 genres on your TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
+
+## Brand facts
+
+- Name: MicDrop Party Karaoke (the logo wordmark says "MicDrop"). Always the full name, with "Party" in it and "MicDrop" as one word.
+- Developer and publisher: Blair Apps. Built by Steve.
+- Website: https://micdroppartykaraoke.com
+- Support: support@micdroppartykaraoke.com
+- Platforms: iPhone, iPad and Android, with a web version planned. Status: coming soon. The store listings are not live yet.
+- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription.
+
+## What the app does
+
+- Plays karaoke tracks from a built-in songbook of 300+ tracks in 10 genres: 60s, 70s, 80s, 90s, Rock, Country, Pop, R&B/Soul, Duets and Christmas. It can also search YouTube for other songs.
+- Karaoke videos play through YouTube's official player, so ads may play for people without YouTube Premium. The app never hides or skips ads, and it shows no lyrics of its own.
+- Up Next queue: line up singers and songs so everyone gets a turn.
+- Stage mode: the karaoke video full screen for the TV, with a walk-up banner for the next singer.
+- Karaoke Roulette: a wheel picks the genre or song, with no repeats.
+- MicDrop Showdown: a multi-round karaoke contest that ends on a Champion podium.
+- Chaos mode: in a Party Room, guests send praises and taunts that play sounds on the host's speaker, fill a chaos meter, and rate each singer from 1 to 5 stars.
+
+## How guests join (Party Rooms)
+
+- The host opens a Party Room and gets a 4-letter code and a QR code.
+- Guests scan the QR code, go to micdroppartykaraoke.com/join and type the code, or open the host's Invite link. The link opens the join page with the code filled in.
+- Guests never need the app. They join from their phone's browser and can add songs, vote and react.
+- A free room holds up to 4 guests. Pro Host allows more.
+
+## Free vs Pro Host
+
+- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
+- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; chaos rounds and chaos meter payoffs; Fair Order; unlimited songbooks.
+- Coming: buy Pro once and use it on all your devices.
+
+## Party guides
+
+- [Karaoke at home](https://micdroppartykaraoke.com/karaoke-at-home): How to do karaoke at home with a TV and a phone: a 5-step setup, the sound tips that matter, what to skip, and how to keep the night fun for everyone. Markdown: https://micdroppartykaraoke.com/karaoke-at-home.md
+- [Karaoke on TV](https://micdroppartykaraoke.com/karaoke-on-tv): Three easy ways to get karaoke on your TV: screen mirroring, an HDMI cable, or the YouTube app on a smart TV. Plus how to fix sound delay and choose the right setup. Markdown: https://micdroppartykaraoke.com/karaoke-on-tv.md
+- [Karaoke party games](https://micdroppartykaraoke.com/karaoke-party-games): Ten karaoke party games that get everyone singing, from karaoke roulette and a Showdown contest to karaoke bingo, duet draft and finish-the-line. Rules included. Markdown: https://micdroppartykaraoke.com/karaoke-party-games.md
+- [Karaoke party](https://micdroppartykaraoke.com/karaoke-party): How to host a karaoke party at home: planning, setup, a song list that gets people singing, how to keep turns fair, and ideas that make shy guests join in. Markdown: https://micdroppartykaraoke.com/karaoke-party.md
+- [Karaoke Roulette](https://micdroppartykaraoke.com/karaoke-roulette): Karaoke Roulette is a spin-the-wheel karaoke game: the wheel picks the genre or song, you sing it. Rules, wheel ideas, variations and a wheel to spin. Markdown: https://micdroppartykaraoke.com/karaoke-roulette.md
+
+## The app
+
+- [Guides](https://micdroppartykaraoke.com/guides): Seven short MicDrop Party Karaoke video guides: quick start, putting karaoke on your TV, sound setup, party games, Party Rooms, quick fixes and Chaos mode. Markdown: https://micdroppartykaraoke.com/guides.md
+- [Home](https://micdroppartykaraoke.com/): The karaoke party app for your TV: 300+ tracks in 10 genres, Karaoke Roulette, Showdowns, Chaos mode, and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
+- [Join a Party Room](https://micdroppartykaraoke.com/join): the web page guests use to join a room by its 4-letter code. No app needed.
+
+## About and policies
+
+- [About](https://micdroppartykaraoke.com/about): Who makes MicDrop Party Karaoke: Steve, building under the developer name Blair Apps. Why it exists, what it believes about karaoke nights, and how to get in touch. Markdown: https://micdroppartykaraoke.com/about.md
+- [Press kit](https://micdroppartykaraoke.com/press): The MicDrop Party Karaoke press kit: the name, one-line and short descriptions, key facts, icon downloads, screenshots and press contact. Markdown: https://micdroppartykaraoke.com/press.md
+- [Privacy](https://micdroppartykaraoke.com/privacy): The MicDrop Party Karaoke privacy policy: no accounts, what stays on your device, YouTube, in-app search, Party Rooms, purchases and contact. Markdown: https://micdroppartykaraoke.com/privacy.md
+- [Sound credits](https://micdroppartykaraoke.com/sound-credits): Credits and licenses for the sound effects in MicDrop Party Karaoke's Crowd Soundboard and Chaos mode, all from Freesound under CC0 or CC BY. Markdown: https://micdroppartykaraoke.com/sound-credits.md
+- [Support](https://micdroppartykaraoke.com/support): MicDrop Party Karaoke support: contact us, restore Pro Host, fix videos that won't play, mic delay, the Crowd Soundboard, Party Rooms and Chaos mode. Markdown: https://micdroppartykaraoke.com/support.md
+- [Terms](https://micdroppartykaraoke.com/terms): The MicDrop Party Karaoke terms of use, in plain language: using the app and website, YouTube content, Party Rooms, the Pro Host purchase, and limits. Markdown: https://micdroppartykaraoke.com/terms.md
+
+## Optional
+
+- [Full text of every page](https://micdroppartykaraoke.com/llms-full.txt)
