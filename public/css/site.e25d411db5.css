@@ -425,3 +425,7 @@ p{margin:0 0 1em}
 @media(max-width:400px){.top .btn-mini{display:none}.eyebrow{font-size:11px;letter-spacing:.06em}}
 .page-hero .wrap{position:relative;z-index:1}
 @media(max-width:900px){.page-hero .eqbar{display:none}.answer{font-size:17px}}
+/* narrow phones: let wide tables scroll inside their box, and keep decorative glows from widening the page */
+.prose,.article-grid>*{min-width:0}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+html,body{overflow-x:clip}
