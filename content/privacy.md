@@ -53,6 +53,22 @@ MicDrop Party Karaoke does not knowingly collect personal information from child
 
 If you join the launch list on micdroppartykaraoke.com, we collect your email address, and only when you submit the signup form. We first send one email asking you to confirm it. We use your email address only to send launch news for MicDrop Party Karaoke. It is stored with our email provider, **MailerLite**, as described in the [MailerLite Privacy Policy](https://www.mailerlite.com/legal/privacy-policy). You can unsubscribe using the link in any email we send, or write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Launch%20List) and we will remove you.
 
-## 9. Contact Us
+## 9. Website Analytics
+
+On the **micdroppartykaraoke.com marketing pages only**, we use **Google Analytics 4** and **Microsoft Clarity** to learn which pages help people and where the site is confusing. They are **not** used in the MicDrop Party Karaoke app, on the Party Room join page (micdroppartykaraoke.com/join), on /play, or in the video player page the app uses.
+
+**What they collect:** the pages you visit and how you got here, your device type, browser and screen size, your approximate location (country and city, worked out from your IP address; Google Analytics does not log or store IP addresses), and how you interact with the page, such as clicks, scrolling and taps on the signup form or app store buttons. Microsoft Clarity also records session replays of how a page was used; it masks text you type and sensitive content, so your email address is never captured. They set first-party cookies (such as `_ga`, `_clck` and `_clsk`) to recognize repeat visits. We do not send your name or email address to either service.
+
+**Your choice:**
+
+- **EU/EEA, UK, Switzerland and Canada:** we ask first. Nothing loads and nothing is stored until you tap **Accept**. If you tap **Decline**, nothing loads.
+- **Everywhere else:** analytics are on by default. You can turn them off any time with the **Analytics choices** link at the bottom of every page.
+- **Global Privacy Control or Do Not Track:** if your browser sends either signal, we treat it as an opt-out everywhere and never load analytics.
+
+Your choice is saved in your browser (local storage) so we don't ask again; clear your browser's site data to reset it. Turning analytics off also deletes the analytics cookies on this site.
+
+**Settings:** Google Signals and ad personalization are turned off, and Google Analytics keeps data for **14 months**. We do not show ads, and we never sell or share this data for advertising. Google and Microsoft process it as our service providers, as described in the [Google Privacy Policy](https://policies.google.com/privacy) and the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
+
+## 10. Contact Us
 
 Questions about this policy? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Privacy).

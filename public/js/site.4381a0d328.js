@@ -128,6 +128,9 @@
     })
   }
 
+  // Analytics events (src/js/analytics.js): no personal data, and they only fire with consent.
+  const track = (name, params) => { try { window.mdpkTrack && window.mdpkTrack(name, params) } catch {} }
+
   /* ---------- signup: posts to /api/signup (Netlify Function -> MailerLite, double opt-in) ---------- */
   $$('form[data-signup]').forEach(f => {
     const email = $('input[type=email]', f), consent = $('input[name=consent]', f), btn = $('button', f), msg = $('.msg', f)
@@ -139,6 +142,7 @@
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(value)) { say('Please enter a valid email address.', 'bad-email'); email.focus(); return }
       if (!consent.checked) { say('Please tick the box so we can email you.', 'bad-consent'); consent.focus(); return }
       say('', 'busy'); btn.disabled = true; btn.setAttribute('aria-busy', 'true')
+      track('signup_submit')
       let ok = false, text = 'Something went wrong. Please try again later.'
       try {
         const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, website: $('input[name=website]', f).value }) })
@@ -148,6 +152,7 @@
       btn.disabled = false; btn.removeAttribute('aria-busy')
       if (ok) {
         say(text, 'done'); email.value = ''; consent.checked = false
+        track('signup_success')
         if (!reduce) burst(...centre(btn), 110)
       } else say(text, /valid email/.test(text) ? 'bad-email' : 'error')
     })
@@ -160,5 +165,6 @@
     v.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^Play /, ''))
     v.innerHTML = `<source src="${b.dataset.video}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${b.dataset.captions}">`
     b.replaceWith(v); v.play().catch(() => {}); v.focus()
+    track('guide_video_play', { video_title: v.getAttribute('aria-label') })
   }))
 })()

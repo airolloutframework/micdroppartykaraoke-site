@@ -104,9 +104,9 @@ for (const p of pages) {
 
 // ---------------------------------------------------------------- assets (hashed css/js)
 for (const d of ['css', 'js']) rmSync(join(OUT, d), { recursive: true, force: true })
-const css = read('src/css/site.css'), js = read('src/js/site.js')
-const CSS = `/css/site.${hash(css)}.css`, JS = `/js/site.${hash(js)}.js`
-write(CSS, css); write(JS, js)
+const css = read('src/css/site.css'), js = read('src/js/site.js'), ajs = read('src/js/analytics.js')
+const CSS = `/css/site.${hash(css)}.css`, JS = `/js/site.${hash(js)}.js`, AJS = `/js/analytics.${hash(ajs)}.js`
+write(CSS, css); write(JS, js); write(AJS, ajs)
 
 // ---------------------------------------------------------------- schema
 const ORG = {
@@ -198,6 +198,7 @@ function header(p) {
 }
 function footer() {
   const col = (t, items) => `<div><h2>${t}</h2><ul>${items.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>`
+  // "Analytics choices" opens the opt-out panel (src/js/analytics.js); without JavaScript it goes to the privacy section.
   return `<footer class="foot"><div class="wrap">
   <div class="foot-grid">
     <div><a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop</b></a>
@@ -207,6 +208,7 @@ function footer() {
     ${col('The app', [['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/guides', 'Video guides'], ['/join', 'Join a Party Room'], ['/#signup', 'Get notified at launch']])}
     ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit']])}
   </div>
+  <p><a class="ac-link" href="/privacy#9-website-analytics" data-analytics-choices>Analytics choices</a></p>
   <p class="legal">© 2026 ${SITE.org}. ${NAME} plays karaoke videos through YouTube’s official player, so ads may play for people without YouTube Premium. ${NAME} does not host any music or video and is not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
 </div></footer>`
 }
@@ -251,6 +253,7 @@ ${preload}
 <meta name="twitter:image" content="${URL0}/og-image.png">
 <script type="application/ld+json">${graph(p)}</script>
 <script>document.documentElement.classList.add('js')</script>
+<script src="${AJS}" defer></script>
 <script src="${JS}" defer></script>
 </head>
 <body class="${p.layout}">
