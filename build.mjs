@@ -87,8 +87,10 @@ function parsePage(file) {
   }
   // The opening answer: everything before the first "## " heading
   const first = body.search(/\n## /)
-  const lead = first > 0 ? body.slice(0, first).trim() : ''
-  const rest = first > 0 ? body.slice(first) : body
+  // (the guides page has no "## " heading at all: its whole intro is the answer)
+  const allLead = first < 0 && fm.layout === 'guides'
+  const lead = first > 0 ? body.slice(0, first).trim() : allLead ? body.trim() : ''
+  const rest = first > 0 ? body.slice(first) : allLead ? '' : body
   return { file, ...fm, lead, leadHtml: lead ? md(lead) : '', bodyMd: rest.trim(), bodyHtml: md(rest), faq, raw: body }
 }
 
@@ -342,7 +344,7 @@ function renderGuides(p) {
   <h1>${p.h1}</h1>
   <div class="answer">${p.leadHtml}</div>
 </div><div class="eqbar" aria-hidden="true">${'<i></i>'.repeat(7)}</div></section>
-<section class="wrap" style="padding:clamp(32px,5vw,56px) 0 clamp(56px,8vw,96px)" aria-label="Guide videos"><div class="guides">${cards}</div>
+<section class="wrap" style="padding:clamp(32px,5vw,56px) 0 clamp(56px,8vw,96px)" aria-label="Guide videos"><div class="guide-grid">${cards}</div>
 <p class="fineprint">Each video has captions burned in. The guides play from our own storage, not YouTube.</p></section>
 ${signup()}`)
 }
