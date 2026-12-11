@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://micdroppartykaraoke.com/about</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/guides</loc>
+    <lastmod>2026-12-11</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-01-quick-start.jpg</video:thumbnail_loc>
+      <video:title>60-Second Quick Start: MicDrop Party Karaoke guide</video:title>
+      <video:description>From first tap to first song in under a minute.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-01-Quick-Start.mp4</video:content_loc>
+      <video:duration>72</video:duration>
+      <video:publication_date>2026-12-09T21:22:38+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-02-put-it-on-your-tv.jpg</video:thumbnail_loc>
+      <video:title>Put It On Your TV: MicDrop Party Karaoke guide</video:title>
+      <video:description>Three easy ways to get the lyrics on the big screen.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-02-Put-It-On-Your-TV.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-09T21:22:39+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-03-great-sound-setup.jpg</video:thumbnail_loc>
+      <video:title>Great Sound Setup: MicDrop Party Karaoke guide</video:title>
+      <video:description>Music with the picture, mics on their own speaker.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-03-Great-Sound-Setup.mp4</video:content_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-12-09T21:22:28+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-04-party-games.jpg</video:thumbnail_loc>
+      <video:title>Party Games (Roulette and Showdown): MicDrop Party Karaoke guide</video:title>
+      <video:description>Let the wheel decide, or turn the night into a game show.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-04-Party-Games.mp4</video:content_loc>
+      <video:duration>81</video:duration>
+      <video:publication_date>2026-12-09T21:22:34+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-05-party-rooms.jpg</video:thumbnail_loc>
+      <video:title>Party Rooms: MicDrop Party Karaoke guide</video:title>
+      <video:description>Guests add songs from their own phones.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-05-Party-Rooms.mp4</video:content_loc>
+      <video:duration>69</video:duration>
+      <video:publication_date>2026-12-09T21:22:40+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-06-quick-fixes.jpg</video:thumbnail_loc>
+      <video:title>Quick Fixes: MicDrop Party Karaoke guide</video:title>
+      <video:description>The five fastest fixes for a mid-party hiccup.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-06-Quick-Fixes.mp4</video:content_loc>
+      <video:duration>70</video:duration>
+      <video:publication_date>2026-12-09T21:22:34+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/guide-07-chaos-mode.jpg</video:thumbnail_loc>
+      <video:title>Chaos Mode and the Scorecard: MicDrop Party Karaoke guide</video:title>
+      <video:description>Praise, taunts, the Golden Mic and star ratings.</video:description>
+      <video:content_loc>https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-07-Chaos-Mode.mp4</video:content_loc>
+      <video:duration>76</video:duration>
+      <video:publication_date>2026-12-09T21:22:39+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/karaoke-at-home</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/karaoke-on-tv</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/karaoke-party-games</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/karaoke-party</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/karaoke-roulette</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/press</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/privacy</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/sound-credits</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/support</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://micdroppartykaraoke.com/terms</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+</urlset>

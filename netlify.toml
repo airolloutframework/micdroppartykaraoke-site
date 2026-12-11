@@ -1,0 +1,5 @@
+# MicDrop Party Karaoke site. Netlify runs no build: the finished site is committed in public/.
+# To change a page: edit content/ or templates/, run `node build.mjs` and `node check.mjs`, commit.
+[build]
+  publish = "public"
+  command = ""

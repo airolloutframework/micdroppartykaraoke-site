@@ -1,0 +1,41 @@
+{
+  "url": "https://micdroppartykaraoke.com",
+  "name": "MicDrop Party Karaoke",
+  "org": "Blair Apps",
+  "author": "Steve",
+  "email": "support@micdroppartykaraoke.com",
+  "buildDate": "2026-12-11",
+  "indexnowKey": "5cc57b5bb43cc0d2afee6f981ba6744c",
+  "appDescription": "MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 300+ karaoke tracks in 10 genres on your TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.",
+  "featureList": [
+    "Songbook of 300+ karaoke tracks across 10 genres",
+    "Party Rooms: guests join from their phone's browser with a 4-letter code, no app needed",
+    "Karaoke Roulette wheel with genre pools and no repeats",
+    "MicDrop Showdown: multi-round karaoke contest with a Champion podium",
+    "Chaos mode: guest praises, taunts, star votes and the Golden Mic",
+    "Stage mode for the TV with a walk-up banner for the next singer",
+    "Up Next singer queue"
+  ],
+  "genres": ["60s", "70s", "80s", "90s", "Rock", "Country", "Pop", "R&B/Soul", "Duets", "Christmas"],
+  "genreCounts": { "60s": 30, "70s": 32, "80s": 32, "90s": 33, "Rock": 32, "Country": 32, "Pop": 33, "R&B/Soul": 30, "Duets": 30, "Christmas": 28 },
+  "hero": {
+    "poster": "https://airolloutframework.blob.core.windows.net/guides/site/hero-poster.v1.jpg",
+    "mp4_1080": "https://airolloutframework.blob.core.windows.net/guides/site/hero-1080.v1.mp4",
+    "mp4_720": "https://airolloutframework.blob.core.windows.net/guides/site/hero-720.v1.mp4",
+    "webm": "https://airolloutframework.blob.core.windows.net/guides/site/hero.v1.webm",
+    "uploadDate": "2026-12-11T17:40:58+00:00"
+  },
+  "guideBase": "https://airolloutframework.blob.core.windows.net/guides/",
+  "nav": [
+    { "href": "/karaoke-party", "label": "Host a party" },
+    { "href": "/karaoke-party-games", "label": "Party games" },
+    { "href": "/karaoke-on-tv", "label": "On your TV" },
+    { "href": "/guides", "label": "Guides" }
+  ],
+  "moreNav": [
+    { "href": "/karaoke-at-home", "label": "Karaoke at home" },
+    { "href": "/karaoke-roulette", "label": "Karaoke Roulette" },
+    { "href": "/about", "label": "About" },
+    { "href": "/support", "label": "Support" }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "quick-start", "emoji": "🚀", "title": "60-Second Quick Start",
+    "description": "From first tap to first song in under a minute.",
+    "length": "1:12", "seconds": 72, "duration": "PT1M12S",
+    "file": "MicDrop-Party-Karaoke-01-Quick-Start", "vtt": "01-Quick-Start.vtt", "poster": "guide-01-quick-start",
+    "uploadDate": "2026-12-09T21:22:38+00:00",
+    "steps": [
+      "Open Browse: 300+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.",
+      "Tap a song to play it. Add a singer's name and queue songs in Up Next so everyone gets a turn. Need help with the melody? Flip Guide vocals on.",
+      "Open Stage Mode for the karaoke video full screen and a walk-up banner between singers. Want friends to join? Tap Host in the Party Room banner, then Invite."
+    ]
+  },
+  {
+    "id": "tv", "emoji": "📺", "title": "Put It On Your TV",
+    "description": "Three easy ways to get the lyrics on the big screen.",
+    "length": "1:07", "seconds": 67, "duration": "PT1M7S",
+    "file": "MicDrop-Party-Karaoke-02-Put-It-On-Your-TV", "vtt": "02-Put-It-On-Your-TV.vtt", "poster": "guide-02-put-it-on-your-tv",
+    "uploadDate": "2026-12-09T21:22:39+00:00",
+    "steps": [
+      "Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage Mode.",
+      "Use a cable. A cable to the TV's HDMI port skips the Wi-Fi, so nothing drops out: the most reliable choice for a big party.",
+      "Use the YouTube app. With YouTube Premium, tap Open in YouTube App on the player bar, then the Cast icon."
+    ]
+  },
+  {
+    "id": "sound", "emoji": "🎚️", "title": "Great Sound Setup",
+    "description": "Music with the picture, mics on their own speaker.",
+    "length": "1:04", "seconds": 64, "duration": "PT1M4S",
+    "file": "MicDrop-Party-Karaoke-03-Great-Sound-Setup", "vtt": "03-Great-Sound-Setup.vtt", "poster": "guide-03-great-sound-setup",
+    "uploadDate": "2026-12-09T21:22:28+00:00",
+    "steps": [
+      "Watching on a phone or tablet? Bluetooth to a speaker is fine: it keeps the picture and the sound together.",
+      "On a TV, let the TV play the music, through its own speakers or a wired connection to your sound system. Avoid a separate Bluetooth speaker: the lyrics can run ahead of the music.",
+      "Plug wireless mics into their own receiver and speaker or mixer. MicDrop Party Karaoke only plays the backing track and never touches your mic, so there is no delay."
+    ]
+  },
+  {
+    "id": "games", "emoji": "🎡", "title": "Party Games (Roulette and Showdown)",
+    "description": "Let the wheel decide, or turn the night into a game show.",
+    "length": "1:21", "seconds": 81, "duration": "PT1M21S",
+    "file": "MicDrop-Party-Karaoke-04-Party-Games", "vtt": "04-Party-Games.vtt", "poster": "guide-04-party-games",
+    "uploadDate": "2026-12-09T21:22:34+00:00",
+    "steps": [
+      "Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? I Feel Lucky picks a song instantly.",
+      "MicDrop Showdown: add your singers and pick 3 rounds for a quick clash. Each round raises the stakes and the final round is worth double points.",
+      "When a song ends, tap the crowd's verdict: Good Effort, Nailed It or Mic Drop. In a Party Room, guests' votes preselect it."
+    ]
+  },
+  {
+    "id": "party-room", "emoji": "📡", "title": "Party Rooms",
+    "description": "Guests add songs from their own phones.",
+    "length": "1:09", "seconds": 69, "duration": "PT1M9S",
+    "file": "MicDrop-Party-Karaoke-05-Party-Rooms", "vtt": "05-Party-Rooms.vtt", "poster": "guide-05-party-rooms",
+    "uploadDate": "2026-12-09T21:22:40+00:00",
+    "steps": [
+      "Tap Host in the Party Room banner on Browse. You get a four-letter room code and a QR code. Free hosts invite up to 4 guests; Pro Host unlocks more.",
+      "Tap Invite to send the link in a text or message, or let guests scan the QR code or type the address and room code. They join from their phone's browser, with nothing to install.",
+      "Guests' picks land in your Up Next with their name on them. They see who's singing and what's on deck, and rate singers with anonymous stars."
+    ]
+  },
+  {
+    "id": "fixes", "emoji": "🛠️", "title": "Quick Fixes",
+    "description": "The five fastest fixes for a mid-party hiccup.",
+    "length": "1:10", "seconds": 70, "duration": "PT1M10S",
+    "file": "MicDrop-Party-Karaoke-06-Quick-Fixes", "vtt": "06-Quick-Fixes.vtt", "poster": "guide-06-quick-fixes",
+    "uploadDate": "2026-12-09T21:22:34+00:00",
+    "steps": [
+      "Video Unavailable or Embedding Disabled? Tap Swap Video under the player: the broken video is hidden and another version loads in seconds.",
+      "Ad before a song? Videos play through YouTube, so people without YouTube Premium may see ads. The walk-up banner gives the next singer time to grab the mic.",
+      "No soundboard or Chaos sounds? Unmute the speaker icon at the top, turn off your phone's silent switch, and check taunts aren't muted. Effects play on the host's phone only."
+    ]
+  },
+  {
+    "id": "chaos", "emoji": "🔥", "title": "Chaos Mode and the Scorecard",
+    "description": "Praise, taunts, the Golden Mic and star ratings.",
+    "length": "1:16", "seconds": 76, "duration": "PT1M16S",
+    "file": "MicDrop-Party-Karaoke-07-Chaos-Mode", "vtt": "07-Chaos-Mode.vtt", "poster": "guide-07-chaos-mode",
+    "uploadDate": "2026-12-09T21:22:39+00:00",
+    "steps": [
+      "Flip the flame in the Party Room banner to Chaos. You can switch back to Standard any time, even mid-party.",
+      "Guests tap Praise or Taunt, and the sound plays from the host's speaker. The Chaos Meter fills, and when it maxes out the screen erupts in confetti.",
+      "Enough praise earns the Golden Mic: bragging rights only, it never changes the score. When the song ends, guests have 15 seconds to rate the singer from 1 to 5 stars."
+    ]
+  }
+]
