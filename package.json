@@ -1,0 +1,8 @@
+{
+  "name": "micdroppartykaraoke-site",
+  "private": true,
+  "description": "Only dependency: @netlify/blobs, used by the AI crawler edge tracker (netlify/edge-functions/ai-bot-tracker.js).",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
