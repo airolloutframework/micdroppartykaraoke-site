@@ -145,7 +145,7 @@
       track('signup_submit')
       let ok = false, text = 'Something went wrong. Please try again later.'
       try {
-        const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, website: $('input[name=website]', f).value }) })
+        const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, trap: $('input[name=trap_q7]', f).value }) })
         const j = await r.json().catch(() => ({}))
         ok = r.ok && j.ok === true; if (j.message) text = j.message
       } catch {}

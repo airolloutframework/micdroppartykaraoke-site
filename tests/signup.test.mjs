@@ -32,7 +32,7 @@ const post = (body, { origin = ORIGIN, type = 'application/json', method = 'POST
 const json = async r => ({ status: r.status, ...(await r.json()) })
 
 test('valid email: creates the subscriber in the group with no status (account double opt-in applies)', async () => {
-  const r = await json(await handler(post({ email: EMAIL, consent: true, website: '' })))
+  const r = await json(await handler(post({ email: EMAIL, consent: true, trap: '' })))
   assert.deepEqual([r.status, r.ok, r.message], [200, true, MESSAGES.ok])
   assert.equal(calls.length, 1)
   assert.equal(calls[0].url, 'https://connect.mailerlite.com/api/subscribers')
@@ -43,7 +43,7 @@ test('valid email: creates the subscriber in the group with no status (account d
 })
 
 test('form-encoded post (no JavaScript) works and returns a small page', async () => {
-  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&website=`, { type: 'application/x-www-form-urlencoded', accept: 'text/html', headers: { referer: 'https://micdroppartykaraoke.com/karaoke-party' } }))
+  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=`, { type: 'application/x-www-form-urlencoded', accept: 'text/html', headers: { referer: 'https://micdroppartykaraoke.com/karaoke-party' } }))
   assert.equal(r.status, 200)
   const html = await r.text()
   assert.match(html, /Check your inbox to confirm your email\./)
@@ -87,7 +87,7 @@ test('missing consent is rejected', async () => {
 })
 
 test('honeypot filled: pretends success, calls nothing', async () => {
-  const r = await json(await handler(post({ email: EMAIL, consent: true, website: 'http://spam.example' })))
+  const r = await json(await handler(post({ email: EMAIL, consent: true, trap: 'http://spam.example' })))
   assert.deepEqual([r.status, r.message], [200, MESSAGES.ok])
   assert.equal(calls.length, 0)
 })

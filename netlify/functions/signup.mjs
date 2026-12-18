@@ -70,7 +70,7 @@ export default async function handler(req) {
   if (!data || typeof data !== 'object') { log('bad-body'); return respond(req, 400, 'later') }
 
   // Honeypot: a bot filled the hidden field. Pretend it worked and do nothing.
-  if (typeof data.website === 'string' && data.website.trim() !== '') { log('honeypot'); return respond(req, 200, 'ok') }
+  if (typeof data.trap === 'string' && data.trap.trim() !== '') { log('honeypot'); return respond(req, 200, 'ok') }
 
   const email = typeof data.email === 'string' ? data.email.trim() : ''
   if (!validEmail(email)) { log('invalid'); return respond(req, 400, 'invalid') }
