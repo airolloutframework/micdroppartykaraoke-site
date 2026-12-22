@@ -1155,11 +1155,11 @@ Source: https://micdroppartykaraoke.com/terms
 
 # Terms of Use
 
-<p class="draft-banner">DRAFT, to be reviewed. These terms are a plain-language draft written for Steve to review. They are not legal advice and are not in effect yet.</p>
-
 ## 1. Who we are
 
-MicDrop Party Karaoke (“the app”) and micdroppartykaraoke.com (“the website”) are made by Blair Apps (“we”, “us”). You can reach us at [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com). By using the app or the website, you agree to these terms.
+MicDrop Party Karaoke (“the app”) and micdroppartykaraoke.com (“the website”) are made by Blair Apps (“we”, “us”). You can reach us at [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com). By using the app, the website or the Party Room join page, you agree to these terms. If you are under 18, please ask a parent or guardian to read them with you.
+
+If you get the app from the Apple App Store, Apple’s [Standard License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## 2. Using the app
 
@@ -1167,21 +1167,21 @@ You may use the app for personal, non-commercial karaoke parties. Please don’t
 
 ## 3. Music and video come from YouTube
 
-The app doesn’t host, upload, download or change any music or video. Songs play from YouTube inside YouTube’s official player, with YouTube’s own controls, branding and ads, so ads may play for people without YouTube Premium. When you search or play videos, you also agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy). The rights to each video belong to its uploader and the rights holders. We are not affiliated with or endorsed by YouTube or Google.
+The app doesn’t host, upload, download or change any karaoke songs or videos. Songs play from YouTube inside YouTube’s official player, with YouTube’s own controls, branding and ads, and YouTube decides when ads play. When you search or play videos, you also agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy). The rights to each video belong to its uploader and the rights holders. We are not affiliated with or endorsed by YouTube or Google.
 
 Some videos may be unavailable, removed or blocked from playing in other apps at any time. We can’t guarantee that any particular song will be available.
 
 ## 4. Party Rooms
 
-If you host a Party Room, you’re responsible for who you invite. You can remove a guest or lock the room at any time. Guests: please choose a friendly nickname and keep requests, reactions and taunts in good fun. Rooms are temporary and we don’t keep room history; see the [privacy policy](/privacy).
+If you host a Party Room, you’re responsible for who you invite. You can remove a guest, lock the room, mute taunts or turn Chaos mode off at any time. Guests: please choose a friendly nickname and keep requests, reactions and taunts in good fun. The app may show “Guest” in place of a nickname that isn’t party-safe. Rooms are temporary and we don’t keep room history; see the [privacy policy](/privacy).
 
 ## 5. Pro Host
 
-Pro Host is an optional, one-time in-app purchase. It’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. Pro Host isn’t a subscription. You can restore it on your devices with Restore Purchases. Features may change over time as the app improves.
+Pro Host is an optional, one-time in-app purchase. It’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. Pro Host isn’t a subscription. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other. Features may change over time as the app improves.
 
 ## 6. Sounds and other content
 
-Sound effects in the app are licensed as listed on the [sound credits](/sound-credits) page. The app’s name, logo, design and code belong to Blair Apps.
+Sound effects in the app are licensed as listed on the [sound credits](/sound-credits) page. The app’s logo, design and code belong to Blair Apps, except for open-source parts, which belong to their authors.
 
 ## 7. No warranty
 
@@ -1193,7 +1193,7 @@ To the extent the law allows, we aren’t liable for indirect or incidental loss
 
 ## 9. Changes
 
-We may update these terms. When we do, we’ll change the “Last updated” date on this page, and important changes will be noted in the app or on the website.
+We may update these terms. When we do, we’ll change the effective date on this page, and the new version applies from that date.
 
 ## 10. Contact
 
