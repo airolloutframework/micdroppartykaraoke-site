@@ -1,7 +1,7 @@
 ---
 title: MicDrop Party Karaoke: The Karaoke Party App for Any Room
 url: https://micdroppartykaraoke.com/
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
@@ -9,7 +9,7 @@ MicDrop Party Karaoke · coming soon
 
 # The karaoke party app that turns any room into a stage.
 
-Sing from your phone or tablet, or put it on the big screen. Pick from 300+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
+Sing from your phone or tablet, or put it on the big screen. Pick from 500+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
 
 🎤 Get notified at launch
 Play in your browser: coming soon
@@ -31,7 +31,7 @@ Mirror your phone or tablet to the TV, or plug in a cable. Stage mode fills the 
 🎡
 
 ### Pick a song or spin
-Browse 300+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Karaoke Roulette pick for you.
+Browse 500+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Karaoke Roulette pick for you.
 
 🎤
 
@@ -42,7 +42,7 @@ Features
 ## Everything a karaoke party needs, in one app
 
 Songbook
-### 300+ karaoke tracks. 10 genres. Zero setup.
+### 500+ karaoke tracks. 10 genres. Zero setup.
 
 MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tracks, from 60s sing-alongs to Christmas classics. Search for anything else and it finds the karaoke version on YouTube.
 
@@ -50,20 +50,20 @@ MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tr
 - Filter by decade or genre, or search any song or artist
 - Save your favorites as a songbook for next time
 
-300+
+500+
 
 karaoke tracks, ready to sing
 
-- 60s (30 tracks)
-- 70s (32 tracks)
-- 80s (32 tracks)
-- 90s (33 tracks)
-- Rock (32 tracks)
-- Country (32 tracks)
+- 60s (60 tracks)
+- 70s (60 tracks)
+- 80s (60 tracks)
+- 90s (60 tracks)
+- Rock (60 tracks)
+- Country (60 tracks)
 - Pop (33 tracks)
 - R&B/Soul (30 tracks)
 - Duets (30 tracks)
-- Christmas (28 tracks)
+- Christmas (60 tracks)
 
 Party Rooms
 ### Guests join from their phones. No app needed.
@@ -88,7 +88,7 @@ Scan, type the code, or tap the Invite link
 Karaoke Roulette
 ### Can’t decide? Let the wheel pick.
 
-Spin the wheel and sing whatever it lands on. Pick the pools you want in the mix, from Party Starters to 80s to Duets, and the wheel never repeats a song. In a hurry? I Feel Lucky picks one instantly.
+Spin the wheel and sing whatever it lands on. Pick the pools you want in the mix, from Party Starters to 80s to Duets, and the wheel never repeats a song. In a hurry? Tap Surprise me in Browse for an instant pick.
 
 - Genre pools you can mix and match
 - No repeats, so the night stays fresh
@@ -173,7 +173,7 @@ No subscription, ever. The free version runs a great party; Pro Host unlocks eve
 $0
 Everything you need for a party night.
 
-- The full songbook of 300+ tracks and the Up Next queue
+- The full songbook of 500+ tracks and the Up Next queue
 
 - Karaoke Roulette with Party Starters plus a few genre pools
 
@@ -181,7 +181,7 @@ Everything you need for a party night.
 
 - Party Rooms with up to 4 guests
 
-- Chaos mode with star votes, plus one praise and one taunt sound
+- Chaos mode with star votes and Chaos rounds, plus one praise and one taunt sound
 
 - Stage mode and one saved songbook
 
@@ -203,9 +203,7 @@ One purchase. Yours to keep.
 
 - The full rows of praise and taunt sounds
 
-- Chaos rounds and chaos meter payoffs
-
-- Fair Order and unlimited songbooks
+- Fair Order, plus unlimited songbooks with backup and restore
 
 - Buy Pro once, use it on all your devices Coming
 
@@ -215,7 +213,7 @@ FAQ
 ## Questions before the first song
 
 ### What is MicDrop Party Karaoke?
-MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your phone, tablet or TV from a songbook of 300+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
+MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your phone, tablet or TV from a songbook of 500+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
 
 ### Do my guests need to download the app?
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.

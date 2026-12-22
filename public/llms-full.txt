@@ -1,6 +1,6 @@
 # MicDrop Party Karaoke: full text
 
-> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 300+ karaoke tracks in 10 genres on your phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
+> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 500+ karaoke tracks in 10 genres on your phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
 
 ## Brand facts
 
@@ -13,11 +13,11 @@
 
 ## What the app does
 
-- Plays karaoke tracks from a built-in songbook of 300+ tracks in 10 genres: 60s, 70s, 80s, 90s, Rock, Country, Pop, R&B/Soul, Duets and Christmas. It can also search YouTube for other songs.
+- Plays karaoke tracks from a built-in songbook of 500+ tracks in 10 genres: 60s, 70s, 80s, 90s, Rock, Country, Pop, R&B/Soul, Duets and Christmas. It can also search YouTube for other songs.
 - Karaoke videos play through YouTube's official player, so ads may play for people without YouTube Premium. The app never hides or skips ads, and it shows no lyrics of its own.
 - Up Next queue: line up singers and songs so everyone gets a turn.
 - Stage mode: the karaoke video full screen for the TV, with a walk-up banner for the next singer.
-- Karaoke Roulette: a wheel picks the genre or song, with no repeats.
+- Karaoke Roulette: a wheel picks the song from the pools you choose, with no repeats. Surprise me, in Browse, picks a song instantly.
 - MicDrop Showdown: a multi-round karaoke contest that ends on a Champion podium.
 - Chaos mode: in a Party Room, guests send praises and taunts that play sounds on the host's speaker, fill a chaos meter, and rate each singer from 1 to 5 stars.
 
@@ -30,8 +30,8 @@
 
 ## Free vs Pro Host
 
-- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
-- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; chaos rounds and chaos meter payoffs; Fair Order; unlimited songbooks.
+- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
+- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore.
 - Coming: buy Pro once and use it on all your devices.
 
 
@@ -94,9 +94,9 @@ From first tap to first song in under a minute.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-01-Quick-Start.mp4
 
-1. Open Browse: 300+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.
-2. Tap a song to play it. Add a singer's name and queue songs in Up Next so everyone gets a turn. Need help with the melody? Flip Guide vocals on.
-3. Open Stage Mode for the karaoke video full screen and a walk-up banner between singers. Want friends to join? Tap Host in the Party Room banner, then Invite.
+1. Open Browse: 500+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.
+2. Tap a song and add a singer's name if you like. Then tap Sing Now, or Add to Queue. Queued songs wait in Up Next, so everyone gets a turn.
+3. Stage opens by itself, with the karaoke video big on screen and a walk-up banner between singers. Need help with the melody? Tap More, then Guide vocals. Want friends to join? Open Games, then tap Invite friends.
 
 ### Transcript
 
@@ -108,9 +108,9 @@ Three easy ways to get the lyrics on the big screen.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-02-Put-It-On-Your-TV.mp4
 
-1. Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage Mode.
+1. Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage.
 2. Use a cable. A cable to the TV's HDMI port skips the Wi-Fi, so nothing drops out: the most reliable choice for a big party.
-3. Use the YouTube app. With YouTube Premium, tap Open in YouTube App on the player bar, then the Cast icon.
+3. Use the YouTube app. In Stage, tap More, then Open in YouTube App, then the Cast icon.
 
 ### Transcript
 
@@ -136,9 +136,9 @@ Let the wheel decide, or turn the night into a game show.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-04-Party-Games.mp4
 
-1. Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? I Feel Lucky picks a song instantly.
+1. Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? Tap Surprise me in Browse and a song is picked for you.
 2. MicDrop Showdown: add your singers and pick 3 rounds for a quick clash. Each round raises the stakes and the final round is worth double points.
-3. When a song ends, tap the crowd's verdict: Good Effort, Nailed It or Mic Drop. In a Party Room, guests' votes preselect it.
+3. When a song ends, the crowd gives its verdict: Good Effort, Nailed It or Mic Drop. Guests in your Party Room vote on their phones. No guests? Ask the room and tap the answer.
 
 ### Transcript
 
@@ -150,9 +150,9 @@ Guests add songs from their own phones.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-05-Party-Rooms.mp4
 
-1. Tap Host in the Party Room banner on Browse. You get a four-letter room code and a QR code. Free hosts invite up to 4 guests; Pro Host unlocks more.
-2. Tap Invite to send the link in a text or message, or let guests scan the QR code or type the address and room code. They join from their phone's browser, with nothing to install.
-3. Guests' picks land in your Up Next with their name on them. They see who's singing and what's on deck, and rate singers with anonymous stars.
+1. Open Games: your Party Room opens by itself. Tap Invite friends to see the four-letter room code and the QR code. Free hosts invite up to 4 guests; Pro Host unlocks unlimited guests.
+2. Send the invite link in a text or message, or let guests scan the QR code or type the address and room code. They join from their phone's browser, with nothing to install.
+3. Guests' picks land in your Up Next with their name on them. They see who's singing and what's on deck, rate singers with anonymous stars, and in Showdown their votes decide the score.
 
 ### Transcript
 
@@ -164,9 +164,9 @@ The five fastest fixes for a mid-party hiccup.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-06-Quick-Fixes.mp4
 
-1. Video Unavailable or Embedding Disabled? Tap Swap Video under the player: the broken video is hidden and another version loads in seconds.
+1. Video Unavailable or Embedding Disabled? Tap Swap Video under the message, and another version loads in seconds. On Stage, it is also under More.
 2. Ad before a song? Videos play through YouTube, so people without YouTube Premium may see ads. The walk-up banner gives the next singer time to grab the mic.
-3. No soundboard or Chaos sounds? Unmute the speaker icon at the top, turn off your phone's silent switch, and check taunts aren't muted. Effects play on the host's phone only.
+3. No soundboard or Chaos sounds? Unmute the speaker icon at the top, turn off your phone's silent switch, and check taunts aren't muted. Still quiet? Open Settings and tap Fix sound. Effects play on the host's phone only.
 
 ### Transcript
 
@@ -178,7 +178,7 @@ Praise, taunts, the Golden Mic and star ratings.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-07-Chaos-Mode.mp4
 
-1. Flip the flame in the Party Room banner to Chaos. You can switch back to Standard any time, even mid-party.
+1. Open Games and switch Open Mic from Classic to Chaos. You can switch back any time, even mid-party.
 2. Guests tap Praise or Taunt, and the sound plays from the host's speaker. The Chaos Meter fills, and when it maxes out the screen erupts in confetti.
 3. Enough praise earns the Golden Mic: bragging rights only, it never changes the score. When the song ends, guests have 15 seconds to rate the singer from 1 to 5 stars.
 
@@ -195,7 +195,7 @@ MicDrop Party Karaoke · coming soon
 
 # The karaoke party app that turns any room into a stage.
 
-Sing from your phone or tablet, or put it on the big screen. Pick from 300+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
+Sing from your phone or tablet, or put it on the big screen. Pick from 500+ karaoke tracks in 10 genres , spin the Roulette, start a Showdown, and let friends join from their phones. Guests never need the app.
 
 🎤 Get notified at launch
 Play in your browser: coming soon
@@ -217,7 +217,7 @@ Mirror your phone or tablet to the TV, or plug in a cable. Stage mode fills the 
 🎡
 
 ### Pick a song or spin
-Browse 300+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Karaoke Roulette pick for you.
+Browse 500+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Karaoke Roulette pick for you.
 
 🎤
 
@@ -228,7 +228,7 @@ Features
 ## Everything a karaoke party needs, in one app
 
 Songbook
-### 300+ karaoke tracks. 10 genres. Zero setup.
+### 500+ karaoke tracks. 10 genres. Zero setup.
 
 MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tracks, from 60s sing-alongs to Christmas classics. Search for anything else and it finds the karaoke version on YouTube.
 
@@ -236,20 +236,20 @@ MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tr
 - Filter by decade or genre, or search any song or artist
 - Save your favorites as a songbook for next time
 
-300+
+500+
 
 karaoke tracks, ready to sing
 
-- 60s (30 tracks)
-- 70s (32 tracks)
-- 80s (32 tracks)
-- 90s (33 tracks)
-- Rock (32 tracks)
-- Country (32 tracks)
+- 60s (60 tracks)
+- 70s (60 tracks)
+- 80s (60 tracks)
+- 90s (60 tracks)
+- Rock (60 tracks)
+- Country (60 tracks)
 - Pop (33 tracks)
 - R&B/Soul (30 tracks)
 - Duets (30 tracks)
-- Christmas (28 tracks)
+- Christmas (60 tracks)
 
 Party Rooms
 ### Guests join from their phones. No app needed.
@@ -274,7 +274,7 @@ Scan, type the code, or tap the Invite link
 Karaoke Roulette
 ### Can’t decide? Let the wheel pick.
 
-Spin the wheel and sing whatever it lands on. Pick the pools you want in the mix, from Party Starters to 80s to Duets, and the wheel never repeats a song. In a hurry? I Feel Lucky picks one instantly.
+Spin the wheel and sing whatever it lands on. Pick the pools you want in the mix, from Party Starters to 80s to Duets, and the wheel never repeats a song. In a hurry? Tap Surprise me in Browse for an instant pick.
 
 - Genre pools you can mix and match
 - No repeats, so the night stays fresh
@@ -359,7 +359,7 @@ No subscription, ever. The free version runs a great party; Pro Host unlocks eve
 $0
 Everything you need for a party night.
 
-- The full songbook of 300+ tracks and the Up Next queue
+- The full songbook of 500+ tracks and the Up Next queue
 
 - Karaoke Roulette with Party Starters plus a few genre pools
 
@@ -367,7 +367,7 @@ Everything you need for a party night.
 
 - Party Rooms with up to 4 guests
 
-- Chaos mode with star votes, plus one praise and one taunt sound
+- Chaos mode with star votes and Chaos rounds, plus one praise and one taunt sound
 
 - Stage mode and one saved songbook
 
@@ -389,9 +389,7 @@ One purchase. Yours to keep.
 
 - The full rows of praise and taunt sounds
 
-- Chaos rounds and chaos meter payoffs
-
-- Fair Order and unlimited songbooks
+- Fair Order, plus unlimited songbooks with backup and restore
 
 - Buy Pro once, use it on all your devices Coming
 
@@ -401,7 +399,7 @@ FAQ
 ## Questions before the first song
 
 ### What is MicDrop Party Karaoke?
-MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your phone, tablet or TV from a songbook of 300+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
+MicDrop Party Karaoke is a karaoke party app for iPhone, iPad and Android, with a web version on the way. It plays karaoke tracks on your phone, tablet or TV from a songbook of 500+ tracks in 10 genres, and adds party games: Karaoke Roulette, the MicDrop Showdown contest and Chaos mode. Friends join a Party Room from their own phones to add songs and vote.
 
 ### Do my guests need to download the app?
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.
@@ -427,7 +425,7 @@ Source: https://micdroppartykaraoke.com/karaoke-at-home
 
 # Karaoke at home: how to set up a great night
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-22.
 
 You can do karaoke at home with just a TV and a phone or tablet: play karaoke videos on the TV, line up the singers, and let everyone sing along. You don’t need a karaoke machine. Microphones and a speaker make it louder and more fun, but they’re optional, and most of a good home karaoke night comes down to sound balance and keeping the turns moving.
 
@@ -457,7 +455,7 @@ This setup takes about 15 minutes the first time, and two minutes after that.
 
 ## Home karaoke without a machine: the app way
 
-A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 300+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
+A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 500+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
 
 Two features make a home night run smoother:
 
@@ -845,7 +843,7 @@ Source: https://micdroppartykaraoke.com/karaoke-roulette
 
 # Karaoke Roulette: spin the wheel, sing what it picks
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-22.
 
 Karaoke Roulette is a party game where a wheel picks what you sing. The singer spins, the wheel lands on a genre or a song, and they have to perform it, no swaps allowed. It ends the “I don’t know what to sing” stall, gets shy guests to the mic, and gives every turn a moment of suspense.
 
@@ -889,17 +887,17 @@ Once your group knows the basics, try a twist:
 
 ## Karaoke Roulette in MicDrop Party Karaoke
 
-MicDrop Party Karaoke has Karaoke Roulette built in. You choose which pools of songs go in the mix, from the gold Party Starters to genre pools, then tap Spin. The wheel picks a song from the 300+ track songbook and never repeats one, and if you’re in a hurry, I Feel Lucky picks a song instantly.
+MicDrop Party Karaoke has Karaoke Roulette built in. You choose which pools of songs go in the mix, from the gold Party Starters to genre pools, then tap Spin. The wheel picks a song from the 500+ track songbook with no repeats. If you’re in a hurry, tap Surprise me in Browse to get a song instantly.
 
 The free version includes Party Starters plus a few genre pools. Pro Host, a one-time $4.99 unlock, adds every pool, the Mercy Re-Spin for the singer who really can’t face their song, twist wedges, and custom wedges you write yourself.
 
-With the TV in Stage mode, the whole room watches the wheel spin, and the karaoke video starts as soon as it stops.
+With the TV in Stage mode, the whole room watches the wheel spin, and the karaoke video starts when the host taps Sing it.
 
 ## Random karaoke song generator vs. a wheel
 
 A random song generator and a wheel do the same job: they pick a song so you don’t have to. The difference is the show. A generator gives you an answer instantly; a wheel gives the room five seconds of suspense, a cheer when it lands, and a story for later. At a party, the wheel wins.
 
-If you just need a quick pick for yourself, a random generator or an “I Feel Lucky” button is the fastest way to get singing.
+If you just need a quick pick for yourself, a random generator or a “Surprise me” button is the fastest way to get singing.
 
 ## Karaoke Roulette for different crowds
 
@@ -956,7 +954,7 @@ MicDrop Party Karaoke is the karaoke party app that turns any room into a stage,
 
 ## Short description
 
-MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 300+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s coming soon to iPhone, iPad and Android, with a web version to follow.
+MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 500+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s coming soon to iPhone, iPad and Android, with a web version to follow.
 
 ## Key facts
 
@@ -965,7 +963,7 @@ MicDrop Party Karaoke turns any living room into a karaoke night. It plays a son
 | Developer | Blair Apps |
 | Platforms | iPhone, iPad, Android (coming soon); web (coming later) |
 | Price | Free; Pro Host $4.99 one time |
-| Songbook | 300+ karaoke tracks in 10 genres |
+| Songbook | 500+ karaoke tracks in 10 genres |
 | Guests | Join from any phone browser, no app needed |
 | Website | https://micdroppartykaraoke.com |
 

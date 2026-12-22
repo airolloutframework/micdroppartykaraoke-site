@@ -1,13 +1,13 @@
 ---
 title: Karaoke at Home: Easy Setup Guide | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/karaoke-at-home
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
 # Karaoke at home: how to set up a great night
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-22.
 
 You can do karaoke at home with just a TV and a phone or tablet: play karaoke videos on the TV, line up the singers, and let everyone sing along. You don’t need a karaoke machine. Microphones and a speaker make it louder and more fun, but they’re optional, and most of a good home karaoke night comes down to sound balance and keeping the turns moving.
 
@@ -37,7 +37,7 @@ This setup takes about 15 minutes the first time, and two minutes after that.
 
 ## Home karaoke without a machine: the app way
 
-A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 300+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
+A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 500+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
 
 Two features make a home night run smoother:
 

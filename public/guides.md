@@ -1,7 +1,7 @@
 ---
 title: Video Guides | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/guides
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
@@ -15,9 +15,9 @@ From first tap to first song in under a minute.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-01-Quick-Start.mp4
 
-1. Open Browse: 300+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.
-2. Tap a song to play it. Add a singer's name and queue songs in Up Next so everyone gets a turn. Need help with the melody? Flip Guide vocals on.
-3. Open Stage Mode for the karaoke video full screen and a walk-up banner between singers. Want friends to join? Tap Host in the Party Room banner, then Invite.
+1. Open Browse: 500+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.
+2. Tap a song and add a singer's name if you like. Then tap Sing Now, or Add to Queue. Queued songs wait in Up Next, so everyone gets a turn.
+3. Stage opens by itself, with the karaoke video big on screen and a walk-up banner between singers. Need help with the melody? Tap More, then Guide vocals. Want friends to join? Open Games, then tap Invite friends.
 
 ### Transcript
 
@@ -29,9 +29,9 @@ Three easy ways to get the lyrics on the big screen.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-02-Put-It-On-Your-TV.mp4
 
-1. Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage Mode.
+1. Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage.
 2. Use a cable. A cable to the TV's HDMI port skips the Wi-Fi, so nothing drops out: the most reliable choice for a big party.
-3. Use the YouTube app. With YouTube Premium, tap Open in YouTube App on the player bar, then the Cast icon.
+3. Use the YouTube app. In Stage, tap More, then Open in YouTube App, then the Cast icon.
 
 ### Transcript
 
@@ -57,9 +57,9 @@ Let the wheel decide, or turn the night into a game show.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-04-Party-Games.mp4
 
-1. Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? I Feel Lucky picks a song instantly.
+1. Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? Tap Surprise me in Browse and a song is picked for you.
 2. MicDrop Showdown: add your singers and pick 3 rounds for a quick clash. Each round raises the stakes and the final round is worth double points.
-3. When a song ends, tap the crowd's verdict: Good Effort, Nailed It or Mic Drop. In a Party Room, guests' votes preselect it.
+3. When a song ends, the crowd gives its verdict: Good Effort, Nailed It or Mic Drop. Guests in your Party Room vote on their phones. No guests? Ask the room and tap the answer.
 
 ### Transcript
 
@@ -71,9 +71,9 @@ Guests add songs from their own phones.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-05-Party-Rooms.mp4
 
-1. Tap Host in the Party Room banner on Browse. You get a four-letter room code and a QR code. Free hosts invite up to 4 guests; Pro Host unlocks more.
-2. Tap Invite to send the link in a text or message, or let guests scan the QR code or type the address and room code. They join from their phone's browser, with nothing to install.
-3. Guests' picks land in your Up Next with their name on them. They see who's singing and what's on deck, and rate singers with anonymous stars.
+1. Open Games: your Party Room opens by itself. Tap Invite friends to see the four-letter room code and the QR code. Free hosts invite up to 4 guests; Pro Host unlocks unlimited guests.
+2. Send the invite link in a text or message, or let guests scan the QR code or type the address and room code. They join from their phone's browser, with nothing to install.
+3. Guests' picks land in your Up Next with their name on them. They see who's singing and what's on deck, rate singers with anonymous stars, and in Showdown their votes decide the score.
 
 ### Transcript
 
@@ -85,9 +85,9 @@ The five fastest fixes for a mid-party hiccup.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-06-Quick-Fixes.mp4
 
-1. Video Unavailable or Embedding Disabled? Tap Swap Video under the player: the broken video is hidden and another version loads in seconds.
+1. Video Unavailable or Embedding Disabled? Tap Swap Video under the message, and another version loads in seconds. On Stage, it is also under More.
 2. Ad before a song? Videos play through YouTube, so people without YouTube Premium may see ads. The walk-up banner gives the next singer time to grab the mic.
-3. No soundboard or Chaos sounds? Unmute the speaker icon at the top, turn off your phone's silent switch, and check taunts aren't muted. Effects play on the host's phone only.
+3. No soundboard or Chaos sounds? Unmute the speaker icon at the top, turn off your phone's silent switch, and check taunts aren't muted. Still quiet? Open Settings and tap Fix sound. Effects play on the host's phone only.
 
 ### Transcript
 
@@ -99,7 +99,7 @@ Praise, taunts, the Golden Mic and star ratings.
 
 Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-07-Chaos-Mode.mp4
 
-1. Flip the flame in the Party Room banner to Chaos. You can switch back to Standard any time, even mid-party.
+1. Open Games and switch Open Mic from Classic to Chaos. You can switch back any time, even mid-party.
 2. Guests tap Praise or Taunt, and the sound plays from the host's speaker. The Chaos Meter fills, and when it maxes out the screen erupts in confetti.
 3. Enough praise earns the Golden Mic: bragging rights only, it never changes the score. When the song ends, guests have 15 seconds to rate the singer from 1 to 5 stars.
 

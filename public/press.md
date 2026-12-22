@@ -1,7 +1,7 @@
 ---
 title: Press Kit | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/press
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
@@ -17,7 +17,7 @@ MicDrop Party Karaoke is the karaoke party app that turns any room into a stage,
 
 ## Short description
 
-MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 300+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s coming soon to iPhone, iPad and Android, with a web version to follow.
+MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 500+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s coming soon to iPhone, iPad and Android, with a web version to follow.
 
 ## Key facts
 
@@ -26,7 +26,7 @@ MicDrop Party Karaoke turns any living room into a karaoke night. It plays a son
 | Developer | Blair Apps |
 | Platforms | iPhone, iPad, Android (coming soon); web (coming later) |
 | Price | Free; Pro Host $4.99 one time |
-| Songbook | 300+ karaoke tracks in 10 genres |
+| Songbook | 500+ karaoke tracks in 10 genres |
 | Guests | Join from any phone browser, no app needed |
 | Website | https://micdroppartykaraoke.com |
 

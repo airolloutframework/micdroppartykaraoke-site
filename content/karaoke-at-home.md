@@ -8,7 +8,7 @@ h1: Karaoke at home: <em>how to set up</em> a great night
 keyword: karaoke at home
 crumb: Karaoke at home
 teaser: The simple setup: a TV, a phone, and the sound tips that matter.
-updated: 2026-12-11
+updated: 2026-12-22
 published: 2026-12-11
 howto: How to set up karaoke at home
 howtoName: How to set up karaoke at home with a TV and a phone
@@ -43,7 +43,7 @@ This setup takes about 15 minutes the first time, and two minutes after that.
 
 ## Home karaoke without a machine: the app way
 
-A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 300+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
+A karaoke app does the jobs a machine used to do: it finds the songs, shows them on the screen and keeps the queue. MicDrop Party Karaoke, for example, opens with a songbook of 500+ karaoke tracks in 10 genres, from 60s sing-alongs to Christmas classics, and finds other songs on YouTube when you search.
 
 Two features make a home night run smoother:
 

@@ -1,13 +1,13 @@
 ---
 title: Karaoke Roulette: Spin the Wheel and Sing | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/karaoke-roulette
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
 # Karaoke Roulette: spin the wheel, sing what it picks
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-22.
 
 Karaoke Roulette is a party game where a wheel picks what you sing. The singer spins, the wheel lands on a genre or a song, and they have to perform it, no swaps allowed. It ends the “I don’t know what to sing” stall, gets shy guests to the mic, and gives every turn a moment of suspense.
 
@@ -51,17 +51,17 @@ Once your group knows the basics, try a twist:
 
 ## Karaoke Roulette in MicDrop Party Karaoke
 
-MicDrop Party Karaoke has Karaoke Roulette built in. You choose which pools of songs go in the mix, from the gold Party Starters to genre pools, then tap Spin. The wheel picks a song from the 300+ track songbook and never repeats one, and if you’re in a hurry, I Feel Lucky picks a song instantly.
+MicDrop Party Karaoke has Karaoke Roulette built in. You choose which pools of songs go in the mix, from the gold Party Starters to genre pools, then tap Spin. The wheel picks a song from the 500+ track songbook with no repeats. If you’re in a hurry, tap Surprise me in Browse to get a song instantly.
 
 The free version includes Party Starters plus a few genre pools. Pro Host, a one-time $4.99 unlock, adds every pool, the Mercy Re-Spin for the singer who really can’t face their song, twist wedges, and custom wedges you write yourself.
 
-With the TV in Stage mode, the whole room watches the wheel spin, and the karaoke video starts as soon as it stops.
+With the TV in Stage mode, the whole room watches the wheel spin, and the karaoke video starts when the host taps Sing it.
 
 ## Random karaoke song generator vs. a wheel
 
 A random song generator and a wheel do the same job: they pick a song so you don’t have to. The difference is the show. A generator gives you an answer instantly; a wheel gives the room five seconds of suspense, a cheer when it lands, and a story for later. At a party, the wheel wins.
 
-If you just need a quick pick for yourself, a random generator or an “I Feel Lucky” button is the fastest way to get singing.
+If you just need a quick pick for yourself, a random generator or a “Surprise me” button is the fastest way to get singing.
 
 ## Karaoke Roulette for different crowds
 

@@ -9,11 +9,11 @@
 
 ## What the app does
 
-- Plays karaoke tracks from a built-in songbook of 300+ tracks in 10 genres: 60s, 70s, 80s, 90s, Rock, Country, Pop, R&B/Soul, Duets and Christmas. It can also search YouTube for other songs.
+- Plays karaoke tracks from a built-in songbook of 500+ tracks in 10 genres: 60s, 70s, 80s, 90s, Rock, Country, Pop, R&B/Soul, Duets and Christmas. It can also search YouTube for other songs.
 - Karaoke videos play through YouTube's official player, so ads may play for people without YouTube Premium. The app never hides or skips ads, and it shows no lyrics of its own.
 - Up Next queue: line up singers and songs so everyone gets a turn.
 - Stage mode: the karaoke video full screen for the TV, with a walk-up banner for the next singer.
-- Karaoke Roulette: a wheel picks the genre or song, with no repeats.
+- Karaoke Roulette: a wheel picks the song from the pools you choose, with no repeats. Surprise me, in Browse, picks a song instantly.
 - MicDrop Showdown: a multi-round karaoke contest that ends on a Champion podium.
 - Chaos mode: in a Party Room, guests send praises and taunts that play sounds on the host's speaker, fill a chaos meter, and rate each singer from 1 to 5 stars.
 
@@ -26,6 +26,6 @@
 
 ## Free vs Pro Host
 
-- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
-- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; chaos rounds and chaos meter payoffs; Fair Order; unlimited songbooks.
+- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
+- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore.
 - Coming: buy Pro once and use it on all your devices.
