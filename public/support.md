@@ -1,7 +1,7 @@
 ---
 title: Support | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/support
-updated: 2026-12-11
+updated: 2026-12-22
 publisher: Blair Apps
 ---
 
@@ -15,31 +15,31 @@ Contact Support. Have a question, bug report, or song suggestion? Email us and i
 
 ### 1. How do I restore my MicDrop Pro Host purchase on a new device?
 
-Open MicDrop Party Karaoke , tap the Songbook tab in the bottom bar, scroll to the Pro Host section, and tap Restore Purchases while signed into the same Apple ID or Google Play account used for the original purchase.
+Open MicDrop Party Karaoke , tap the gear (top right), then tap Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
 
-Some YouTube uploaders restrict third-party playback. Tap Swap Video beneath the player to hide that video and search for an alternate karaoke track, or open the video in the YouTube app.
+Some YouTube uploaders restrict third-party playback. Tap Swap Video in the message under the video to find another version. On the Stage, you can also tap More , then Swap Video or Open in YouTube App .
 
 ### 3. How do I eliminate vocal delay with wireless microphones?
 
-Avoid Bluetooth speakers for karaoke, since Bluetooth adds 150 to 300 ms of latency. Plug your wireless microphone receiver directly into a PA speaker or mixer, and connect your TV or iPad audio output to the PA with a wired cable.
+Keep the microphones separate from the music. Plug your wireless microphone receiver into its own speaker or a mixer, never through Bluetooth. The app only plays the backing track, so your voice never travels through the phone. If you watch the lyrics on a phone or tablet, a Bluetooth speaker is fine for the music. If you watch on a TV, let the TV play the music through its own speakers or a wired connection.
 
 ### 4. Why isn't the Crowd Soundboard making sound?
 
-Make sure the speaker icon in the app's header is unmuted, and that your phone's Silent switch or Silent Mode is off, since iOS can mute sound effects when Silent Mode is on.
+Make sure the speaker icon in the app's header is unmuted, and that your phone's Silent switch or Silent Mode is off, since iOS can mute sound effects when Silent Mode is on. Still quiet? Tap the gear (top right), then Fix sound . The free version includes the Crowd cheer sound; Pro Host unlocks the full soundboard.
 
 ### 5. How do I use MicDrop Party Karaoke on an iPad without a TV?
 
-Place your iPad on a stand or table. The app switches to Tabletop Stage split-screen mode, with the lyric video and Crowd Soundboard on one side and the Songbook, Roulette wheel, and Up Next queue on the other.
+Place your iPad on a stand or table and turn it sideways. The app splits the screen by itself: the lyric video and the Crowd Soundboard on one side, and Browse , Up Next , Games and Help on the other. If the Stage fills the screen, tap Exit Stage to see both sides.
 
 ### 6. How do guests join a Party Room?
 
-On the host's phone, open the Party Room. Guests can scan the QR code with their camera, go to micdroppartykaraoke.com/join and type the four-letter code, or open the app and tap Join. The host can also tap Invite friends to send the link by text, WhatsApp, AirDrop or email; the link opens the join page with the code filled in. Nothing to install for guests.
+On the host's phone, tap Games . The Party Room opens by itself. Tap Invite friends to see the QR code and the four-letter code. Guests can scan the QR code with their phone's camera, or go to micdroppartykaraoke.com/join and type the code. The host can also tap Share invite to send a link by text, WhatsApp, AirDrop or email; the link opens the join page with the code filled in. Guests join in their phone's browser, with nothing to install. Free rooms hold up to 4 guests; Pro Host removes the limit.
 
 ### 7. What is Chaos mode?
 
-Chaos mode is a Party Room mode the host can turn on or off at any time. During each song every guest gets one praise and one taunt (three each in a host "Chaos round"), which play a short sound on the host's speaker and fill the chaos meter. Taunts are just for fun: they never lower a score, and the host can mute them. When a song ends, guests have 15 seconds to give the singer 1 to 5 stars. The vote is anonymous, it needs at least two votes, and the next singer never waits for it. When enough of the room praises a singer, they earn the Golden Mic .
+Chaos mode is a Party Room mode the host can turn on or off at any time: tap Games , then switch Open Mic from Classic to Chaos. During each song every guest gets one praise and one taunt (three each in a host "Chaos round"), which play a short sound on the host's speaker and fill the chaos meter. Taunts are just for fun: they never lower a score, and the host can mute them. When a song ends, in Classic or Chaos, guests have 15 seconds to give the singer 1 to 5 stars. The vote is anonymous, it needs at least two votes when two or more guests can vote, and the next singer never waits for it. (In a Showdown, guests vote on the verdict instead.) When enough of the room praises a singer, they earn the Golden Mic .
 
 ### 8. About content and YouTube
 
