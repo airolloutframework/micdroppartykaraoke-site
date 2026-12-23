@@ -431,7 +431,7 @@ function renderHome(p) {
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
     .replace('{{genres}}', genreTiles())
     .replace('{{tiles}}', TILES)
-    .replace('{{guides}}', ['quick-start', 'games', 'party-room'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
+    .replace('{{guides}}', ['web-sing', 'web-games', 'web-invite'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
     .replace(/\{\{shot:(\w[\w-]*)\|([^}]+)\}\}/g, (_, f, alt) => shot(f, alt))
   return shell(p, h)
 }

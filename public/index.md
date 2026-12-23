@@ -35,7 +35,7 @@ Browse 500+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Kara
 ### Sing, score, repeat
 Friends join from their phones to add songs and vote. Up Next keeps the turns fair while the crowd cheers you on.
 
-See all 7 video guides →
+See all 13 video guides →
 
 Features
 ## Everything a karaoke party needs, in one app

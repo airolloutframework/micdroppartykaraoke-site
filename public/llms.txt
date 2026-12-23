@@ -71,7 +71,7 @@ Titles and artists, each with a link that opens the song ready to sing.
 
 ## The app
 
-- [Guides](https://micdroppartykaraoke.com/guides): Seven short MicDrop Party Karaoke video guides: quick start, putting karaoke on your TV, sound setup, party games, Party Rooms, quick fixes and Chaos mode. Markdown: https://micdroppartykaraoke.com/guides.md
+- [Guides](https://micdroppartykaraoke.com/guides): Short MicDrop Party Karaoke video guides for your browser, TV and phone: first song, inviting friends, Roulette, Showdown, Chaos mode and quick fixes. Markdown: https://micdroppartykaraoke.com/guides.md
 - [Home](https://micdroppartykaraoke.com/): The karaoke party app you can play free in your browser: 500+ tracks in 10 genres, Karaoke Roulette, Showdowns and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
 - [Sing in the browser](https://micdroppartykaraoke.com/play/): the free browser version. Add ?song=<song id> to open one song ready to sing, or ?night=80s for a ready-made set.
 - [Join a Party Room](https://micdroppartykaraoke.com/join): the web page guests use to join a room by its 4-letter code. No app needed.

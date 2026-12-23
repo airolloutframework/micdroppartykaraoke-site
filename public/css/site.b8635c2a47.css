@@ -816,6 +816,9 @@ p{margin:0 0 1em}
   background:linear-gradient(180deg,var(--gold-hi),var(--gold));box-shadow:0 0 0 6px rgba(15,23,42,.55),0 10px 30px rgba(0,0,0,.5);transition:transform .2s}
 .facade:hover .play{transform:scale(1.08)}
 .facade .play svg{width:30px;height:30px;margin-left:5px}
+/* Covers with a big title: the play button waits in the corner, so the words stay readable */
+.facade:has(img[src*="guide-web"]) .play{left:14px;top:auto;bottom:14px;width:60px;height:60px;margin:0}
+.facade:has(img[src*="guide-web"]) .play svg{width:24px;height:24px;margin-left:4px}
 .facade .len{position:absolute;right:12px;bottom:12px;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.75);color:#fff;font-weight:700;font-size:13px}
 .guide video{width:100%;aspect-ratio:16/9;background:#000}
 .guide-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px}

@@ -1,13 +1,13 @@
 ---
 title: Video Guides | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/guides
-updated: 2026-12-22
+updated: 2026-12-23
 publisher: Blair Apps
 ---
 
 # MicDrop Party Karaoke video guides
 
-Seven short videos, each under a minute and a half, show you how to use MicDrop Party Karaoke: getting your first song going, putting it on the TV, getting great sound, running the party games and Party Rooms, and fixing the usual hiccups. Every video has captions, and the full transcript is under each one.
+Thirteen short videos, each under a minute and a half, show you how to use MicDrop Party Karaoke. Six are for the free browser version on your computer or TV, and seven are for the phone app. They cover your first song, the big screen, inviting friends, the party games, Chaos mode and quick fixes. Every video has captions, and the full transcript is under each one.
 
 ## Phone app: 60-Second Quick Start (1:15)
 
@@ -106,3 +106,95 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 ### Transcript
 
 Ready to turn your party into chaos? Chaos mode lets your guests cheer, tease and score every singer, right from their phones. First, open the Games tab and switch Open Mic from Classic to Chaos. You can switch back any time, even mid-party. Second, guests tap Praise or Taunt on their phones. The sound blasts from the host's speaker, so everyone hears it together. Each guest gets one praise and one taunt per song. As the cheers and jeers pile up, the Chaos Meter fills, and when it maxes out, the screen erupts in confetti. Third, when enough of the room praises a singer, they earn the Golden Mic. It's bragging rights only, and it never changes their score. Fourth, when the song ends, guests have fifteen seconds to rate the singer from one to five stars. Votes are anonymous, and the host only sees the average. You're in charge, too. Mute taunts any time, or switch on a Chaos Round for a song with looser limits.
+
+## In your browser: Sing in Your Browser (0:54)
+
+From opening the page to grabbing the mic, in under a minute.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-01-Sing-In-Your-Browser.mp4
+
+1. Go to micdroppartykaraoke.com/play and choose Sing a Song. Pick a decade, choose Starters for crowd-pleasers, or search any song or artist.
+2. Pick a song and add the singer's name. Then choose Sing Now, or Add to Queue to line up the next singer in Up Next.
+3. Your song opens on the Stage with the karaoke video big on screen. Want help with the melody? Choose Guide vocals.
+4. In a hurry? Pick a ready-made night, like 80s Night, and eight songs line up at once.
+
+### Transcript
+
+Want to sing karaoke right now? Open your browser. This is MicDrop Party Karaoke: no download, no sign-up, and it's free. Go to micdroppartykaraoke.com slash play, and click Sing a Song. Five hundred karaoke songs are waiting. Pick a decade, click Starters for crowd-pleasers, or search for any song or artist. Click a song and add the singer's name. Click Sing Now, or Add to Queue to line up the next singer in Up Next. Your song opens on the Stage, with the karaoke video big on screen. Want help with the melody? Click Guide vocals. In a hurry? Pick a ready-made night, like Eighties Night, and one click lines up eight songs. Grab the mic, and you're on.
+
+## In your browser: Turn Your TV Into a Stage (0:52)
+
+Put your computer on the TV and run the show from the keyboard.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-02-Turn-Your-TV-Into-A-Stage.mp4
+
+1. Plug your computer into the TV with an HDMI cable. In Chrome you can also cast the tab to a TV that supports it.
+2. Pick a song, open the Stage, then click Full screen.
+3. Use the keyboard: Space plays or pauses, N calls the next singer, F is full screen and / jumps to search.
+4. Let the TV play the music, and plug microphones into their own speaker.
+
+### Transcript
+
+The best karaoke screen in your house is already on the wall. Let's fill it with MicDrop Party Karaoke. Plug your computer into the TV with an HDMI cable. That's the most reliable way. Using Chrome? You can also cast the tab to a TV that supports it. Pick a song, open the Stage, then click Full screen. The video goes big, and the name of the next singer glows underneath, never on top of the video. Now run the whole show from the keyboard. Space plays or pauses. N calls the next singer. F is full screen. And the slash key jumps straight to search. Let the TV play the music, plug your microphones into their own speaker, and let the show begin.
+
+## In your browser: Invite Your Friends (0:49)
+
+Friends join from their own phones, with no app and no account.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-03-Invite-Your-Friends.mp4
+
+1. Click Invite friends, and your party opens.
+2. Friends scan the code, tap your invite link, or go to micdroppartykaraoke.com/join and type the 4 letters.
+3. They request songs, cheer the singer and rate each song from one to five stars. Votes are anonymous.
+4. Up to four friends can join for free. Bigger parties are part of Pro Host, coming to the web.
+
+### Transcript
+
+Stop passing the laptop around. Let your friends join from their own phones. Click Invite friends, and your party opens. They can scan the code, tap your invite link, or go to micdroppartykaraoke.com slash join and type four letters. No app, and no account. Now they can request songs, and every pick lands in your Up Next with their name on it. They can cheer the singer, too. When a song ends, everyone gets fifteen seconds to rate it, from one to five stars. Votes are anonymous, so be honest. Or be kind. Up to four friends can join for free. Bigger parties are part of Pro Host, which is coming to the web.
+
+## In your browser: Roulette and Showdown (1:01)
+
+Let the wheel pick the song, then crown a MicDrop Champion.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-04-Roulette-And-Showdown.mp4
+
+1. Open Games, click Roulette, then click Spin. Party Starters, 80s, Pop and Rock are free to spin.
+2. For a contest, start a MicDrop Showdown. Add your players and play three rounds. The finale counts double.
+3. After each song the crowd decides: Good Effort, Nailed It or Mic Drop. Then the podium rises for your Champion.
+4. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, coming to the web.
+
+### Transcript
+
+Nobody can pick a song? Good. That's what the wheel is for. Open Games and click Roulette. Click Spin, and the wheel picks your song. No repeats, so every spin is a fresh surprise. Party Starters, Eighties, Pop and Rock are all free to spin. Ready to compete? Start a MicDrop Showdown. Add your players, and play three rounds. Every round is worth more, and the finale counts double. After each song, the crowd gives its verdict: Good Effort, Nailed It, or Mic Drop. Friends vote on their phones, or you ask the room and click the answer. Then the lights go down, the podium rises, and your MicDrop Champion takes a bow. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, coming to the web.
+
+## In your browser: Chaos Mode in Your Browser (0:52)
+
+Praise, playful taunts and a meter that makes the screen erupt.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-05-Chaos-Mode.mp4
+
+1. Invite your friends, open Games, and click Chaos.
+2. Every guest gets one praise and one taunt for each song. They tap on their phone, and the sound plays from your screen.
+3. Fill the Chaos Meter and the whole screen erupts. When enough guests praise a singer, they win the Golden Mic.
+4. Taunts never change a score, and you can mute them with one click.
+
+### Transcript
+
+Your friends are polite. Let's fix that. This is Chaos mode. Invite your friends, open Games, and click Chaos. Now every guest gets one praise and one taunt for each song. They tap on their phone, and the sound blasts from your screen. A crowd cheer if they love it. A big boo if they don't. Every tap fills the Chaos Meter. Fill it up, and the whole screen erupts. And when enough guests praise a singer, they win the Golden Mic. Taunts are just for fun, and never change a score. Too much? Mute taunts with one click. Crowd cheer and boo are free. More sounds are part of Pro Host, coming to the web.
+
+## In your browser: Five Fast Fixes (0:58)
+
+Quick answers when something stops working.
+
+Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Karaoke-Web-06-Fast-Fixes.mp4
+
+1. Video won't play? On the Stage, click More, then Swap Video.
+2. An ad comes on? The videos play from YouTube, so ads can show. Use the break to get the next singer ready.
+3. Song stopped when you changed tabs? Come back and click Keep singing.
+4. No sound effects? Check the speaker button at the top, and your computer's volume.
+5. A friend can't join? Check the four letters. Free parties hold up to four guests.
+6. Closed the page? Open it again in the same browser. Your songs are still in line.
+
+### Transcript
+
+Something not working? Here are five fast fixes for MicDrop Party Karaoke in your browser. One. The video won't play? On the Stage, click More, then Swap Video. We'll find another version. Two. An ad comes on? The videos play from YouTube, so ads can show. Use the break to get the next singer ready. Three. The song stopped when you changed tabs? Come back and click Keep singing. Four. No sound effects? Check the speaker button at the top, and your computer's volume. Five. A friend can't join? Check the four letters, and remember that free parties hold up to four guests. And if you close the page by accident, open it again in the same browser. Your songs are still in line. Now, where were we?

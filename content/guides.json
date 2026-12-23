@@ -1,9 +1,15 @@
 [
   {
-    "id": "quick-start", "emoji": "🚀", "title": "60-Second Quick Start",
+    "id": "quick-start",
+    "emoji": "🚀",
+    "title": "60-Second Quick Start",
     "description": "From first tap to first song in under a minute.",
-    "length": "1:15", "seconds": 75, "duration": "PT1M15S",
-    "file": "MicDrop-Party-Karaoke-01-Quick-Start", "vtt": "01-Quick-Start.vtt", "poster": "guide-01-quick-start",
+    "length": "1:15",
+    "seconds": 75,
+    "duration": "PT1M15S",
+    "file": "MicDrop-Party-Karaoke-01-Quick-Start",
+    "vtt": "01-Quick-Start.vtt",
+    "poster": "guide-01-quick-start",
     "uploadDate": "2026-12-09T21:22:38+00:00",
     "steps": [
       "Open Browse: 500+ karaoke songs are ready, no account needed. Tap ★ Starters for crowd-pleasers, filter by decade or genre, or search any song or artist.",
@@ -12,10 +18,16 @@
     ]
   },
   {
-    "id": "tv", "emoji": "📺", "title": "Put It On Your TV",
+    "id": "tv",
+    "emoji": "📺",
+    "title": "Put It On Your TV",
     "description": "Three easy ways to get the lyrics on the big screen.",
-    "length": "1:12", "seconds": 72, "duration": "PT1M12S",
-    "file": "MicDrop-Party-Karaoke-02-Put-It-On-Your-TV", "vtt": "02-Put-It-On-Your-TV.vtt", "poster": "guide-02-put-it-on-your-tv",
+    "length": "1:12",
+    "seconds": 72,
+    "duration": "PT1M12S",
+    "file": "MicDrop-Party-Karaoke-02-Put-It-On-Your-TV",
+    "vtt": "02-Put-It-On-Your-TV.vtt",
+    "poster": "guide-02-put-it-on-your-tv",
     "uploadDate": "2026-12-09T21:22:39+00:00",
     "steps": [
       "Mirror your screen. iPhone or iPad: Control Center › Screen Mirroring › your TV. Android: Smart View or Cast. Turn the phone sideways and open Stage.",
@@ -24,10 +36,16 @@
     ]
   },
   {
-    "id": "sound", "emoji": "🎚️", "title": "Great Sound Setup",
+    "id": "sound",
+    "emoji": "🎚️",
+    "title": "Great Sound Setup",
     "description": "Music with the picture, mics on their own speaker.",
-    "length": "1:04", "seconds": 64, "duration": "PT1M4S",
-    "file": "MicDrop-Party-Karaoke-03-Great-Sound-Setup", "vtt": "03-Great-Sound-Setup.vtt", "poster": "guide-03-great-sound-setup",
+    "length": "1:04",
+    "seconds": 64,
+    "duration": "PT1M4S",
+    "file": "MicDrop-Party-Karaoke-03-Great-Sound-Setup",
+    "vtt": "03-Great-Sound-Setup.vtt",
+    "poster": "guide-03-great-sound-setup",
     "uploadDate": "2026-12-09T21:22:28+00:00",
     "steps": [
       "Watching on a phone or tablet? Bluetooth to a speaker is fine: it keeps the picture and the sound together.",
@@ -36,10 +54,16 @@
     ]
   },
   {
-    "id": "games", "emoji": "🎡", "title": "Party Games (Roulette and Showdown)",
+    "id": "games",
+    "emoji": "🎡",
+    "title": "Party Games (Roulette and Showdown)",
     "description": "Let the wheel decide, or turn the night into a game show.",
-    "length": "1:24", "seconds": 84, "duration": "PT1M24S",
-    "file": "MicDrop-Party-Karaoke-04-Party-Games", "vtt": "04-Party-Games.vtt", "poster": "guide-04-party-games",
+    "length": "1:24",
+    "seconds": 84,
+    "duration": "PT1M24S",
+    "file": "MicDrop-Party-Karaoke-04-Party-Games",
+    "vtt": "04-Party-Games.vtt",
+    "poster": "guide-04-party-games",
     "uploadDate": "2026-12-09T21:22:34+00:00",
     "steps": [
       "Open Games › Roulette. Pick your pools and tap Spin: no repeats. In a hurry? Tap Surprise me in Browse and a song is picked for you.",
@@ -48,10 +72,16 @@
     ]
   },
   {
-    "id": "party-room", "emoji": "📡", "title": "Party Rooms",
+    "id": "party-room",
+    "emoji": "📡",
+    "title": "Party Rooms",
     "description": "Guests add songs from their own phones.",
-    "length": "1:11", "seconds": 71, "duration": "PT1M11S",
-    "file": "MicDrop-Party-Karaoke-05-Party-Rooms", "vtt": "05-Party-Rooms.vtt", "poster": "guide-05-party-rooms",
+    "length": "1:11",
+    "seconds": 71,
+    "duration": "PT1M11S",
+    "file": "MicDrop-Party-Karaoke-05-Party-Rooms",
+    "vtt": "05-Party-Rooms.vtt",
+    "poster": "guide-05-party-rooms",
     "uploadDate": "2026-12-09T21:22:40+00:00",
     "steps": [
       "Open Games: your Party Room opens by itself. Tap Invite friends to see the four-letter room code and the QR code. Free hosts invite up to 4 guests; Pro Host unlocks unlimited guests.",
@@ -60,10 +90,16 @@
     ]
   },
   {
-    "id": "fixes", "emoji": "🛠️", "title": "Quick Fixes",
+    "id": "fixes",
+    "emoji": "🛠️",
+    "title": "Quick Fixes",
     "description": "The five fastest fixes for a mid-party hiccup.",
-    "length": "1:15", "seconds": 75, "duration": "PT1M15S",
-    "file": "MicDrop-Party-Karaoke-06-Quick-Fixes", "vtt": "06-Quick-Fixes.vtt", "poster": "guide-06-quick-fixes",
+    "length": "1:15",
+    "seconds": 75,
+    "duration": "PT1M15S",
+    "file": "MicDrop-Party-Karaoke-06-Quick-Fixes",
+    "vtt": "06-Quick-Fixes.vtt",
+    "poster": "guide-06-quick-fixes",
     "uploadDate": "2026-12-09T21:22:34+00:00",
     "steps": [
       "Video Unavailable or Embedding Disabled? Tap Swap Video under the message, and another version loads in seconds. On Stage, it is also under More.",
@@ -72,15 +108,143 @@
     ]
   },
   {
-    "id": "chaos", "emoji": "🔥", "title": "Chaos Mode and the Scorecard",
+    "id": "chaos",
+    "emoji": "🔥",
+    "title": "Chaos Mode and the Scorecard",
     "description": "Praise, taunts, the Golden Mic and star ratings.",
-    "length": "1:16", "seconds": 76, "duration": "PT1M16S",
-    "file": "MicDrop-Party-Karaoke-07-Chaos-Mode", "vtt": "07-Chaos-Mode.vtt", "poster": "guide-07-chaos-mode",
+    "length": "1:16",
+    "seconds": 76,
+    "duration": "PT1M16S",
+    "file": "MicDrop-Party-Karaoke-07-Chaos-Mode",
+    "vtt": "07-Chaos-Mode.vtt",
+    "poster": "guide-07-chaos-mode",
     "uploadDate": "2026-12-09T21:22:39+00:00",
     "steps": [
       "Open Games and switch Open Mic from Classic to Chaos. You can switch back any time, even mid-party.",
       "Guests tap Praise or Taunt, and the sound plays from the host's speaker. The Chaos Meter fills, and when it maxes out the screen erupts in confetti.",
       "Enough praise earns the Golden Mic: bragging rights only, it never changes the score. When the song ends, guests have 15 seconds to rate the singer from 1 to 5 stars."
+    ]
+  },
+  {
+    "id": "web-sing",
+    "where": "web",
+    "emoji": "🎤",
+    "title": "Sing in Your Browser",
+    "description": "From opening the page to grabbing the mic, in under a minute.",
+    "length": "0:54",
+    "seconds": 54,
+    "duration": "PT54S",
+    "file": "MicDrop-Party-Karaoke-Web-01-Sing-In-Your-Browser",
+    "vtt": "Web-01-Sing-In-Your-Browser.vtt",
+    "poster": "guide-web-01-sing-in-your-browser",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Go to micdroppartykaraoke.com/play and choose Sing a Song. Pick a decade, choose Starters for crowd-pleasers, or search any song or artist.",
+      "Pick a song and add the singer's name. Then choose Sing Now, or Add to Queue to line up the next singer in Up Next.",
+      "Your song opens on the Stage with the karaoke video big on screen. Want help with the melody? Choose Guide vocals.",
+      "In a hurry? Pick a ready-made night, like 80s Night, and eight songs line up at once."
+    ]
+  },
+  {
+    "id": "web-tv",
+    "where": "web",
+    "emoji": "📺",
+    "title": "Turn Your TV Into a Stage",
+    "description": "Put your computer on the TV and run the show from the keyboard.",
+    "length": "0:52",
+    "seconds": 52,
+    "duration": "PT52S",
+    "file": "MicDrop-Party-Karaoke-Web-02-Turn-Your-TV-Into-A-Stage",
+    "vtt": "Web-02-Turn-Your-TV-Into-A-Stage.vtt",
+    "poster": "guide-web-02-turn-your-tv-into-a-stage",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Plug your computer into the TV with an HDMI cable. In Chrome you can also cast the tab to a TV that supports it.",
+      "Pick a song, open the Stage, then click Full screen.",
+      "Use the keyboard: Space plays or pauses, N calls the next singer, F is full screen and / jumps to search.",
+      "Let the TV play the music, and plug microphones into their own speaker."
+    ]
+  },
+  {
+    "id": "web-invite",
+    "where": "web",
+    "emoji": "📲",
+    "title": "Invite Your Friends",
+    "description": "Friends join from their own phones, with no app and no account.",
+    "length": "0:49",
+    "seconds": 49,
+    "duration": "PT49S",
+    "file": "MicDrop-Party-Karaoke-Web-03-Invite-Your-Friends",
+    "vtt": "Web-03-Invite-Your-Friends.vtt",
+    "poster": "guide-web-03-invite-your-friends",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Click Invite friends, and your party opens.",
+      "Friends scan the code, tap your invite link, or go to micdroppartykaraoke.com/join and type the 4 letters.",
+      "They request songs, cheer the singer and rate each song from one to five stars. Votes are anonymous.",
+      "Up to four friends can join for free. Bigger parties are part of Pro Host, coming to the web."
+    ]
+  },
+  {
+    "id": "web-games",
+    "where": "web",
+    "emoji": "🎡",
+    "title": "Roulette and Showdown",
+    "description": "Let the wheel pick the song, then crown a MicDrop Champion.",
+    "length": "1:01",
+    "seconds": 61,
+    "duration": "PT1M1S",
+    "file": "MicDrop-Party-Karaoke-Web-04-Roulette-And-Showdown",
+    "vtt": "Web-04-Roulette-And-Showdown.vtt",
+    "poster": "guide-web-04-roulette-and-showdown",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Open Games, click Roulette, then click Spin. Party Starters, 80s, Pop and Rock are free to spin.",
+      "For a contest, start a MicDrop Showdown. Add your players and play three rounds. The finale counts double.",
+      "After each song the crowd decides: Good Effort, Nailed It or Mic Drop. Then the podium rises for your Champion.",
+      "You get two free Showdowns a day. Five and seven round championships are part of Pro Host, coming to the web."
+    ]
+  },
+  {
+    "id": "web-chaos",
+    "where": "web",
+    "emoji": "🔥",
+    "title": "Chaos Mode in Your Browser",
+    "description": "Praise, playful taunts and a meter that makes the screen erupt.",
+    "length": "0:52",
+    "seconds": 52,
+    "duration": "PT52S",
+    "file": "MicDrop-Party-Karaoke-Web-05-Chaos-Mode",
+    "vtt": "Web-05-Chaos-Mode.vtt",
+    "poster": "guide-web-05-chaos-mode",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Invite your friends, open Games, and click Chaos.",
+      "Every guest gets one praise and one taunt for each song. They tap on their phone, and the sound plays from your screen.",
+      "Fill the Chaos Meter and the whole screen erupts. When enough guests praise a singer, they win the Golden Mic.",
+      "Taunts never change a score, and you can mute them with one click."
+    ]
+  },
+  {
+    "id": "web-fixes",
+    "where": "web",
+    "emoji": "🛠️",
+    "title": "Five Fast Fixes",
+    "description": "Quick answers when something stops working.",
+    "length": "0:58",
+    "seconds": 58,
+    "duration": "PT58S",
+    "file": "MicDrop-Party-Karaoke-Web-06-Fast-Fixes",
+    "vtt": "Web-06-Fast-Fixes.vtt",
+    "poster": "guide-web-06-fast-fixes",
+    "uploadDate": "2026-12-23T22:00:00+00:00",
+    "steps": [
+      "Video won't play? On the Stage, click More, then Swap Video.",
+      "An ad comes on? The videos play from YouTube, so ads can show. Use the break to get the next singer ready.",
+      "Song stopped when you changed tabs? Come back and click Keep singing.",
+      "No sound effects? Check the speaker button at the top, and your computer's volume.",
+      "A friend can't join? Check the four letters. Free parties hold up to four guests.",
+      "Closed the page? Open it again in the same browser. Your songs are still in line."
     ]
   }
 ]
