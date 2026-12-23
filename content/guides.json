@@ -2,7 +2,7 @@
   {
     "id": "quick-start", "emoji": "🚀", "title": "60-Second Quick Start",
     "description": "From first tap to first song in under a minute.",
-    "length": "1:12", "seconds": 72, "duration": "PT1M12S",
+    "length": "1:15", "seconds": 75, "duration": "PT1M15S",
     "file": "MicDrop-Party-Karaoke-01-Quick-Start", "vtt": "01-Quick-Start.vtt", "poster": "guide-01-quick-start",
     "uploadDate": "2026-12-09T21:22:38+00:00",
     "steps": [
@@ -14,7 +14,7 @@
   {
     "id": "tv", "emoji": "📺", "title": "Put It On Your TV",
     "description": "Three easy ways to get the lyrics on the big screen.",
-    "length": "1:07", "seconds": 67, "duration": "PT1M7S",
+    "length": "1:12", "seconds": 72, "duration": "PT1M12S",
     "file": "MicDrop-Party-Karaoke-02-Put-It-On-Your-TV", "vtt": "02-Put-It-On-Your-TV.vtt", "poster": "guide-02-put-it-on-your-tv",
     "uploadDate": "2026-12-09T21:22:39+00:00",
     "steps": [
@@ -38,7 +38,7 @@
   {
     "id": "games", "emoji": "🎡", "title": "Party Games (Roulette and Showdown)",
     "description": "Let the wheel decide, or turn the night into a game show.",
-    "length": "1:21", "seconds": 81, "duration": "PT1M21S",
+    "length": "1:24", "seconds": 84, "duration": "PT1M24S",
     "file": "MicDrop-Party-Karaoke-04-Party-Games", "vtt": "04-Party-Games.vtt", "poster": "guide-04-party-games",
     "uploadDate": "2026-12-09T21:22:34+00:00",
     "steps": [
@@ -50,7 +50,7 @@
   {
     "id": "party-room", "emoji": "📡", "title": "Party Rooms",
     "description": "Guests add songs from their own phones.",
-    "length": "1:09", "seconds": 69, "duration": "PT1M9S",
+    "length": "1:11", "seconds": 71, "duration": "PT1M11S",
     "file": "MicDrop-Party-Karaoke-05-Party-Rooms", "vtt": "05-Party-Rooms.vtt", "poster": "guide-05-party-rooms",
     "uploadDate": "2026-12-09T21:22:40+00:00",
     "steps": [
@@ -62,7 +62,7 @@
   {
     "id": "fixes", "emoji": "🛠️", "title": "Quick Fixes",
     "description": "The five fastest fixes for a mid-party hiccup.",
-    "length": "1:10", "seconds": 70, "duration": "PT1M10S",
+    "length": "1:15", "seconds": 75, "duration": "PT1M15S",
     "file": "MicDrop-Party-Karaoke-06-Quick-Fixes", "vtt": "06-Quick-Fixes.vtt", "poster": "guide-06-quick-fixes",
     "uploadDate": "2026-12-09T21:22:34+00:00",
     "steps": [
