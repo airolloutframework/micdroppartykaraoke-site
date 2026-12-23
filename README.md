@@ -19,11 +19,13 @@ A `## FAQ` section with `### Question` lines becomes the page's FAQ and its FAQ 
 - `templates/`: the home page, the launch signup block (with the MailerLite slot) and the 404 page.
 - `src/css`, `src/js`: the stylesheet and script. The build copies them to `public/` with a hashed name.
 - `tools/make-assets.py`: rebuilds icons, the share image and posters from the app repo (`python tools/make-assets.py C:\micdropparty`).
-- `public/`: the finished site. `player.html` and `join-app/` are NOT generated: leave them alone.
+- `public/`: the finished site. `player.html`, `join-app/` and `play/` are NOT generated: leave them alone.
+  `play/` is the browser version, copied in by `scripts/publish-play.mjs` in the app repo.
 
 ## Do not break
 
-- `/player.html` is framed by the iOS and Android apps (protocol v1). Never change it, and never add
+- `/player.html` is framed by the iOS and Android apps (protocol v1) and by `/play/`. Only ever add
+  to it, retest the iPhone app after any change, and never add
   X-Frame-Options or frame-ancestors headers that match it.
 - `/join` and `/join/CODE` are published from the app repo: `npm run build:join`, then
   `node scripts/publish-join.mjs <this repo folder>`. The script writes into `public/join-app/`.
