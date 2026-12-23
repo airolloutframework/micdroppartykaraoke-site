@@ -1010,7 +1010,7 @@ Arguments about whose turn it is can end a family night early. Go around the roo
 
 Older kids and adults can open a Party Room and add songs from their own phones, with no app to install. Up to 4 guests can join a free room. If you’re setting it up for children, keep it on one shared screen and let a grown-up run it.
 
-Family karaoke in your browser: free, no download, no sign-up.🎤 Start singing
+Family karaoke in your browser: free, no download, no sign-up.🎤 Play now
 
 ## A one-hour family karaoke plan
 
@@ -1052,7 +1052,7 @@ Source: https://micdroppartykaraoke.com/guides
 
 Seven short videos, each under a minute and a half, show you how to use MicDrop Party Karaoke: getting your first song going, putting it on the TV, getting great sound, running the party games and Party Rooms, and fixing the usual hiccups. Every video has captions, and the full transcript is under each one.
 
-## 60-Second Quick Start (1:15)
+## Phone app: 60-Second Quick Start (1:15)
 
 From first tap to first song in under a minute.
 
@@ -1066,7 +1066,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Welcome to MicDrop Party Karaoke: your pocket songbook and party game in one. Here is how to get singing in under a minute. First, open the Browse tab. Over five hundred classic and modern karaoke songs are already loaded, with no account needed. Tap the Starters chip for guaranteed crowd-pleasers, filter by decade or genre, or search for any song or artist. Second, tap a song and add a singer's name if you like. Then tap Sing Now, or Add to Queue. Queued songs wait in Up Next, so everyone gets a turn. Third, the Stage opens by itself, with big, easy-to-read lyrics and a walk-up banner between singers. Need help with the melody? Tap More, then Guide vocals. Want friends to join from their own phones? Open the Games tab and tap Invite friends. They join from a web page, with nothing to install. One last tip, the ideal setup: keep the music with the picture, and keep the microphones on their own speaker. Watch the next two videos to set it up. Now grab the mic!
 
-## Put It On Your TV (1:12)
+## Phone app: Put It On Your TV (1:12)
 
 Three easy ways to get the lyrics on the big screen.
 
@@ -1080,7 +1080,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Big lyrics make karaoke better. There are three easy ways to put MicDrop Party Karaoke on your TV, from easiest to most reliable. Way one: mirror your screen. On an iPhone or iPad, open Control Center, tap Screen Mirroring, and pick your TV. On Android, use Smart View or Cast. Rotate your phone sideways and turn on Stage Mode so the lyrics fill the screen. Way two: use a cable. A cable from your phone or tablet to the TV's HDMI port skips the Wi-Fi, so there is nothing to drop out. This is the most reliable choice for a big party. Way three: use the YouTube app. On the Stage, tap More, then Open in YouTube App, then tap the Cast icon, and your TV plays the video. Have YouTube Premium? Sign in with that account, and YouTube plays most videos without its ads. No TV at all? Prop up a tablet on a stand. MicDrop Party Karaoke switches to a split layout with big lyrics on one side and your queue on the other.
 
-## Great Sound Setup (1:04)
+## Phone app: Great Sound Setup (1:04)
 
 Music with the picture, mics on their own speaker.
 
@@ -1094,7 +1094,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Great karaoke sound comes down to one idea: keep the music with the picture, and keep the microphones separate. Start with where you watch the lyrics. On a phone or tablet, Bluetooth to a speaker is fine. It keeps the picture and the sound together. On a TV, let the TV play the music, through its own speakers or a wired connection to your sound system. Avoid sending the sound to a separate Bluetooth speaker, because the lyrics can run ahead of the music. Now the microphones. Use wireless mics with their own receiver, plugged into their own speaker or a mixer. MicDrop Party Karaoke only plays the backing track. It never touches your microphone, so your voice never travels through the phone, and there is no delay. Before the party starts, set the music to about sixty percent. Bring the mic channel up until the vocals sit clearly on top, and keep the speaker slightly ahead of the singers to avoid feedback.
 
-## Party Games (Roulette and Showdown) (1:24)
+## Phone app: Party Games (Roulette and Showdown) (1:24)
 
 Let the wheel decide, or turn the night into a game show.
 
@@ -1108,7 +1108,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Can't decide what to sing next? Let the wheel decide, or turn the night into a game show. Open the Games tab. First, Karaoke Roulette. Pick the pools you want in play, like Starters, 80s, Pop, or Rock, and tap Spin. MicDrop Party Karaoke remembers what has already played, so there are no repeats. Pro Host opens every pool and adds a Mercy Re-Spin, for singers who panic. It also adds twist wedges like Pass the Mic, Duet Draft, and Cheers, and you can even create your own. In a hurry? Go to Browse and tap Surprise me to get a song instantly. Second, MicDrop Showdown. Add your singers and pick three rounds for a quick clash. Each round raises the stakes, and the final round is worth double points. Pro Host unlocks five and seven round championships. Third, when a song ends, the crowd gives its verdict: Good Effort, Nailed It, or Mic Drop. Guests in your Party Room vote on their own phones. No guests? Ask the room and tap the answer. If nobody taps, it confirms on its own, so the party never stalls. At the end, the MicDrop Champion takes the podium.
 
-## Party Rooms (1:11)
+## Phone app: Party Rooms (1:11)
 
 Guests add songs from their own phones.
 
@@ -1122,7 +1122,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Tired of passing your phone around all night so friends can add songs? Open a Party Room and let everyone join from their own phone. First, open the Games tab. Your Party Room opens by itself. Tap Invite friends, and you'll see a four-letter room code and a QR code. Free hosts can have up to four guests. Pro Host unlocks unlimited guests for big parties. Second, get your friends in. Send the invite link in a text or message, or let them scan the QR code or type the address and room code. Guests join right from their phone's browser, with nothing to install. Third, guests add songs, and every pick lands in your Up Next queue with their name on it. They also see who's singing and what's on deck. When a song ends, they rate the singer with anonymous stars, and during Showdown their votes decide the score. Want more fun? In Games, switch Open Mic to Chaos for praises, taunts and a golden mic. See our Chaos mode video.
 
-## Quick Fixes (1:15)
+## Phone app: Quick Fixes (1:15)
 
 The five fastest fixes for a mid-party hiccup.
 
@@ -1136,7 +1136,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 Running into a hiccup mid-party? Here are the five fastest fixes in MicDrop Party Karaoke. First, if a video won't play, tap Swap Video under the message. MicDrop Party Karaoke finds another version in seconds, and puts the broken one away. Second, if an ad plays before a song, the walk-up banner gives your next singer time to grab the mic. Have YouTube Premium? On the Stage, tap More, then Open in YouTube App, and sign in there with that account. Third, no sound from the soundboard or Chaos effects? Check that the speaker icon at the top isn't muted, that your phone's silent switch is off, and that taunts aren't muted in Chaos mode. Still quiet? Open Settings and tap Fix sound. Remember, effects play on the host's phone only. Fourth, a guest can't join? Check the four-letter room code, or send the invite link again. Free rooms hold up to four guests. Fifth, if search stops finding new songs, you may have hit the daily search limit. The built-in songbook still works, or tap Search in the YouTube app.
 
-## Chaos Mode and the Scorecard (1:16)
+## Phone app: Chaos Mode and the Scorecard (1:16)
 
 Praise, taunts, the Golden Mic and star ratings.
 
@@ -1159,21 +1159,11 @@ Live now in your browser
 
 # The karaoke party app that turns any room into a stage.
 
-500+ karaoke tracks, free in your browser. Pick a song, spin the Roulette or start a Showdown, and let friends join from their phones. No download, no sign-up.
-
-🎤 Sing now, free
-Join a friend’s party
+500+ karaoke tracks, free in your browser. No download, no sign-up.
 
 Coming soon on the App Store
 
 Coming soon on Google Play
-
-Can’t decide?
-## Pull the lever. Sing three songs.
-
-Setlist Slots picks a three-song set from the songbook. Like it? One tap and the first song is ready to sing. Hate it? Pull again.
-
-★ Party Starters 80s 90s Rock Pop Country Duets Christmas
 
 How it works
 ## From couch to main stage in three steps
@@ -1183,7 +1173,7 @@ No karaoke machine, no microphones you have to buy, no account to make. If you h
 📺
 
 ### Open it on a big screen
-Tap Sing now on a computer, tablet or phone. Plug into the TV or mirror it, and Stage mode fills the screen with the karaoke video.
+Choose Play now on a computer, tablet or phone. Plug into the TV or mirror it, and Stage mode fills the screen with the karaoke video.
 
 🎡
 
@@ -1287,7 +1277,7 @@ Stage mode shows the karaoke video full screen on your TV, and a walk-up banner 
 - Works in your browser today, with a Full screen button and keyboard shortcuts
 - Videos play in YouTube’s official player, with its own controls
 
-Three ways to get karaoke on your TV →
+Four ways to get karaoke on your TV →
 
 ▶ Karaoke video plays here, in YouTube’s player
 
@@ -1316,7 +1306,7 @@ Everything you need for a party night.
 
 - Guests always join free, from any phone browser
 
-🎤 Sing now, free
+🎤 Play now, free
 
 Best for hosts
 
@@ -1536,7 +1526,7 @@ If the birthday person hates the spotlight, flip it: they become the judge, sit 
 
 In MicDrop Party Karaoke, the host opens a Party Room and guests join by scanning a QR code or typing a 4-letter code in their phone’s browser. They add songs, and the requests land in Up Next with the singer’s name on them. A free room holds up to 4 guests. For a bigger crowd, share a phone per table, or unlock more guests with Pro Host in the app ($4.99, one time).
 
-Test it before the party. It opens in your browser, free.🎂 Try it now
+Test it before the party. It opens in your browser, free.🎤 Play now
 
 ## Frequently asked questions
 
@@ -1666,25 +1656,40 @@ MicDrop Party Karaoke includes MicDrop Showdown, which runs the rounds and keeps
 
 Source: https://micdroppartykaraoke.com/karaoke-on-tv
 
-# Karaoke on TV: three easy ways to get it on the big screen
+# Karaoke on TV: four easy ways to get it on the big screen
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-23.
 
-The easiest way to do karaoke on TV is to play karaoke videos from your phone or tablet and send them to the TV, either wirelessly with screen mirroring or with an HDMI cable. If you have a smart TV, you can also open karaoke videos in its YouTube app. Whichever you choose, let the TV play the music too, so the lyrics and the sound stay in sync.
+The easiest way to do karaoke on TV is to plug a computer into the TV with an HDMI cable, open [MicDrop Party Karaoke in your browser](/play/) and click Full screen. No computer handy? Send the picture from your phone or tablet with screen mirroring or a cable, or use the YouTube app on a smart TV. Whichever you choose, let the TV play the music too, so the lyrics and the sound stay in sync.
 
-## Three ways to get karaoke on your TV
+## Four ways to get karaoke on your TV
 
 Each method works. The right one depends on your TV, your Wi-Fi and how big the party is.
 
 | Method | Best for | What you need | Watch out for |
 |---|---|---|---|
+| Computer and HDMI cable | The big screen with the least fuss | A computer, an HDMI cable and a free HDMI port on the TV | Some thin laptops need a USB-C to HDMI adapter |
 | Screen mirroring | Quick setup, small to medium groups | A phone or tablet and a TV that supports AirPlay, Chromecast or Miracast | Busy Wi-Fi can make the picture stutter |
-| HDMI cable | Big parties, reliability | An HDMI cable and the right adapter for your phone or tablet | You need to sit near the TV |
+| Phone or tablet and HDMI cable | Parties without a computer | An HDMI cable and the right adapter for your phone or tablet | You need to sit near the TV |
 | YouTube app on the TV | Smart TVs, YouTube Premium members | A smart TV or streaming stick with YouTube | You lose your app’s queue and party features on the TV |
 
-## How to put karaoke on your TV
+## Computer and HDMI cable: step by step
 
-Here’s the setup most people use, with a phone and screen mirroring:
+This is the setup we’d pick for a party. Nothing drops out, there’s nothing to install, and you can run the whole night from the keyboard.
+
+1. **Plug in the cable.** Connect one end of the HDMI cable to your computer and the other to a free HDMI port on the TV. If your laptop only has USB-C, use a USB-C to HDMI adapter.
+2. **Switch the TV to that input.** Press Input or Source on the TV remote and choose the HDMI port you used, such as HDMI 1.
+3. **Show the same picture on both screens.** On Windows, press the Windows key and P, then choose Duplicate. On a Mac, open System Settings, click Displays and set the TV to mirror your screen.
+4. **Send the sound to the TV.** Click the speaker icon on your computer and pick the TV as the output. On a Mac, use Control Center, then Sound.
+5. **Open the karaoke and go full screen.** Go to micdroppartykaraoke.com/play, click Start singing and pick a song. Open the Stage, then click Full screen.
+
+> **Keyboard shortcuts:** Space plays or pauses, N calls the next singer, F is full screen and the / key jumps to search.
+
+**No cable?** In Chrome on a computer, open the three-dot menu, choose Cast and pick your TV. It works with TVs and streaming sticks that support Google Cast, but it depends on your Wi-Fi.
+
+## From a phone: step by step
+
+Here’s how to do it with a phone and screen mirroring:
 
 1. **Connect to the same Wi-Fi.** Put your phone or tablet on the same Wi-Fi network as the TV or streaming device.
 2. **Start screen mirroring.** On iPhone or iPad, open Control Center, tap Screen Mirroring and choose your TV. On Android, tap Smart View, Cast or Screen Cast in the quick settings and pick the TV.
@@ -1700,11 +1705,11 @@ Screen mirroring copies your phone’s screen onto the TV. iPhones and iPads use
 
 It’s the fastest way to start, but it relies on your Wi-Fi. If lots of guests are streaming on the same network, the picture may stutter. Moving the router closer or switching the TV to a wired network connection helps.
 
-## HDMI cable: the most reliable choice
+## Phone or tablet with an HDMI cable
 
 A cable skips the Wi-Fi completely, so nothing drops out mid-chorus. You need an HDMI cable plus the adapter for your device: a USB-C to HDMI adapter for most Android phones, recent iPads and the iPhone 15 and later, or Apple’s Lightning Digital AV Adapter for older iPhones.
 
-A long cable (3 to 5 meters, about 10 to 15 feet) lets you keep the phone near the singer or the host rather than on the floor by the TV. For a big party, this is the setup we’d pick.
+A long cable (3 to 5 meters, about 10 to 15 feet) lets you keep the phone near the singer or the host rather than on the floor by the TV. For a big party without a computer, this is the one to use.
 
 ## Using the YouTube app on a smart TV
 
@@ -1731,6 +1736,10 @@ Most karaoke videos online live on YouTube. Apps that play them, including MicDr
 
 ## Frequently asked questions
 
+### How do I connect my computer to my TV for karaoke?
+
+Plug an HDMI cable from the computer into the TV, then choose that HDMI input with the TV remote. On Windows, press the Windows key and P and choose Duplicate. Set the TV as the sound output, open MicDrop Party Karaoke in your browser, pick a song and click Full screen.
+
 ### How do I get karaoke on my TV from my phone?
 
 Connect your phone and TV to the same Wi-Fi, then use Screen Mirroring (iPhone) or Cast or Smart View (Android) to show your phone on the TV. Turn the phone sideways and play the karaoke video full screen. A wired HDMI adapter works too, with no Wi-Fi needed.
@@ -1745,11 +1754,7 @@ The usual cause is a Bluetooth speaker playing the music while the picture is on
 
 ### What is the best way to do karaoke on TV for a big party?
 
-An HDMI cable from a phone or tablet to the TV is the most reliable: it doesn’t depend on Wi-Fi. Pair it with a wired soundbar or PA speaker, and separate wireless mics with their own receiver.
-
-### Do I need a karaoke app for TV karaoke?
-
-You can play karaoke videos without one, but an app keeps a songbook, a singer queue and party games in one place. MicDrop Party Karaoke adds Stage mode for the TV and lets guests add songs from their own phones.
+An HDMI cable from a computer, phone or tablet to the TV is the most reliable: it doesn’t depend on Wi-Fi. Pair it with a wired soundbar or PA speaker, and separate wireless mics with their own receiver.
 
 ### Will karaoke on TV have ads?
 
@@ -2529,15 +2534,26 @@ Source: https://micdroppartykaraoke.com/support
 
 # Support & Troubleshooting
 
+<div class="answer" style="max-width:none;margin:0 0 32px"><p><strong>Contact Support.</strong> Have a question, bug report, or song suggestion? Email us and tell us what you’re using: your browser (such as Chrome or Safari, on a computer or phone), or your iPhone, iPad or Android device:</p><p><strong>Email:</strong> <a href="mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Support">support@micdroppartykaraoke.com</a></p></div>
 
+## Singing in your browser
 
-Contact Support. Have a question, bug report, or song suggestion? Email us and include your device model (iPhone, iPad, or Android):Email: support@micdroppartykaraoke.com
+MicDrop Party Karaoke runs at [micdroppartykaraoke.com/play](/play/) on a computer, tablet or phone, with nothing to install. The quickest fixes:
+
+- **A video won’t play?** On the Stage, click **More**, then **Swap Video** to load another version.
+- **The song stopped when you changed tabs?** Come back to the page and click **Keep singing**.
+- **No sound effects?** Click the speaker icon at the top of the page so it isn’t muted, and check your computer’s volume.
+- **Closed the page by accident?** Open it again in the same browser and your songs are still in line.
+- **Want it on the TV?** Follow the [computer and HDMI steps](/karaoke-on-tv#computer-and-hdmi-cable-step-by-step).
+- **Still stuck?** Reload the page, or try an up-to-date Chrome, Edge, Safari or Firefox.
+
+On a phone, tap instead of click. The questions below cover the phone app too.
 
 ## Frequently asked questions
 
 ### 1. How do I restore my MicDrop Pro Host purchase on a new device?
 
-Open MicDrop Party Karaoke , tap the gear (top right), then tap Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
+Pro Host comes with the phone app. Open MicDrop Party Karaoke on your device, tap the gear (top right), then tap Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
 
@@ -2557,13 +2573,17 @@ Place your iPad on a stand or table and turn it sideways. The app splits the scr
 
 ### 6. How do guests join a Party Room?
 
-On the host's phone, tap Games . The Party Room opens by itself. Tap Invite friends to see the QR code and the four-letter code. Guests can scan the QR code with their phone's camera, or go to micdroppartykaraoke.com/join and type the code. The host can also tap Share invite to send a link by text, WhatsApp, AirDrop or email; the link opens the join page with the code filled in. Guests join in their phone's browser, with nothing to install. Free rooms hold up to 4 guests; Pro Host removes the limit.
+In a browser, click Invite friends and the Party Room opens. In the phone app, tap Games and it opens by itself, then tap Invite friends . You’ll see a QR code and a four-letter code. Guests can scan the QR code with their phone's camera, or go to micdroppartykaraoke.com/join and type the code. The host can also tap Share invite to send a link by text, WhatsApp, AirDrop or email; the link opens the join page with the code filled in. Guests join in their phone's browser, with nothing to install. Free rooms hold up to 4 guests; Pro Host removes the limit.
 
 ### 7. What is Chaos mode?
 
 Chaos mode is a Party Room mode the host can turn on or off at any time: tap Games , then switch Open Mic from Classic to Chaos. During each song every guest gets one praise and one taunt (three each in a host "Chaos round"), which play a short sound on the host's speaker and fill the chaos meter. Taunts are just for fun: they never lower a score, and the host can mute them. When a song ends, in Classic or Chaos, guests have 15 seconds to give the singer 1 to 5 stars. The vote is anonymous, it needs at least two votes when two or more guests can vote, and the next singer never waits for it. (In a Showdown, guests vote on the verdict instead.) When enough of the room praises a singer, they earn the Golden Mic .
 
-### 8. About content and YouTube
+### 8. Do I need to install anything to use it in my browser?
+
+No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host isn’t sold on the web yet, so there is nothing to buy or restore there.
+
+### 9. About content and YouTube
 
 MicDrop Party Karaoke does not host, upload, download or change any music or video. Every song plays from YouTube inside YouTube's own player, with YouTube's controls, branding and ads, and the app links to the original video on YouTube. Song titles and artist names are used only to find and label videos. The rights to each video belong to its uploader and the rights holders. YouTube is a trademark of Google LLC, and MicDrop Party Karaoke is not affiliated with or endorsed by YouTube or Google. Using the app's search and playback means you agree to the YouTube Terms of Service and the Google Privacy Policy . If a video is yours and you have a concern, please report it to YouTube directly, or email us and we will remove it from our Songbook list.
 

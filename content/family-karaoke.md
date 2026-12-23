@@ -68,7 +68,7 @@ Arguments about whose turn it is can end a family night early. Go around the roo
 
 Older kids and adults can open a Party Room and add songs from their own phones, with no app to install. Up to 4 guests can join a free room. If you’re setting it up for children, keep it on one shared screen and let a grown-up run it.
 
-<div class="cta-band"><p>Family karaoke in your browser: free, no download, no sign-up.</p><a class="btn btn-gold" href="/play/" data-play="family">🎤 Start singing</a></div>
+<div class="cta-band"><p>Family karaoke in your browser: free, no download, no sign-up.</p><a class="btn btn-gold" href="/play/" data-play="family">🎤 Play now</a></div>
 
 ## A one-hour family karaoke plan
 

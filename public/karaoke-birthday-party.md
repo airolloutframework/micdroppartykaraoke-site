@@ -68,7 +68,7 @@ If the birthday person hates the spotlight, flip it: they become the judge, sit 
 
 In MicDrop Party Karaoke, the host opens a Party Room and guests join by scanning a QR code or typing a 4-letter code in their phone’s browser. They add songs, and the requests land in Up Next with the singer’s name on them. A free room holds up to 4 guests. For a bigger crowd, share a phone per table, or unlock more guests with Pro Host in the app ($4.99, one time).
 
-Test it before the party. It opens in your browser, free.🎂 Try it now
+Test it before the party. It opens in your browser, free.🎤 Play now
 
 ## Frequently asked questions
 

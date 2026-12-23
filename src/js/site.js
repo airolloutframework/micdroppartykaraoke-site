@@ -31,19 +31,11 @@
   const centre = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2] }
   document.addEventListener('click', e => { const t = e.target.closest('[data-confetti]'); if (t) burst(...centre(t), 90) })
 
-  /* ---------- header: solid after the hero, mobile sheet ---------- */
+  /* ---------- header: solid after the hero ---------- */
   const top = $('.top')
   if (top && document.body.classList.contains('home')) {
     const onScroll = () => top.classList.toggle('solid', scrollY > 40)
     addEventListener('scroll', onScroll, { passive: true }); onScroll()
-  }
-  const sheet = $('#menu'), opener = $('.menu-btn')
-  if (sheet && opener) {
-    const close = () => { sheet.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true'); opener.setAttribute('aria-expanded', 'false'); opener.focus() }
-    opener.addEventListener('click', () => { sheet.classList.add('open'); sheet.removeAttribute('aria-hidden'); opener.setAttribute('aria-expanded', 'true'); $('a', sheet)?.focus() })
-    $$('[data-close]', sheet).forEach(b => b.addEventListener('click', close))
-    $$('a', sheet).forEach(a => a.addEventListener('click', () => sheet.classList.remove('open')))
-    addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) close() })
   }
 
   /* ---------- hero loop: 720 on narrow screens, poster only for reduced motion ---------- */
@@ -132,15 +124,7 @@
   /* ---------- Setlist Slots: three reels, three songs, one tap to sing the set ---------- */
   $$('[data-slots]').forEach(box => {
     const reels = $$('.reel', box), pull = $('[data-pull]', box), set = $('[data-set]', box), say = $('[data-slots-say]', box)
-    let pool = box.dataset.slots, busy = false
-    const pools = $('.pools', box.closest('section') || document)
-    if (pools) {
-      pools.hidden = false
-      pools.addEventListener('click', e => {
-        const b = e.target.closest('[data-pool]'); if (!b || busy) return
-        pool = b.dataset.pool; $$('[data-pool]', pools).forEach(x => x.setAttribute('aria-pressed', String(x === b))); spin()
-      })
-    }
+    const pool = box.dataset.slots; let busy = false
     const cell = s => { const c = document.createElement('div'); c.className = 'cell'; c.append(text('b', s.title), text('span', s.artist)); return c }
     async function spin() {
       if (busy) return
@@ -194,10 +178,10 @@
   })
 
   /* ---------- sing bar: on phones, once the first button has scrolled away and until the sign-up ---------- */
-  const hero = $('.ctas'), end = $('#signup') || $('.foot')
+  const hero = $('.hero-tiles') || $('.ctas'), end = $('#signup') || $('.foot')
   if (hero && end && 'IntersectionObserver' in window && !document.body.classList.contains('notfound')) {
     const bar = document.createElement('div'); bar.className = 'singbar'; bar.inert = true
-    const link = text('a', '🎤 Sing now, free'); link.className = 'btn btn-gold'; link.href = '/play/'; link.dataset.play = 'singbar'; bar.append(link); document.body.append(bar)
+    const link = text('a', '🎤 Play now'); link.className = 'btn btn-gold'; link.href = '/play/'; link.dataset.play = 'singbar'; bar.append(link); document.body.append(bar)
     const seen = new Set()
     const io = new IntersectionObserver(es => {
       es.forEach(e => (e.isIntersecting || (e.target === end && e.boundingClientRect.top < 0) ? seen.add(e.target) : seen.delete(e.target)))
@@ -209,7 +193,7 @@
   /* ---------- scroll reveals + count-ups ---------- */
   const rv = $$('.rv')
   if ('IntersectionObserver' in window && !reduce) {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); count(e.target) } }), { rootMargin: '0px 0px -8% 0px' })
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); count(e.target) } }), { rootMargin: '0px 0px 12% 0px' })
     rv.forEach(el => io.observe(el))
   } else rv.forEach(el => { el.classList.add('in') })
   function count(root) {

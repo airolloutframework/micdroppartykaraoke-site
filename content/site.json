@@ -38,58 +38,12 @@
   "guideBase": "https://airolloutframework.blob.core.windows.net/guides/",
   "nav": [
     {
-      "href": "/best-karaoke-songs",
-      "label": "Songs"
-    },
-    {
       "href": "/karaoke-party-games",
-      "label": "Party games"
-    },
-    {
-      "href": "/karaoke-party",
-      "label": "Host a party"
-    },
-    {
-      "href": "/karaoke-on-tv",
-      "label": "On your TV"
+      "label": "Games"
     },
     {
       "href": "/guides",
       "label": "Guides"
-    }
-  ],
-  "moreNav": [
-    {
-      "href": "/karaoke-roulette",
-      "label": "Karaoke Roulette"
-    },
-    {
-      "href": "/karaoke-contest",
-      "label": "Karaoke contest"
-    },
-    {
-      "href": "/karaoke-at-home",
-      "label": "Karaoke at home"
-    },
-    {
-      "href": "/family-karaoke",
-      "label": "Family karaoke"
-    },
-    {
-      "href": "/karaoke-birthday-party",
-      "label": "Birthday party"
-    },
-    {
-      "href": "/join",
-      "label": "Join a Party Room"
-    },
-    {
-      "href": "/about",
-      "label": "About"
-    },
-    {
-      "href": "/support",
-      "label": "Support"
     }
   ],
   "securityExpires": "2027-12-01T00:00:00.000Z",

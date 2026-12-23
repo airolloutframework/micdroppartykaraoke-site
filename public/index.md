@@ -9,21 +9,11 @@ Live now in your browser
 
 # The karaoke party app that turns any room into a stage.
 
-500+ karaoke tracks, free in your browser. Pick a song, spin the Roulette or start a Showdown, and let friends join from their phones. No download, no sign-up.
-
-🎤 Sing now, free
-Join a friend’s party
+500+ karaoke tracks, free in your browser. No download, no sign-up.
 
 Coming soon on the App Store
 
 Coming soon on Google Play
-
-Can’t decide?
-## Pull the lever. Sing three songs.
-
-Setlist Slots picks a three-song set from the songbook. Like it? One tap and the first song is ready to sing. Hate it? Pull again.
-
-★ Party Starters 80s 90s Rock Pop Country Duets Christmas
 
 How it works
 ## From couch to main stage in three steps
@@ -33,7 +23,7 @@ No karaoke machine, no microphones you have to buy, no account to make. If you h
 📺
 
 ### Open it on a big screen
-Tap Sing now on a computer, tablet or phone. Plug into the TV or mirror it, and Stage mode fills the screen with the karaoke video.
+Choose Play now on a computer, tablet or phone. Plug into the TV or mirror it, and Stage mode fills the screen with the karaoke video.
 
 🎡
 
@@ -137,7 +127,7 @@ Stage mode shows the karaoke video full screen on your TV, and a walk-up banner 
 - Works in your browser today, with a Full screen button and keyboard shortcuts
 - Videos play in YouTube’s official player, with its own controls
 
-Three ways to get karaoke on your TV →
+Four ways to get karaoke on your TV →
 
 ▶ Karaoke video plays here, in YouTube’s player
 
@@ -166,7 +156,7 @@ Everything you need for a party night.
 
 - Guests always join free, from any phone browser
 
-🎤 Sing now, free
+🎤 Play now, free
 
 Best for hosts
 

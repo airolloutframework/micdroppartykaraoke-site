@@ -122,7 +122,7 @@ const pageForGenre = Object.fromEntries(songPages.map(p => [p.list, p]))
 
 // ---------------------------------------------------------------- assets (hashed css/js)
 for (const d of ['css', 'js']) rmSync(join(OUT, d), { recursive: true, force: true })
-const css = read('src/css/site.css'), js = read('src/js/site.js'), ajs = read('src/js/analytics.js')
+const css = read('src/css/tiles.css') + read('src/css/site.css'), js = read('src/js/site.js'), ajs = read('src/js/analytics.js')
 const CSS = `/css/site.${hash(css)}.css`, JS = `/js/site.${hash(js)}.js`, AJS = `/js/analytics.${hash(ajs)}.js`
 write(CSS, css); write(JS, js); write(AJS, ajs)
 
@@ -219,13 +219,9 @@ function header(p) {
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop</b></a>
   <nav class="nav" aria-label="Main">${links}</nav>
-  <a class="btn-mini" href="/play/" data-play="header">Sing now</a>
-  <button class="menu-btn" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-</div></header>
-<div class="sheet" id="menu" aria-hidden="true"><div class="sheet-bg" data-close></div>
-  <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Menu"><div class="sheet-grip"></div>
-  <nav aria-label="Menu">${[{ href: '/', label: 'Home' }, ...NAV, ...SITE.moreNav].map(n => `<a href="${n.href}">${n.label}</a>`).join('')}</nav>
-  <button class="close" type="button" data-close>Close</button></div></div>`
+  <a class="btn-join" href="/join" aria-label="Join a party"><span>Join<i> a party</i></span></a>
+  <a class="btn-mini" href="/play/" data-play="header">Play now</a>
+</div></header>`
 }
 function footer() {
   const col = (t, items) => `<div><h2>${t}</h2><ul>${items.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>`
@@ -237,7 +233,7 @@ function footer() {
       <p><a href="mailto:${SITE.email}">${SITE.email}</a></p></div>
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette'], ['/karaoke-contest', 'Karaoke contest'], ['/family-karaoke', 'Family karaoke'], ['/karaoke-birthday-party', 'Karaoke birthday party']])}
     ${col('Song lists', [pageForGenre.starters, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
-    ${col('The app', [['/play/', 'Sing in your browser'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/guides', 'Video guides'], ['/join', 'Join a Party Room'], ['/#signup', 'Get notified at launch']])}
+    ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/#signup', 'Get notified at launch']])}
     ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
   </div>
   <p><a class="ac-link" href="/privacy#9-website-analytics" data-analytics-choices>Analytics choices</a></p>
@@ -311,7 +307,7 @@ const relatedHtml = p => {
 function articleBody(p) {
   let html = p.bodyHtml
   let n = 0
-  if (!html.includes('class="cta-band"')) html = html.replace(/<h2 /g, m => (++n === 4 ? `<div class="cta-band"><p>Sing in your browser right now with ${NAME}. Free, no download, no sign-up.</p><a class="btn btn-gold" href="/play/" data-play="article">🎤 Sing now, free</a></div>\n${m}` : m))
+  if (!html.includes('class="cta-band"')) html = html.replace(/<h2 /g, m => (++n === 4 ? `<div class="cta-band"><p>Sing in your browser right now with ${NAME}. Free, no download, no sign-up.</p><a class="btn btn-gold" href="/play/" data-play="article">🎤 Play now</a></div>\n${m}` : m))
   html = html.replace('<!-- wheel -->', wheelHtml(SITE.genres, 'sm', 'Spin it: the wheel picks the genre and a song. Tap to sing it.'))
   return html
 }
@@ -365,7 +361,7 @@ function renderSongs(p) {
     ${p.bodyHtml}
     <h2 id="faq">Frequently asked questions</h2>${faqHtml(p)}
   </article>
-  <aside class="aside" aria-label="More lists"><div class="aside-card"><h2>More song lists</h2><div class="genres one">${hub ? '' : `<a class="genre" href="${pageForGenre.starters.path}">★ Best songs<span>${starters.length}</span></a>`}${genreTiles(p)}</div></div></aside>
+  <aside class="aside" aria-label="More lists" id="more-lists"><div class="aside-card"><h2>More song lists</h2><div class="genres one">${hub ? '' : `<a class="genre" href="${pageForGenre.starters.path}">★ Best songs<span>${starters.length}</span></a>`}${genreTiles(p)}</div></div></aside>
 </div>
 ${relatedHtml(p)}
 ${signup()}`)
@@ -375,6 +371,7 @@ function renderArticle(p) {
   return shell(p, `<section class="page-hero ${p.accent ? 'a-' + p.accent : 'a-gold'}"><div class="wrap">
   ${crumbsHtml(p)}
   <h1>${p.h1}</h1>
+  ${p.tiles ? `<div class="page-tiles">${TILES}</div>` : ''}
   ${byline(p)}
   <div class="answer">${p.leadHtml}</div>
 </div><div class="eqbar" aria-hidden="true">${'<i></i>'.repeat(7)}</div></section>
@@ -385,7 +382,7 @@ function renderArticle(p) {
   </article>
   <aside class="aside" aria-label="On this page">
     <div class="aside-card"><h2>On this page</h2><ol>${toc.map(t => `<li><a href="#${t[1]}">${strip(t[2])}</a></li>`).join('')}${p.faq.length ? '<li><a href="#faq">FAQ</a></li>' : ''}</ol></div>
-    <div class="aside-card cta"><h2>Sing it now</h2><p>500+ karaoke tracks, Roulette, Showdown and Party Rooms. Free in your browser.</p><a class="btn btn-gold" href="/play/" data-play="aside">🎤 Start singing</a></div>
+    <div class="aside-card cta"><h2>Ready to sing?</h2><p>500+ karaoke tracks, Roulette, Showdown and Party Rooms. Free in your browser.</p><a class="btn btn-gold" href="/play/" data-play="aside">🎤 Play now</a></div>
   </aside>
 </div>
 ${relatedHtml(p)}
@@ -400,35 +397,40 @@ function renderTrust(p) {
 <div class="wrap doc a-${p.accent || 'gold'}"><div class="prose">${p.leadHtml}${p.bodyHtml}${p.faq.length ? `<h2 id="faq">Frequently asked questions</h2>${faqHtml(p)}` : ''}</div></div>`)
 }
 function renderGuides(p) {
-  const cards = GUIDES.map(g => `<article class="guide rv" id="${g.id}">
+  const card = g => `<article class="guide rv" id="${g.id}">
   <button class="facade" type="button" data-video="${SITE.guideBase}${g.file}.mp4" data-captions="/captions/${g.file}.vtt" data-poster="/img/${g.poster}.webp" aria-label="Play ${esc(g.title)} (${g.length})">
     <img src="/img/${g.poster}.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1a1205"><path d="M6 4l14 8-14 8z"/></svg></span><span class="len">${g.length}</span>
   </button>
   <div class="guide-body">
-    <h2>${g.emoji} ${esc(g.title)}</h2>
+    <h3>${g.emoji} ${esc(g.title)}</h3>
     <p class="desc">${esc(g.description)}</p>
     <ol>${g.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
     <details><summary>Read the full transcript</summary><div class="transcript"><p>${esc(g.transcript)}</p></div></details>
   </div>
-</article>`).join('\n')
+</article>`
+  const group = (where, id, title, text) => { const list = GUIDES.filter(g => (g.where ?? 'app') === where); return list.length ? `<section class="wrap guide-group ${where === 'web' ? 'a-gold' : 'a-cyan'}" id="${id}" aria-labelledby="${id}-h"><div class="group-head"><h2 id="${id}-h">${title}</h2><p>${text}</p></div><div class="guide-grid">${list.map(card).join('\n')}</div></section>` : '' }
   return shell(p, `<section class="page-hero a-cyan"><div class="wrap">
   ${crumbsHtml(p)}
   <h1>${p.h1}</h1>
   <div class="answer">${p.leadHtml}</div>
+  ${GUIDES.some(g => g.where === 'web') ? `<nav class="jump" aria-label="Choose your guides"><a href="#browser">💻 In your browser</a><a href="#app">📱 Phone app</a></nav>` : ''}
 </div><div class="eqbar" aria-hidden="true">${'<i></i>'.repeat(7)}</div></section>
-<section class="wrap" style="padding:clamp(32px,5vw,56px) 0 clamp(56px,8vw,96px)" aria-label="Guide videos"><div class="guide-grid">${cards}</div>
-<p class="fineprint">Each video has captions burned in. The guides play from our own storage, not YouTube.</p></section>
+${group('web', 'browser', '💻 In your browser', 'For a computer, a TV or a phone browser at micdroppartykaraoke.com/play. Nothing to install.')}
+${group('app', 'app', '📱 Phone app', 'For the iPhone, iPad and Android apps, coming soon to the App Store and Google Play.')}
+<p class="wrap fineprint" style="padding-bottom:clamp(56px,8vw,96px)">Each video has captions burned in. The guides play from our own storage, not YouTube.</p>
 ${signup()}`)
 }
 const shot = (f, alt) => `<div class="phone shot"><img src="/img/app-${f}.webp" width="540" height="1169" alt="${esc(alt)}" loading="lazy" decoding="async"></div>`
 const guideFacade = g => `<div class="reel-card rv"><button class="facade" type="button" data-video="${SITE.guideBase}${g.file}.mp4" data-captions="/captions/${g.file}.vtt" data-poster="/img/${g.poster}.webp" aria-label="Play ${esc(g.title)} (${g.length})"><img src="/img/${g.poster}.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1a1205"><path d="M6 4l14 8-14 8z"/></svg></span><span class="len">${g.length}</span></button><h3>${g.emoji} ${esc(g.title)}</h3><p>${esc(g.description)}</p></div>`
+// The four tiles, handed over by the app repo's scripts/publish-play.mjs so both sites always match
+const TILES = read('templates/tiles.html').replace(/<!--.*?-->\n/, '').trim()
 function renderHome(p) {
   let h = read('templates/home.html')
   h = h.replace('{{wheel}}', wheelHtml(SITE.genres, '', 'Spin it: the wheel picks a genre and a song. Tap to sing it.'))
     .replace('{{faq}}', faqHtml(p)).replace('{{signup}}', signup())
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
     .replace('{{genres}}', genreTiles())
-    .replace('{{slots}}', slotsHtml('starters', HOUSE_SET))
+    .replace('{{tiles}}', TILES)
     .replace('{{guides}}', ['quick-start', 'games', 'party-room'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
     .replace(/\{\{shot:(\w[\w-]*)\|([^}]+)\}\}/g, (_, f, alt) => shot(f, alt))
   return shell(p, h)
@@ -472,7 +474,7 @@ for (const p of pages.filter(p => p.index)) {
     const m = read('templates/home.html').replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.list)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
     body = htmlToMd(m.replace(/<div class="ticker"[\s\S]*?<\/div>/, ''))
   } else if (p.layout === 'guides') {
-    body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
+    body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
   } else {
     const songsMd = p.layout === 'songs' ? `## All ${listOf(p).length} songs\n\n${listOf(p).map((s, i) => `${i + 1}. [${s.title}](${URL0}${singUrl(s.id)}) by ${s.artist}`).join('\n')}\n\n` : ''
     body = `# ${strip(p.h1)}\n\n${['article', 'songs'].includes(p.layout) ? `By ${SITE.author}, ${SITE.org}. Last updated ${p.updated}.\n\n` : ''}${p.lead}\n\n${songsMd}${p.bodyMd.replace(/<!-- wheel -->\n?/g, '').replace(/<[^>]+>/g, '')}\n` + (p.faq.length ? `\n## Frequently asked questions\n\n${p.faq.map(f => `### ${f.q}\n\n${htmlToMd(f.a)}\n`).join('\n')}` : '')

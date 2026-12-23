@@ -1,29 +1,44 @@
 ---
-title: Karaoke on TV: 3 Easy Ways | MicDrop Party Karaoke
+title: Karaoke on TV: 4 Easy Ways | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/karaoke-on-tv
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: Blair Apps
 ---
 
-# Karaoke on TV: three easy ways to get it on the big screen
+# Karaoke on TV: four easy ways to get it on the big screen
 
-By Steve, Blair Apps. Last updated 2026-12-11.
+By Steve, Blair Apps. Last updated 2026-12-23.
 
-The easiest way to do karaoke on TV is to play karaoke videos from your phone or tablet and send them to the TV, either wirelessly with screen mirroring or with an HDMI cable. If you have a smart TV, you can also open karaoke videos in its YouTube app. Whichever you choose, let the TV play the music too, so the lyrics and the sound stay in sync.
+The easiest way to do karaoke on TV is to plug a computer into the TV with an HDMI cable, open [MicDrop Party Karaoke in your browser](/play/) and click Full screen. No computer handy? Send the picture from your phone or tablet with screen mirroring or a cable, or use the YouTube app on a smart TV. Whichever you choose, let the TV play the music too, so the lyrics and the sound stay in sync.
 
-## Three ways to get karaoke on your TV
+## Four ways to get karaoke on your TV
 
 Each method works. The right one depends on your TV, your Wi-Fi and how big the party is.
 
 | Method | Best for | What you need | Watch out for |
 |---|---|---|---|
+| Computer and HDMI cable | The big screen with the least fuss | A computer, an HDMI cable and a free HDMI port on the TV | Some thin laptops need a USB-C to HDMI adapter |
 | Screen mirroring | Quick setup, small to medium groups | A phone or tablet and a TV that supports AirPlay, Chromecast or Miracast | Busy Wi-Fi can make the picture stutter |
-| HDMI cable | Big parties, reliability | An HDMI cable and the right adapter for your phone or tablet | You need to sit near the TV |
+| Phone or tablet and HDMI cable | Parties without a computer | An HDMI cable and the right adapter for your phone or tablet | You need to sit near the TV |
 | YouTube app on the TV | Smart TVs, YouTube Premium members | A smart TV or streaming stick with YouTube | You lose your app’s queue and party features on the TV |
 
-## How to put karaoke on your TV
+## Computer and HDMI cable: step by step
 
-Here’s the setup most people use, with a phone and screen mirroring:
+This is the setup we’d pick for a party. Nothing drops out, there’s nothing to install, and you can run the whole night from the keyboard.
+
+1. **Plug in the cable.** Connect one end of the HDMI cable to your computer and the other to a free HDMI port on the TV. If your laptop only has USB-C, use a USB-C to HDMI adapter.
+2. **Switch the TV to that input.** Press Input or Source on the TV remote and choose the HDMI port you used, such as HDMI 1.
+3. **Show the same picture on both screens.** On Windows, press the Windows key and P, then choose Duplicate. On a Mac, open System Settings, click Displays and set the TV to mirror your screen.
+4. **Send the sound to the TV.** Click the speaker icon on your computer and pick the TV as the output. On a Mac, use Control Center, then Sound.
+5. **Open the karaoke and go full screen.** Go to micdroppartykaraoke.com/play, click Start singing and pick a song. Open the Stage, then click Full screen.
+
+> **Keyboard shortcuts:** Space plays or pauses, N calls the next singer, F is full screen and the / key jumps to search.
+
+**No cable?** In Chrome on a computer, open the three-dot menu, choose Cast and pick your TV. It works with TVs and streaming sticks that support Google Cast, but it depends on your Wi-Fi.
+
+## From a phone: step by step
+
+Here’s how to do it with a phone and screen mirroring:
 
 1. **Connect to the same Wi-Fi.** Put your phone or tablet on the same Wi-Fi network as the TV or streaming device.
 2. **Start screen mirroring.** On iPhone or iPad, open Control Center, tap Screen Mirroring and choose your TV. On Android, tap Smart View, Cast or Screen Cast in the quick settings and pick the TV.
@@ -39,11 +54,11 @@ Screen mirroring copies your phone’s screen onto the TV. iPhones and iPads use
 
 It’s the fastest way to start, but it relies on your Wi-Fi. If lots of guests are streaming on the same network, the picture may stutter. Moving the router closer or switching the TV to a wired network connection helps.
 
-## HDMI cable: the most reliable choice
+## Phone or tablet with an HDMI cable
 
 A cable skips the Wi-Fi completely, so nothing drops out mid-chorus. You need an HDMI cable plus the adapter for your device: a USB-C to HDMI adapter for most Android phones, recent iPads and the iPhone 15 and later, or Apple’s Lightning Digital AV Adapter for older iPhones.
 
-A long cable (3 to 5 meters, about 10 to 15 feet) lets you keep the phone near the singer or the host rather than on the floor by the TV. For a big party, this is the setup we’d pick.
+A long cable (3 to 5 meters, about 10 to 15 feet) lets you keep the phone near the singer or the host rather than on the floor by the TV. For a big party without a computer, this is the one to use.
 
 ## Using the YouTube app on a smart TV
 
@@ -70,6 +85,10 @@ Most karaoke videos online live on YouTube. Apps that play them, including MicDr
 
 ## Frequently asked questions
 
+### How do I connect my computer to my TV for karaoke?
+
+Plug an HDMI cable from the computer into the TV, then choose that HDMI input with the TV remote. On Windows, press the Windows key and P and choose Duplicate. Set the TV as the sound output, open MicDrop Party Karaoke in your browser, pick a song and click Full screen.
+
 ### How do I get karaoke on my TV from my phone?
 
 Connect your phone and TV to the same Wi-Fi, then use Screen Mirroring (iPhone) or Cast or Smart View (Android) to show your phone on the TV. Turn the phone sideways and play the karaoke video full screen. A wired HDMI adapter works too, with no Wi-Fi needed.
@@ -84,11 +103,7 @@ The usual cause is a Bluetooth speaker playing the music while the picture is on
 
 ### What is the best way to do karaoke on TV for a big party?
 
-An HDMI cable from a phone or tablet to the TV is the most reliable: it doesn’t depend on Wi-Fi. Pair it with a wired soundbar or PA speaker, and separate wireless mics with their own receiver.
-
-### Do I need a karaoke app for TV karaoke?
-
-You can play karaoke videos without one, but an app keeps a songbook, a singer queue and party games in one place. MicDrop Party Karaoke adds Stage mode for the TV and lets guests add songs from their own phones.
+An HDMI cable from a computer, phone or tablet to the TV is the most reliable: it doesn’t depend on Wi-Fi. Pair it with a wired soundbar or PA speaker, and separate wireless mics with their own receiver.
 
 ### Will karaoke on TV have ads?
 

@@ -33,28 +33,27 @@ p{margin:0 0 1em}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px;margin-right:auto}
 .brand img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 16px rgba(34,228,255,.5),0 0 2px var(--gold-hi)}
 .brand b{font:900 20px var(--display);letter-spacing:.02em;background:linear-gradient(180deg,#fff 10%,var(--gold-hi) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav{display:none;gap:2px;align-items:center}
+.nav{display:flex;gap:2px;align-items:center}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
 .nav a:hover,.nav a[aria-current=page]{color:#fff;background:rgba(255,255,255,.08)}
 .top .btn-mini{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--gold);color:#1a1205;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
 .top .btn-mini:hover{background:var(--gold-hi);color:#1a1205}
-.menu-btn{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
-.menu-btn svg{width:22px;height:22px}
-@media(min-width:1040px){.nav{display:flex}.menu-btn{display:none}}
+.top .btn-join{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--cyan);color:#CFF8FF;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;background:rgba(34,228,255,.1);transition:background .2s,box-shadow .2s}
+.top .btn-join i{font-style:normal}
+.top .btn-join:hover{background:rgba(34,228,255,.22);box-shadow:0 0 20px rgba(34,228,255,.4);color:#fff}
+/* Phones: the same four links fit in the bar, so there is no hidden menu */
+@media(max-width:600px){.top .brand b,.top .btn-join i{display:none}.top .wrap{gap:6px}.nav{gap:0}.nav a{padding:0 9px;color:#fff}.top .btn-mini,.top .btn-join{padding:0 14px}}
+@media(max-width:374px){.top .wrap{gap:4px;padding-inline:10px}.top .brand{flex:none}.top .brand img{width:32px;height:32px}.nav a{padding:0 5px;font-size:13px}.top .btn-mini,.top .btn-join{padding:0 9px;font-size:13px}}
 
-/* bottom sheet menu */
-.sheet{position:fixed;inset:0;z-index:150;visibility:hidden;pointer-events:none}
-.sheet.open{visibility:visible;pointer-events:auto}
-.sheet-bg{position:absolute;inset:0;background:rgba(4,7,16,.7);opacity:0;transition:opacity .25s}
-.sheet.open .sheet-bg{opacity:1}
-.sheet-panel{position:absolute;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;background:var(--navy-2);border-radius:28px 28px 0 0;border-top:2px solid var(--gold);
-  padding:12px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .35s cubic-bezier(.2,.9,.25,1);box-shadow:0 -20px 60px rgba(0,0,0,.5)}
-.sheet.open .sheet-panel{transform:none}
-.sheet-grip{width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin:4px auto 14px}
-.sheet nav{display:grid;gap:6px}
-.sheet nav a{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 16px;border-radius:14px;text-decoration:none;color:#fff;font-weight:600;background:rgba(255,255,255,.04)}
-.sheet nav a:hover{background:rgba(255,255,255,.1)}
-.sheet .close{margin-top:12px;width:100%;min-height:52px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff;font:600 16px var(--body);cursor:pointer}
+/* guides page: browser and phone app, side by side in the menu, one after the other on the page */
+.jump{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.jump a{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;border:1.5px solid rgba(255,210,122,.6);background:rgba(217,155,38,.16)}
+.jump a:hover{background:rgba(217,155,38,.34)}
+.guide-group{padding-top:clamp(36px,5vw,64px);scroll-margin-top:72px}
+.group-head{margin-bottom:22px;padding-left:18px;border-left:5px solid var(--accent)}
+.group-head h2{margin:0;font-size:clamp(30px,4.4vw,46px)}
+.group-head p{margin:6px 0 0;color:var(--muted);font-size:18px}
+
 
 /* ---------- buttons ---------- */
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;
@@ -85,9 +84,8 @@ p{margin:0 0 1em}
 @keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
 
 /* ---------- hero ---------- */
-.stage{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:grid;align-content:center;gap:clamp(40px,6vw,28px);
-  padding:104px clamp(18px,5vw,72px) 110px}
-@media(min-width:1000px){.stage{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}}
+.stage{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:grid;align-content:center;justify-items:center;gap:clamp(14px,2.4svh,24px);
+  padding:84px clamp(14px,4vw,64px) 72px}
 @media(min-width:1800px){.stage{padding-inline:max(72px,calc((100vw - 1640px)/2))}}
 .stage .bg{position:absolute;inset:0;z-index:-3;background:var(--navy)}
 .stage .bg img,.stage .bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
@@ -96,9 +94,6 @@ p{margin:0 0 1em}
 .scrim{position:absolute;inset:0;z-index:-2;background:
   radial-gradient(120% 80% at 80% 40%,rgba(15,23,42,0) 0%,rgba(15,23,42,.55) 60%,rgba(15,23,42,.92) 100%),
   linear-gradient(180deg,rgba(15,23,42,.7) 0%,rgba(15,23,42,.45) 35%,rgba(15,23,42,.94) 100%)}
-@media(min-width:1000px){.scrim{background:
-  linear-gradient(90deg,rgba(15,23,42,.96) 0%,rgba(15,23,42,.84) 38%,rgba(15,23,42,.35) 70%,rgba(15,23,42,.55) 100%),
-  linear-gradient(180deg,rgba(15,23,42,.45),rgba(15,23,42,0) 30%,rgba(15,23,42,.88) 100%)}}
 .beam{position:absolute;top:-30svh;width:46vmax;height:150svh;z-index:-1;pointer-events:none;transform-origin:50% 0;mix-blend-mode:screen;opacity:.4}
 @media(max-width:979px){.beam{height:240svh}}
 .beam.b1{left:6%;background:conic-gradient(from 168deg at 50% 0,transparent 0deg,rgba(255,210,122,.55) 12deg,transparent 24deg);animation:sweepA 9s ease-in-out infinite}
@@ -108,8 +103,17 @@ p{margin:0 0 1em}
 @keyframes sweepB{0%,100%{transform:rotate(20deg)}50%{transform:rotate(-16deg)}}
 .spot{position:absolute;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;z-index:-1;pointer-events:none;border-radius:50%;
   background:radial-gradient(circle,rgba(255,210,122,.16),transparent 65%);transform:translate3d(-999px,-999px,0);transition:transform .25s ease-out}
-.hero-copy{max-width:740px}
-.hero-copy h1{font-weight:900;line-height:1.03;font-size:clamp(34px,5vw,70px);margin:18px 0}
+.hero-copy{max-width:1080px;text-align:center}
+.hero-copy h1{font-weight:900;line-height:1.05;font-size:clamp(27px,min(4.2vw,6.6svh),60px);margin:clamp(8px,1.6svh,16px) 0;text-wrap:balance}
+.hero-copy .lede{max-width:none;margin:0;font-size:clamp(16px,2.4svh,20px)}
+/* The four tiles, right under the headline (their own look is in tiles.css) */
+@font-face{font-family:"Tile Bebas";src:url(/fonts/bebas.woff2) format("woff2");font-display:swap}
+.sheet-grip{width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin:4px auto 14px}
+.hero-tiles{display:grid;justify-items:center;gap:6px;width:100%;max-width:1240px;scroll-margin-top:90px}
+.hero-tiles .badges{justify-content:center}
+.t-code a:hover{color:#fff}
+.page-tiles{margin:26px 0 22px;text-align:center}
+.wheel-art{display:grid;justify-items:center;padding:20px 0 40px}
 .kw{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(100deg,var(--gold) 0%,var(--gold-hi) 30%,#fff 45%,var(--gold-hi) 60%,var(--gold) 100%);
   background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
 @keyframes shine{to{background-position:-220% 0}}
@@ -247,9 +251,9 @@ p{margin:0 0 1em}
 .tv-video b{display:grid;place-items:center;width:56px;height:40px;border-radius:12px;background:#ff0033;color:#fff;margin:0 auto 8px;font-size:18px}
 .walkup{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;border-radius:12px;background:linear-gradient(90deg,var(--gold),var(--gold-hi));color:#1a1205;font-weight:800}
 .walkup small{font-weight:600;opacity:.8}
-.tv-glow{transition:filter 1s, opacity 1s}
-.js .tv-glow{opacity:.55}
-.in .tv-glow,.in.tv-glow{opacity:1}
+.tv-glow{transition:filter .4s}
+
+
 
 /* pricing */
 .plans{display:grid;gap:20px;align-items:stretch}
@@ -391,7 +395,7 @@ p{margin:0 0 1em}
 .facade .len{position:absolute;right:12px;bottom:12px;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.75);color:#fff;font-weight:700;font-size:13px}
 .guide video{width:100%;aspect-ratio:16/9;background:#000}
 .guide-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px}
-.guide h2{font-size:23px;margin:0}
+.guide h3{font-size:23px;margin:0}
 .guide .desc{color:var(--muted);margin:0 0 8px}
 .guide ol{padding-left:1.2em;margin:4px 0 10px;color:#DCE3EF}
 .guide ol li{margin-bottom:6px}
@@ -428,9 +432,10 @@ p{margin:0 0 1em}
 .foot .legal{margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.6}
 
 /* ---------- reveal (only when JS is running) ---------- */
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}
+/* Content is always at full strength: scrolling only gives it a quick lift, never a fade that looks switched off */
+.js .rv{transform:translateY(12px);transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{transform:none}
+.js .rv.d1{transition-delay:.03s}.js .rv.d2{transition-delay:.06s}
 
 #fx{position:fixed;inset:0;z-index:300;pointer-events:none;width:100vw;height:100vh}
 
@@ -496,13 +501,7 @@ p{margin:0 0 1em}
 @keyframes ticket{from{opacity:0;transform:translate(-50%,60px) rotate(-14deg) scale(.6)}}
 
 /* ---------- Setlist Slots ---------- */
-.slots-sec{background:radial-gradient(60% 80% at 80% 50%,rgba(139,92,246,.28),transparent 65%),var(--deep)}
-.slots-wrap{display:grid;gap:clamp(28px,5vw,64px);align-items:center}
-.slots-wrap>*,.songs-top>*{min-width:0}
-@media(min-width:980px){.slots-wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
-.slots-wrap p{color:var(--muted);font-size:18px}
-.pools{display:flex;flex-wrap:wrap;gap:8px}
-.pools[hidden]{display:none}
+.songs-top>*{min-width:0}
 button.chip{min-height:44px;padding:0 16px;color:#fff;font-family:var(--body);cursor:pointer;transition:transform .15s}
 button.chip:active{transform:scale(.94)}
 button.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold-hi);color:#1a1205}
@@ -583,8 +582,8 @@ a.genre span{color:var(--muted);white-space:nowrap}
 .press-grid.shots img{width:100%;max-width:180px;height:auto;border-radius:18px}
 
 /* ---------- headline lights: each word lands like a game-show reveal ---------- */
-.js .sec h2 .w{display:inline-block;opacity:0;transform:translateY(.7em) rotate(4deg) scale(.86);transition:opacity .4s ease,transform .55s cubic-bezier(.2,1.6,.4,1);transition-delay:calc(var(--i)*55ms)}
-.js .rv.in h2 .w{opacity:1;transform:none}
+.js .sec h2 .w{display:inline-block;transform:translateY(.18em) rotate(2deg);transition:transform .28s cubic-bezier(.2,1.6,.4,1);transition-delay:calc(var(--i)*18ms)}
+.js .rv.in h2 .w{transform:none}
 
 /* ---------- sing bar: one thumb away on phones ---------- */
 .singbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;transform:translateY(160%);transition:transform .4s cubic-bezier(.2,1.3,.4,1)}
@@ -613,7 +612,7 @@ a.genre span{color:var(--muted);white-space:nowrap}
 /* spacing fixes */
 .prose .wheel-zone{margin:48px auto 130px}
 .sec>.wrap>.feat:only-child{padding:0}
-@media(max-width:400px){.top .btn-mini{display:none}.eyebrow{font-size:11px;letter-spacing:.06em}}
+@media(max-width:400px){.eyebrow{font-size:11px;letter-spacing:.06em}}
 .page-hero .wrap{position:relative;z-index:1}
 @media(max-width:900px){.page-hero .eqbar{display:none}.answer{font-size:17px}}
 /* narrow phones: let wide tables scroll inside their box, and keep decorative glows from widening the page */

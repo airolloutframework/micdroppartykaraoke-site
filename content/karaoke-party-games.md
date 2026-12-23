@@ -2,6 +2,7 @@
 slug: karaoke-party-games
 layout: article
 accent: violet
+tiles: top
 title: Karaoke Party Games: 10 Fun Ideas | MicDrop Party Karaoke
 description: Ten karaoke party games that get everyone singing, from karaoke roulette and a Showdown contest to karaoke bingo, duet draft and finish-the-line. Rules included.
 h1: <em>Karaoke party games</em> that get everyone singing
