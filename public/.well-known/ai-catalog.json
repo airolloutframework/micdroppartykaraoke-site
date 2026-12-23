@@ -1,0 +1,17 @@
+{
+ "specVersion": "1.0",
+ "entries": [
+  {
+   "identifier": "urn:air:micdroppartykaraoke.com:mcp:karaoke",
+   "type": "application/mcp-server-card+json",
+   "url": "https://micdroppartykaraoke.com/mcp/server-card",
+   "representativeQueries": [
+    "find karaoke songs by an artist",
+    "build a karaoke set list for a party",
+    "plan a karaoke birthday party",
+    "how to run a karaoke contest",
+    "sing karaoke online free in a browser"
+   ]
+  }
+ ]
+}

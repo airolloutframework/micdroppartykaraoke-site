@@ -4,8 +4,8 @@
 - Developer and publisher: Blair Apps. Built by Steve.
 - Website: https://micdroppartykaraoke.com
 - Support: support@micdroppartykaraoke.com
-- Platforms: iPhone, iPad and Android, with a web version planned. Status: coming soon. The store listings are not live yet.
-- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription.
+- Platforms: any modern browser at https://micdroppartykaraoke.com/play/ (available now, free, no account). iPhone, iPad and Android apps are coming soon; the store listings are not live yet.
+- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription, and it comes with the phone and tablet apps: it is not sold on the web yet.
 
 ## What the app does
 

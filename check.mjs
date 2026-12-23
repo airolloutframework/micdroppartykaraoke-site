@@ -10,7 +10,7 @@ const SITE = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'))
 const errors = [], warns = []
 const err = (f, m) => errors.push(`${f}: ${m}`), warn = (f, m) => warns.push(`${f}: ${m}`)
 const strip = h => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
-const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const slugify = s => s.toLowerCase().replace(/r&b/g, 'rnb').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 const files = readdirSync(OUT).filter(f => f.endsWith('.html') && f !== 'player.html')
 const html = Object.fromEntries(files.map(f => [f, readFileSync(join(OUT, f), 'utf8')]))
@@ -69,7 +69,8 @@ for (const f of files) {
     if (!/\salt="/.test(m[0])) err(f, `img without alt: ${m[0].slice(0, 80)}`)
   }
   if (/\bmic ?drop karaoke\b/i.test(h)) err(f, 'NAMING RULE: says "MicDrop Karaoke" or "Mic Drop Karaoke"')
-  if (/\b(beer|wine|vodka|tequila|cocktail|drunk|shots?\b(?! of)|booze|alcohol)/i.test(strip(h.replace(/<script[\s\S]*?<\/script>/g, '')))) warn(f, 'possible drinking reference: ' + strip(h).match(/.{30}\b(beer|wine|vodka|tequila|cocktail|drunk|shots?|booze|alcohol)\b.{30}/i)?.[0])
+  const words = strip(h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<ol class="song-list">[\s\S]*?<\/ol>/g, ''))
+  if (/\b(beer|wine|vodka|tequila|cocktail|drunk|shots?\b(?! of)|booze|alcohol)/i.test(words)) warn(f, 'possible drinking reference: ' + words.match(/.{30}\b(beer|wine|vodka|tequila|cocktail|drunk|shots?|booze|alcohol)\b.{30}/i)?.[0])
 }
 for (const [t, fs] of Object.entries(titles)) if (fs.length > 1) err(fs.join(', '), `share the title "${t}"`)
 for (const [d, fs] of Object.entries(descs)) if (fs.length > 1) err(fs.join(', '), `share a description`)
@@ -81,7 +82,7 @@ for (const md of readdirSync(join(ROOT, 'content')).filter(f => f.endsWith('.md'
   const fm = Object.fromEntries([...readFileSync(join(ROOT, 'content', md), 'utf8').replace(/\r/g, '').split('---')[1].matchAll(/^(\w+):\s*(.*)$/gm)].map(m => [m[1], m[2].trim()]))
   if (!fm.keyword) continue
   const f = fm.slug ? fm.slug + '.html' : 'index.html', h = html[f]
-  const title = (h.match(/<title>([^<]*)<\/title>/) || [])[1].toLowerCase()
+  const title = strip((h.match(/<title>([^<]*)<\/title>/) || [])[1]).toLowerCase()
   const h1 = strip((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]).toLowerCase()
   const kw = fm.keyword.toLowerCase()
   const ok = { title: title.includes(kw), h1: h1.includes(kw), slug: fm.slug === slugify(kw) }
@@ -131,11 +132,24 @@ for (const f of files) {
         case 'HowTo': need(f, n, ['name', 'step']); for (const s of n.step || []) if (!s.text) err(f, 'HowTo step without text'); break
         case 'BreadcrumbList': (n.itemListElement || []).forEach((it, i) => { if (it.position !== i + 1 || !it.name || !it.item) err(f, 'BreadcrumbList item incomplete') }); break
         case 'Article': need(f, n, ['headline', 'image', 'author', 'datePublished', 'dateModified', 'publisher']); if (n.headline?.length > 110) warn(f, 'Article headline over 110 characters'); break
+        case 'ItemList': need(f, n, ['name', 'numberOfItems', 'itemListElement']); if (n.numberOfItems !== n.itemListElement.length || n.itemListElement.length !== (html[f].match(/<li class="song"/g) || []).length) err(f, 'ItemList does not match the songs on the page'); break
+        case 'WebApplication': need(f, n, ['name', 'url', 'offers.price', 'browserRequirements']); break
         case 'Person': need(f, n, ['name', 'url']); break
       }
     }
   }
 }
+
+// ---------- song links: every Sing it, set and night link must open something at /play/
+const feed = JSON.parse(readFileSync(join(OUT, 'api/songs.json'), 'utf8')), songIds = new Set(feed.songs.map(s => s.id))
+const nights = new Set(feed.genres.map(g => g.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-')))
+let songLinks = 0
+for (const f of files) for (const m of html[f].matchAll(/"\/play\/\?(song|queue|night|game)=([^"]+)"/g)) {
+  songLinks++
+  const ok = m[1] === 'song' || m[1] === 'queue' ? m[2].split(',').every(i => songIds.has(i)) : m[1] === 'night' ? nights.has(m[2]) : ['roulette', 'showdown'].includes(m[2])
+  if (!ok) err(f, `play link opens nothing: ${m[0]}`)
+}
+JSON.parse(readFileSync(join(OUT, '.well-known/ai-catalog.json'), 'utf8')); JSON.parse(readFileSync(join(OUT, 'api/facts.json'), 'utf8'))
 
 // ---------- discovery files present
 for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'site.webmanifest', '_redirects', '_headers', 'favicon.ico', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'og-image.png', `${SITE.indexnowKey}.txt`, 'player.html', 'join-app/join.html'])
@@ -146,7 +160,7 @@ if (/frame|X-Frame/i.test(readFileSync(join(OUT, '_headers'), 'utf8').replace(/^
 for (const l of readFileSync(join(OUT, 'llms.txt'), 'utf8').matchAll(/\]\((https:\/\/micdroppartykaraoke\.com[^)]*)\)/g)) if (!fileFor(l[1].slice(SITE.url.length) || '/')) err('llms.txt', `link has no page: ${l[1]}`)
 for (const m of readFileSync(join(OUT, 'llms.txt'), 'utf8').matchAll(/Markdown: https:\/\/micdroppartykaraoke\.com\/(\S+)/g)) if (!existsSync(join(OUT, m[1]))) err('llms.txt', `mirror missing: ${m[1]}`)
 
-console.log(`Checked ${files.length} pages and ${linkCount} internal links.\n`)
+console.log(`Checked ${files.length} pages and ${linkCount} internal links, ${songLinks} play links.\n`)
 console.log('3 Kings (main keyword in title, H1, URL):\n  ' + kings.join('\n  ') + '\n')
 console.log('JSON-LD types per page:\n' + Object.entries(schemaReport).map(([f, t]) => `  ${f}: ${t}`).join('\n') + '\n')
 if (warns.length) console.log(`Warnings (${warns.length}):\n  ` + [...new Set(warns)].join('\n  ') + '\n')

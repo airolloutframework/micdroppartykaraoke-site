@@ -12,12 +12,12 @@
   <div class="spot" id="spot" aria-hidden="true"></div>
 
   <div class="hero-copy">
-    <span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>MicDrop Party Karaoke · coming soon</span>
+    <span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Live now in your browser</span>
     <h1 id="h1">The <span class="kw">karaoke party app</span> that turns any room into a <span class="neon">stage</span>.</h1>
-    <p class="lede">Sing from your phone or tablet, or put it on the big screen. Pick from <strong>500+ karaoke tracks in 10 genres</strong>, spin the Roulette, start a Showdown, and let friends join from their phones. <strong>Guests never need the app.</strong></p>
+    <p class="lede"><strong>500+ karaoke tracks, free in your browser.</strong> Pick a song, spin the Roulette or start a Showdown, and let friends join from their phones. No download, no sign-up.</p>
     <div class="ctas">
-      <a class="btn btn-gold ping" href="#signup" data-confetti>🎤 Get notified at launch</a>
-      <span class="soon"><span class="dot" aria-hidden="true"></span>Play in your browser: coming soon</span>
+      <a class="btn btn-gold btn-xl ping" href="/play/" data-play="hero">🎤 Sing now, free</a>
+      <a class="btn btn-ghost" href="/join">Join a friend’s party</a>
     </div>
     <div class="badges" role="list" aria-label="App stores">
       <div class="badge" role="listitem">
@@ -34,18 +34,29 @@
   {{wheel}}
 
   <div class="ticker" aria-label="Highlights"><ul>
-    <li>500+ karaoke tracks</li><li>10 genres</li><li>Party Rooms</li><li>Guests join with no app</li><li>Karaoke Roulette</li><li>MicDrop Showdown</li><li>Chaos mode</li><li>Stage mode on the TV</li><li>Pro Host $4.99 once</li>
+    <li>Free in your browser</li><li>500+ karaoke tracks</li><li>10 genres</li><li>Party Rooms</li><li>Guests join with no app</li><li>Karaoke Roulette</li><li>MicDrop Showdown</li><li>Chaos mode</li><li>Stage mode on the TV</li><li>Pro Host $4.99 once</li>
   </ul></div>
 </section>
 
+<section class="sec slots-sec a-violet" id="setlist" aria-labelledby="set-h"><div class="wrap slots-wrap">
+  <div class="rv"><span class="kicker">Can’t decide?</span><h2 id="set-h">Pull the lever. <span class="kw">Sing three songs.</span></h2>
+    <p>Setlist Slots picks a three-song set from the songbook. Like it? One tap and the first song is ready to sing. Hate it? Pull again.</p>
+    <div class="pools" role="group" aria-label="Choose a style" hidden>
+      <button class="chip" type="button" data-pool="starters" aria-pressed="true">★ Party Starters</button><button class="chip" type="button" data-pool="80s" aria-pressed="false">80s</button><button class="chip" type="button" data-pool="90s" aria-pressed="false">90s</button><button class="chip" type="button" data-pool="Rock" aria-pressed="false">Rock</button><button class="chip" type="button" data-pool="Pop" aria-pressed="false">Pop</button><button class="chip" type="button" data-pool="Country" aria-pressed="false">Country</button><button class="chip" type="button" data-pool="Duets" aria-pressed="false">Duets</button><button class="chip" type="button" data-pool="Christmas" aria-pressed="false">Christmas</button>
+    </div></div>
+  <div class="rv d1">{{slots}}</div>
+</div></section>
+
 <section class="sec" id="how" aria-labelledby="how-h"><div class="wrap">
   <div class="sec-head center rv"><span class="kicker">How it works</span><h2 id="how-h">From couch to <span class="kw">main stage</span> in three steps</h2>
-    <p>No karaoke machine, no microphones you have to buy, no account to make. If you have a phone or tablet, you have a karaoke party. A TV makes it even bigger.</p></div>
+    <p>No karaoke machine, no microphones you have to buy, no account to make. If you have a computer, phone or tablet, you have a karaoke party. A TV makes it even bigger.</p></div>
   <div class="steps">
-    <div class="step rv"><div class="ico" aria-hidden="true">📺</div><h3>Put it on the TV</h3><p>Mirror your phone or tablet to the TV, or plug in a cable. Stage mode fills the screen with the karaoke video and the lyrics in it.</p></div>
+    <div class="step rv"><div class="ico" aria-hidden="true">📺</div><h3>Open it on a big screen</h3><p>Tap Sing now on a computer, tablet or phone. Plug into the TV or mirror it, and Stage mode fills the screen with the karaoke video.</p></div>
     <div class="step rv d1"><div class="ico" aria-hidden="true">🎡</div><h3>Pick a song or spin</h3><p>Browse 500+ tracks, tap Party Starters for sure-fire crowd-pleasers, or let Karaoke Roulette pick for you.</p></div>
     <div class="step rv d2"><div class="ico" aria-hidden="true">🎤</div><h3>Sing, score, repeat</h3><p>Friends join from their phones to add songs and vote. Up Next keeps the turns fair while the crowd cheers you on.</p></div>
   </div>
+  <div class="reel-row" aria-label="Watch how it works">{{guides}}</div>
+  <p class="center-link"><a href="/guides">See all 7 video guides →</a></p>
 </div></section>
 
 <section class="sec" id="features" aria-labelledby="feat-h" style="padding-top:0"><div class="wrap">
@@ -54,9 +65,10 @@
   <div class="feat a-gold" id="songbook">
     <div class="rv"><span class="kicker">Songbook</span><h3>500+ karaoke tracks. 10 genres. Zero setup.</h3>
       <p>MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tracks, from 60s sing-alongs to Christmas classics. Search for anything else and it finds the karaoke version on YouTube.</p>
-      <ul><li>Party Starters: about 70 sure-fire crowd-pleasers on one gold button</li><li>Filter by decade or genre, or search any song or artist</li><li>Save your favorites as a songbook for next time</li></ul>
+      <ul><li>Party Starters: 72 sure-fire crowd-pleasers on one gold button</li><li>Filter by decade or genre, or search any song or artist</li><li>Tap a genre to see every song and sing one now</li></ul>
+      <a class="more" href="/best-karaoke-songs">See the 72 best karaoke songs →</a>
     </div>
-    <div class="feat-art rv d1" aria-label="The ten genres in the songbook">
+    <div class="feat-art rv d1">
       <div class="big-num"><span data-count="500" data-suffix="+">500+</span></div>
       <p style="margin:0 0 18px;color:var(--muted)">karaoke tracks, ready to sing</p>
       <div class="genres">{{genres}}</div>
@@ -70,14 +82,7 @@
       <a class="more" href="/karaoke-party">How to host a karaoke party →</a>
     </div>
     <div class="feat-art rv d1">
-      <div class="phone" role="img" aria-label="A guest's phone showing the join page with room code KQTB">
-        <div class="phone-screen">
-          <small>micdroppartykaraoke.com/join</small>
-          <div class="tiles" aria-hidden="true"><span class="tile">K</span><span class="tile">Q</span><span class="tile">T</span><span class="tile">B</span></div>
-          <div class="fake-input" aria-hidden="true">Your name: Priya</div>
-          <div class="fake-btn" aria-hidden="true">Join the party</div>
-        </div>
-      </div>
+      {{shot:party-room-guest|A guest’s phone in a Party Room: cheer buttons, who is singing now, and a list to request a song}}
       <div class="qr-note"><svg class="qr" viewBox="0 0 21 21" aria-hidden="true"><path fill="#0F172A" d="M0 0h7v7H0zm1 1v5h5V1zm1 1h3v3H2zM14 0h7v7h-7zm1 1v5h5V1zm1 1h3v3h-3zM0 14h7v7H0zm1 1v5h5v-5zm1 1h3v3H2zM9 0h2v2H9zm2 2h2v2h-2zM8 4h2v3H8zm4 4h2v2h-2zM8 9h3v2H8zm-8 0h2v2H0zm3 0h3v2H3zm12 0h2v3h-2zm3 2h3v2h-3zM9 13h2v3H9zm3 1h3v2h-3zm4 2h2v2h-2zm-4 3h3v2h-3zm7 0h2v2h-2zM10 17h1v4h-1z"/></svg><span>Scan, type the code, or tap the Invite link</span></div>
     </div>
   </div>
@@ -86,12 +91,11 @@
     <div class="rv"><span class="kicker">Karaoke Roulette</span><h3>Can’t decide? Let the wheel pick.</h3>
       <p>Spin the wheel and sing whatever it lands on. Pick the pools you want in the mix, from Party Starters to 80s to Duets, and the wheel never repeats a song. In a hurry? Tap Surprise me in Browse for an instant pick.</p>
       <ul><li>Genre pools you can mix and match</li><li>No repeats, so the night stays fresh</li><li>Pro Host adds the Mercy Re-Spin, twist wedges and your own custom wedges</li></ul>
-      <a class="more" href="/karaoke-roulette">Spin the Karaoke Roulette wheel →</a>
+      <a class="more" href="/karaoke-roulette">How to play Karaoke Roulette →</a>
+      <a class="more" href="/play/?game=roulette" rel="nofollow" data-play="roulette">Spin it for real →</a>
     </div>
     <div class="feat-art rv d1">
-      <div class="board-top"><span>Tonight’s pools</span><b>No repeats</b></div>
-      <div class="genres" style="margin-bottom:16px"><div class="genre">★ Party Starters</div><div class="genre">80s</div><div class="genre">Duets</div><div class="genre">Pop</div><div class="genre">Rock</div><div class="genre">90s</div></div>
-      <div class="walkup" style="background:linear-gradient(90deg,var(--violet),var(--magenta));color:#fff">🎡 <span>The wheel says: <strong>Duets</strong><br><small>Grab a partner, you’re up!</small></span></div>
+      {{shot:roulette|The Karaoke Roulette wheel in MicDrop Party Karaoke, loaded with song titles}}
     </div>
   </div>
 
@@ -100,15 +104,11 @@
       <p>Add your singers, pick 3 rounds, and battle it out. Each round raises the stakes, the final round is worth double points, and the crowd’s verdict decides every score: Good Effort, Nailed It or Mic Drop.</p>
       <ul><li>Quick 3-round clashes on the free version</li><li>5 and 7 round championships with Pro Host</li><li>The MicDrop Champion takes the podium at the end</li></ul>
       <a class="more" href="/karaoke-party-games">More karaoke party games →</a>
+      <a class="more" href="/play/?game=showdown" rel="nofollow" data-play="showdown">Start a Showdown now →</a>
     </div>
-    <div class="feat-art rv d1" role="img" aria-label="A Showdown scoreboard: Priya 18 points, Sam 15, Jordan 12, in round 3 of 3 with double points">
-      <div class="board-top" aria-hidden="true"><span>Round 3 of 3</span><b>Double points</b></div>
-      <div class="board" aria-hidden="true">
-        <div class="row"><span class="pos">1</span><span class="who">👑 Priya</span><span class="pts" data-count="18">18</span></div>
-        <div class="row"><span class="pos">2</span><span class="who">Sam</span><span class="pts" data-count="15">15</span></div>
-        <div class="row"><span class="pos">3</span><span class="who">Jordan</span><span class="pts" data-count="12">12</span></div>
-      </div>
-      <div class="verdicts" aria-hidden="true"><span>Good Effort</span><span>Nailed It</span><span>🎤 Mic Drop</span></div>
+    <div class="feat-art duo rv d1">
+      {{shot:standings|MicDrop Showdown standings after round 2, with points for four singers}}
+      {{shot:champion|The MicDrop Champion podium with first, second and third place}}
     </div>
   </div>
 </div></section>
@@ -124,12 +124,10 @@
         <li>The star vote runs beside the next song and never makes the next singer wait</li>
       </ul>
     </div>
-    <div class="feat-art rv d1" role="img" aria-label="Chaos mode on a guest's phone: a chaos meter nearly full, Praise and Taunt buttons, five stars and a Golden Mic badge">
+    <div class="feat-art rv d1">
       <div class="board-top" aria-hidden="true"><span>Chaos meter</span><b>92%</b></div>
       <div class="meter" aria-hidden="true"><i></i></div>
-      <div class="chaos-btns" aria-hidden="true"><span>👏 Praise</span><span>🍅 Taunt</span></div>
-      <div class="stars" aria-hidden="true">★★★★★</div>
-      <div style="text-align:center" aria-hidden="true"><span class="golden">🎤 Golden Mic!</span></div>
+      {{shot:chaos|Chaos mode on a guest’s phone, with rows of praise and taunt buttons for the singer}}
     </div>
   </div>
 </div></section>
@@ -138,7 +136,7 @@
   <div class="feat flip">
     <div class="rv"><span class="kicker">Stage mode on the TV</span><h2 id="stage-h">The big screen is the stage.</h2>
       <p style="color:var(--muted);font-size:18px">Stage mode shows the karaoke video full screen on your TV, and a walk-up banner tells the room who’s next, right beside the video, never on top of it. No TV? Prop a tablet on a stand and get the video on one side and the queue on the other.</p>
-      <ul style="list-style:none;padding:0;display:grid;gap:10px"><li>Mirror your screen, use an HDMI cable, or cast from the YouTube app</li><li>Works on iPhone, iPad and Android tablets</li><li>Videos play in YouTube’s official player, with its own controls</li></ul>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px"><li>Plug a computer into the TV, or mirror your phone or tablet</li><li>Works in your browser today, with a Full screen button and keyboard shortcuts</li><li>Videos play in YouTube’s official player, with its own controls</li></ul>
       <a class="more" href="/karaoke-on-tv">Three ways to get karaoke on your TV →</a>
     </div>
     <div class="rv d1 tv-glow">
@@ -167,6 +165,7 @@
         <li>Stage mode and one saved songbook</li>
         <li>Guests always join free, from any phone browser</li>
       </ul>
+      <a class="btn btn-gold" href="/play/" data-play="pricing">🎤 Sing now, free</a>
     </div>
     <div class="plan pro rv d1">
       <span class="tag">Best for hosts</span>
@@ -180,9 +179,10 @@
         <li>Fair Order, plus unlimited songbooks with backup and restore</li>
         <li>Buy Pro once, use it on all your devices <span class="coming">Coming</span></li>
       </ul>
+      <a class="btn btn-ghost" href="#signup">Tell me when the apps launch</a>
     </div>
   </div>
-  <p class="fineprint" style="text-align:center">Pro Host is a one-time in-app purchase through the App Store or Google Play. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.</p>
+  <p class="fineprint" style="text-align:center">Screens on this page show Pro Host. It’s a one-time in-app purchase coming with the iPhone, iPad and Android apps, and it isn’t sold on the web yet. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.</p>
 </div></section>
 
 <section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:0"><div class="wrap">

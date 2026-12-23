@@ -1,6 +1,6 @@
 # MicDrop Party Karaoke
 
-> MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 500+ karaoke tracks in 10 genres on your phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.
+> MicDrop Party Karaoke is a karaoke party app you can play free in your browser now, with iPhone, iPad and Android apps coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock in the apps.
 
 ## Brand facts
 
@@ -8,8 +8,8 @@
 - Developer and publisher: Blair Apps. Built by Steve.
 - Website: https://micdroppartykaraoke.com
 - Support: support@micdroppartykaraoke.com
-- Platforms: iPhone, iPad and Android, with a web version planned. Status: coming soon. The store listings are not live yet.
-- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription.
+- Platforms: any modern browser at https://micdroppartykaraoke.com/play/ (available now, free, no account). iPhone, iPad and Android apps are coming soon; the store listings are not live yet.
+- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription, and it comes with the phone and tablet apps: it is not sold on the web yet.
 
 ## What the app does
 
@@ -36,16 +36,43 @@
 
 ## Party guides
 
+- [Family karaoke](https://micdroppartykaraoke.com/family-karaoke): How to plan a family karaoke night: songs for kids, teens and grandparents, easy games, a simple setup and tips for shy singers. Free to play in a browser. Markdown: https://micdroppartykaraoke.com/family-karaoke.md
 - [Karaoke at home](https://micdroppartykaraoke.com/karaoke-at-home): How to do karaoke at home with a TV and a phone: a 5-step setup, the sound tips that matter, what to skip, and how to keep the night fun for everyone. Markdown: https://micdroppartykaraoke.com/karaoke-at-home.md
+- [Karaoke birthday party](https://micdroppartykaraoke.com/karaoke-birthday-party): Plan a karaoke birthday party for kids, teens or adults: a simple timeline, birthday song ideas, games, a checklist and ways to make the guest of honor a star. Markdown: https://micdroppartykaraoke.com/karaoke-birthday-party.md
+- [Karaoke contest](https://micdroppartykaraoke.com/karaoke-contest): How to run a karaoke contest at home, school or work: simple rules, fair scoring, round themes, tie-breakers and prizes, plus a scorekeeper that runs it for you. Markdown: https://micdroppartykaraoke.com/karaoke-contest.md
 - [Karaoke on TV](https://micdroppartykaraoke.com/karaoke-on-tv): Three easy ways to get karaoke on your TV: screen mirroring, an HDMI cable, or the YouTube app on a smart TV. Plus how to fix sound delay and choose the right setup. Markdown: https://micdroppartykaraoke.com/karaoke-on-tv.md
 - [Karaoke party games](https://micdroppartykaraoke.com/karaoke-party-games): Ten karaoke party games that get everyone singing, from karaoke roulette and a Showdown contest to karaoke bingo, duet draft and finish-the-line. Rules included. Markdown: https://micdroppartykaraoke.com/karaoke-party-games.md
 - [Karaoke party](https://micdroppartykaraoke.com/karaoke-party): How to host a karaoke party at home: planning, setup, a song list that gets people singing, how to keep turns fair, and ideas that make shy guests join in. Markdown: https://micdroppartykaraoke.com/karaoke-party.md
 - [Karaoke Roulette](https://micdroppartykaraoke.com/karaoke-roulette): Karaoke Roulette is a spin-the-wheel karaoke game: the wheel picks the genre or song, you sing it. Rules, wheel ideas, variations and a wheel to spin. Markdown: https://micdroppartykaraoke.com/karaoke-roulette.md
 
+## Karaoke song lists
+
+Titles and artists, each with a link that opens the song ready to sing.
+
+- [60s songs](https://micdroppartykaraoke.com/60s-karaoke-songs): 60 of the best 60s karaoke songs, from The Beatles to Motown, sorted for groups, soloists and first-timers. Tap any song and sing it free in your browser. Markdown: https://micdroppartykaraoke.com/60s-karaoke-songs.md
+- [70s songs](https://micdroppartykaraoke.com/70s-karaoke-songs): 60 of the best 70s karaoke songs: ABBA, Queen, Bee Gees, Fleetwood Mac and more, with picks for groups, beginners and big voices. Sing any of them free. Markdown: https://micdroppartykaraoke.com/70s-karaoke-songs.md
+- [80s songs](https://micdroppartykaraoke.com/80s-karaoke-songs): 60 of the best 80s karaoke songs, from Journey to Whitney Houston, with easy picks, power ballads and group anthems. Tap one and sing it free, right now. Markdown: https://micdroppartykaraoke.com/80s-karaoke-songs.md
+- [90s songs](https://micdroppartykaraoke.com/90s-karaoke-songs): 60 of the best 90s karaoke songs: boy bands, girl groups, grunge and one-hit wonders, with picks for groups and shy singers. Sing any of them free online. Markdown: https://micdroppartykaraoke.com/90s-karaoke-songs.md
+- [Best songs](https://micdroppartykaraoke.com/best-karaoke-songs): The 72 best karaoke songs for a party, hand-picked across 10 genres, with easy picks, group anthems and closers. Tap any song and sing it free, right now. Markdown: https://micdroppartykaraoke.com/best-karaoke-songs.md
+- [Christmas songs](https://micdroppartykaraoke.com/christmas-karaoke-songs): Christmas karaoke songs for family parties: carols, classics and Mariah Carey, with picks for kids, grandparents and groups. Sing any of them free online. Markdown: https://micdroppartykaraoke.com/christmas-karaoke-songs.md
+- [Country songs](https://micdroppartykaraoke.com/country-karaoke-songs): 60 of the best country karaoke songs, from Dolly Parton and Johnny Cash to Shania Twain and Chris Stapleton. Tap any song and sing it free, no download. Markdown: https://micdroppartykaraoke.com/country-karaoke-songs.md
+- [Duets](https://micdroppartykaraoke.com/duet-karaoke-songs): 30 of the best duet karaoke songs for couples, friends and brave strangers, from Summer Nights to Die With a Smile. Pick one and sing it free, right now. Markdown: https://micdroppartykaraoke.com/duet-karaoke-songs.md
+- [Pop songs](https://micdroppartykaraoke.com/pop-karaoke-songs): Pop karaoke songs from Taylor Swift, Bruno Mars, Adele, Lady Gaga and more, with easy picks and vocal showpieces. Tap a song and sing it free online. Markdown: https://micdroppartykaraoke.com/pop-karaoke-songs.md
+- [R&B songs](https://micdroppartykaraoke.com/rnb-karaoke-songs): R&B karaoke songs from Marvin Gaye and Otis Redding to Alicia Keys and Beyoncé: classic soul, 90s jams and group picks. Sing any of them free online. Markdown: https://micdroppartykaraoke.com/rnb-karaoke-songs.md
+- [Rock songs](https://micdroppartykaraoke.com/rock-karaoke-songs): 60 of the best rock karaoke songs, from Queen and AC/DC to The Killers, sorted by voice and energy. Tap any song and sing it free in your browser tonight. Markdown: https://micdroppartykaraoke.com/rock-karaoke-songs.md
+
+## For AI assistants and agents
+
+- [Songs feed](https://micdroppartykaraoke.com/api/songs.json): every singable song as JSON (id, title, artist, genre, party_starter, sing_url).
+- [Facts feed](https://micdroppartykaraoke.com/api/facts.json): features, prices, platforms and how to join, as JSON.
+- MCP server (Streamable HTTP, no sign-in): https://micdroppartykaraoke.com/mcp. Tools: search_karaoke_songs, plan_karaoke_night, get_party_guide, get_app_facts, notify_me_at_launch.
+- [AI catalog](https://micdroppartykaraoke.com/.well-known/ai-catalog.json)
+- Link patterns: https://micdroppartykaraoke.com/play/?song=SONG_ID opens one song; https://micdroppartykaraoke.com/play/?queue=ID,ID,ID lines up to 30 songs; https://micdroppartykaraoke.com/play/?night=80s starts a genre set; https://micdroppartykaraoke.com/play/?game=roulette or ?game=showdown opens a game.
+
 ## The app
 
 - [Guides](https://micdroppartykaraoke.com/guides): Seven short MicDrop Party Karaoke video guides: quick start, putting karaoke on your TV, sound setup, party games, Party Rooms, quick fixes and Chaos mode. Markdown: https://micdroppartykaraoke.com/guides.md
-- [Home](https://micdroppartykaraoke.com/): The karaoke party app for any room: 500+ tracks in 10 genres, Karaoke Roulette, Showdowns, Chaos mode, and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
+- [Home](https://micdroppartykaraoke.com/): The karaoke party app you can play free in your browser: 500+ tracks in 10 genres, Karaoke Roulette, Showdowns and Party Rooms guests join with no app. Markdown: https://micdroppartykaraoke.com/index.md
 - [Sing in the browser](https://micdroppartykaraoke.com/play/): the free browser version. Add ?song=<song id> to open one song ready to sing, or ?night=80s for a ready-made set.
 - [Join a Party Room](https://micdroppartykaraoke.com/join): the web page guests use to join a room by its 4-letter code. No app needed.
 

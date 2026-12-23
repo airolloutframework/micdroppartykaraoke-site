@@ -66,11 +66,18 @@
   /* ---------- ticker: duplicate once for a seamless loop ---------- */
   $$('.ticker ul').forEach(ul => { if (!reduce) ul.innerHTML += ul.innerHTML.replace(/<li/g, '<li aria-hidden="true"') })
 
+  /* ---------- songbook: titles and artists, loaded the first time someone plays ---------- */
+  let book
+  const songs = () => (book ??= fetch('/api/songs.json').then(r => (r.ok ? r.json() : Promise.reject())).then(j => j.songs).catch(() => { book = undefined; return [] }))
+  const poolOf = (all, name) => (name === 'starters' ? all.filter(s => s.party_starter) : all.filter(s => s.genre === name))
+  const any = a => a[Math.floor(Math.random() * a.length)]
+  const text = (tag, t) => { const e = document.createElement(tag); e.textContent = t; return e }
+
   /* ---------- roulette wheels ---------- */
   const COLS = ['#FF2BD6', '#22E4FF', '#8B5CF6', '#D99B26']
   $$('[data-wheel]').forEach(zone => {
     const labels = zone.dataset.wheel.split('|'), N = labels.length, seg = 360 / N, R = 100
-    const wheel = $('.wheel', zone), face = $('svg', wheel), btn = $('.spin-btn', zone), res = $('.result', zone), ptr = $('.pointer', zone)
+    const wheel = $('.wheel', zone), face = $('svg', wheel), btn = $('.spin-btn', zone), res = $('.result', zone), ptr = $('.pointer', zone), ticket = zone.dataset.prefix ? null : $('.wheel-song', zone)
     const prefix = zone.dataset.prefix || 'You’re singing'
     let s = '<defs><radialGradient id="sh' + N + '" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient></defs>'
     s += `<circle r="${R + 8}" fill="#0F172A" stroke="#D99B26" stroke-width="5"/>`
@@ -90,7 +97,8 @@
     }
     let angle = 0, last = -1
     btn.addEventListener('click', () => {
-      btn.disabled = true; res.classList.remove('show')
+      btn.disabled = true; res.classList.remove('show'); if (ticket) ticket.hidden = true
+      const library = ticket ? songs() : null
       const m = new DOMMatrix(getComputedStyle(wheel).transform); const now = Math.atan2(m.b, m.a) * 180 / Math.PI
       wheel.classList.add('go'); wheel.style.transition = 'none'; wheel.style.transform = `rotate(${now}deg)`; angle = now
       let pick = Math.floor(Math.random() * N); if (pick === last) pick = (pick + 1 + Math.floor(Math.random() * (N - 1))) % N; last = pick   // no repeats, like the app
@@ -111,9 +119,92 @@
         res.innerHTML = `<small>${prefix.toUpperCase()}</small>${labels[pick].replace(/&/g, '&amp;')}`; res.classList.add('show')
         burst(...centre(wheel), 140); navigator.vibrate?.([12, 40, 18])
         btn.disabled = false; btn.textContent = btn.dataset.again || 'SPIN AGAIN'
+        const genre = labels[pick]
+        library?.then(all => {
+          const s = any(poolOf(all, genre)); if (!s || btn.disabled) return
+          const box = document.createElement('span'); box.append(text('b', s.title), text('small', s.artist))
+          ticket.replaceChildren(box, text('i', 'Sing it ▶')); ticket.href = `/play/?song=${s.id}`; ticket.hidden = false
+        })
       }, dur + 40)
     })
   })
+
+  /* ---------- Setlist Slots: three reels, three songs, one tap to sing the set ---------- */
+  $$('[data-slots]').forEach(box => {
+    const reels = $$('.reel', box), pull = $('[data-pull]', box), set = $('[data-set]', box), say = $('[data-slots-say]', box)
+    let pool = box.dataset.slots, busy = false
+    const pools = $('.pools', box.closest('section') || document)
+    if (pools) {
+      pools.hidden = false
+      pools.addEventListener('click', e => {
+        const b = e.target.closest('[data-pool]'); if (!b || busy) return
+        pool = b.dataset.pool; $$('[data-pool]', pools).forEach(x => x.setAttribute('aria-pressed', String(x === b))); spin()
+      })
+    }
+    const cell = s => { const c = document.createElement('div'); c.className = 'cell'; c.append(text('b', s.title), text('span', s.artist)); return c }
+    async function spin() {
+      if (busy) return
+      busy = true; pull.disabled = true
+      const list = poolOf(await songs(), pool)
+      if (list.length < 3) { busy = false; pull.disabled = false; say.textContent = 'The songbook did not load. Try again.'; return }
+      box.classList.add('spinning')
+      const picks = []; while (picks.length < 3) { const s = any(list); if (!picks.includes(s)) picks.push(s) }
+      navigator.vibrate?.(14)
+      await Promise.all(reels.map((reel, i) => new Promise(done => {
+        const strip = $('.strip', reel), h = reel.clientHeight, spins = reduce ? 0 : 12 + i * 7
+        const land = () => { strip.replaceChildren(cell(picks[i])); strip.style.transform = ''; reel.classList.remove('hit'); reel.getBoundingClientRect(); reel.classList.add('hit'); navigator.vibrate?.(18); if (!reduce) burst(...centre(reel), 22); done() }
+        if (!spins) return land()
+        strip.append(...Array.from({ length: spins }, () => cell(any(list))), cell(picks[i]))
+        const a = strip.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${-(spins + 1) * h}px)` }], { duration: 1100 + i * 520, easing: 'cubic-bezier(.15,.6,.1,1)', fill: 'forwards' })
+        a.finished.catch(() => {}).then(() => { land(); a.cancel() })
+      })))
+      set.href = `/play/?queue=${picks.map(s => s.id).join(',')}`
+      say.textContent = `Your set: ${picks.map(s => `${s.title} by ${s.artist}`).join(', ')}.`
+      box.classList.remove('spinning'); busy = false; pull.disabled = false; pull.textContent = '🎰 Pull again'
+      burst(...centre(box), 120)
+    }
+    pull.addEventListener('click', spin)
+  })
+
+  /* ---------- song lists: find a song without leaving the page ---------- */
+  const tools = $('.song-tools')
+  if (tools) {
+    const q = $('input', tools), star = $('[data-stars]', tools), rows = $$('.song'), count = $('.count', tools), none = $('.none')
+    const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g, '')
+    rows.forEach(r => { r.dataset.t = plain(r.dataset.t) })
+    const run = () => {
+      const words = plain(q.value).split(/\s+/).filter(Boolean), only = star?.getAttribute('aria-pressed') === 'true'
+      let n = 0
+      rows.forEach(r => { const ok = (!only || 'star' in r.dataset) && words.every(w => r.dataset.t.includes(w)); r.hidden = !ok; n += ok })
+      count.textContent = words.length || only ? `${n} song${n === 1 ? '' : 's'}` : ''; none.hidden = n > 0
+    }
+    tools.hidden = false; q.addEventListener('input', run)
+    star?.addEventListener('click', () => { star.setAttribute('aria-pressed', String(star.getAttribute('aria-pressed') !== 'true')); run() })
+  }
+
+  /* ---------- headlines land word by word (the text itself stays whole for readers and search) ---------- */
+  if (!reduce) $$('.sec .rv h2').forEach(h => {
+    if (h.classList.contains('glitch')) return
+    let i = 0
+    const wrap = node => [...node.childNodes].forEach(c => {
+      if (c.nodeType === 3) c.replaceWith(...c.textContent.split(/(\s+)/).filter(Boolean).map(t => { if (!t.trim()) return document.createTextNode(' '); const w = text('span', t); w.className = 'w'; w.style.setProperty('--i', i++); return w }))
+      else if (c.nodeType === 1 && c.classList.contains('kw')) { c.classList.add('w'); c.style.setProperty('--i', i++) } else if (c.nodeType === 1) wrap(c)
+    })
+    wrap(h)
+  })
+
+  /* ---------- sing bar: on phones, once the first button has scrolled away and until the sign-up ---------- */
+  const hero = $('.ctas'), end = $('#signup') || $('.foot')
+  if (hero && end && 'IntersectionObserver' in window && !document.body.classList.contains('notfound')) {
+    const bar = document.createElement('div'); bar.className = 'singbar'; bar.inert = true
+    const link = text('a', '🎤 Sing now, free'); link.className = 'btn btn-gold'; link.href = '/play/'; link.dataset.play = 'singbar'; bar.append(link); document.body.append(bar)
+    const seen = new Set()
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => (e.isIntersecting || (e.target === end && e.boundingClientRect.top < 0) ? seen.add(e.target) : seen.delete(e.target)))
+      const up = seen.size === 0; bar.classList.toggle('up', up); bar.inert = !up
+    })
+    io.observe(hero); io.observe(end)
+  }
 
   /* ---------- scroll reveals + count-ups ---------- */
   const rv = $$('.rv')
@@ -130,6 +221,8 @@
 
   // Analytics events (src/js/analytics.js): no personal data, and they only fire with consent.
   const track = (name, params) => { try { window.mdpkTrack && window.mdpkTrack(name, params) } catch {} }
+
+  document.addEventListener('click', e => { const a = e.target.closest('[data-play]'); if (a) track('play_click', { place: a.dataset.play }) })
 
   /* ---------- signup: posts to /api/signup (Netlify Function -> MailerLite, double opt-in) ---------- */
   $$('form[data-signup]').forEach(f => {

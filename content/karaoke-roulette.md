@@ -8,15 +8,15 @@ h1: <em>Karaoke Roulette</em>: spin the wheel, sing what it picks
 keyword: karaoke roulette
 crumb: Karaoke Roulette
 teaser: The spin-the-wheel game that ends the “what should I sing?” stall.
-updated: 2026-12-22
+updated: 2026-12-23
 published: 2026-12-11
-related: karaoke-party-games, karaoke-party, karaoke-at-home, karaoke-on-tv
+related: karaoke-party-games, best-karaoke-songs, karaoke-contest, karaoke-party
 ---
 Karaoke Roulette is a party game where a wheel picks what you sing. The singer spins, the wheel lands on a genre or a song, and they have to perform it, no swaps allowed. It ends the “I don’t know what to sing” stall, gets shy guests to the mic, and gives every turn a moment of suspense.
 
 ## Spin the wheel
 
-Give it a try. This wheel has the 10 genres from MicDrop Party Karaoke’s songbook. Spin it, and pick a song from whatever it lands on.
+Give it a try. This wheel has the 10 genres from MicDrop Party Karaoke’s songbook. It picks a genre and a song: tap the song to sing it in your browser, free.
 
 <!-- wheel -->
 

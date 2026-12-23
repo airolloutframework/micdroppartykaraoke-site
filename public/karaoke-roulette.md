@@ -1,19 +1,19 @@
 ---
 title: Karaoke Roulette: Spin the Wheel and Sing | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/karaoke-roulette
-updated: 2026-12-22
+updated: 2026-12-23
 publisher: Blair Apps
 ---
 
 # Karaoke Roulette: spin the wheel, sing what it picks
 
-By Steve, Blair Apps. Last updated 2026-12-22.
+By Steve, Blair Apps. Last updated 2026-12-23.
 
 Karaoke Roulette is a party game where a wheel picks what you sing. The singer spins, the wheel lands on a genre or a song, and they have to perform it, no swaps allowed. It ends the “I don’t know what to sing” stall, gets shy guests to the mic, and gives every turn a moment of suspense.
 
 ## Spin the wheel
 
-Give it a try. This wheel has the 10 genres from MicDrop Party Karaoke’s songbook. Spin it, and pick a song from whatever it lands on.
+Give it a try. This wheel has the 10 genres from MicDrop Party Karaoke’s songbook. It picks a genre and a song: tap the song to sing it in your browser, free.
 
 
 ## How to play Karaoke Roulette

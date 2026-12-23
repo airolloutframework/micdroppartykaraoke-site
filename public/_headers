@@ -25,9 +25,43 @@
   X-Robots-Tag: noindex
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+/api/*.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+/.well-known/ai-catalog.json
+  Content-Type: application/ai-catalog+json
+  Access-Control-Allow-Origin: *
+/60s-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/60s-karaoke-songs>; rel="canonical"
+/70s-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/70s-karaoke-songs>; rel="canonical"
+/80s-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/80s-karaoke-songs>; rel="canonical"
+/90s-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/90s-karaoke-songs>; rel="canonical"
 /about.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/about>; rel="canonical"
+/best-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/best-karaoke-songs>; rel="canonical"
+/christmas-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/christmas-karaoke-songs>; rel="canonical"
+/country-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/country-karaoke-songs>; rel="canonical"
+/duet-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/duet-karaoke-songs>; rel="canonical"
+/family-karaoke.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/family-karaoke>; rel="canonical"
 /guides.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/guides>; rel="canonical"
@@ -37,6 +71,12 @@
 /karaoke-at-home.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/karaoke-at-home>; rel="canonical"
+/karaoke-birthday-party.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/karaoke-birthday-party>; rel="canonical"
+/karaoke-contest.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/karaoke-contest>; rel="canonical"
 /karaoke-on-tv.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/karaoke-on-tv>; rel="canonical"
@@ -49,12 +89,21 @@
 /karaoke-roulette.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/karaoke-roulette>; rel="canonical"
+/pop-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/pop-karaoke-songs>; rel="canonical"
 /press.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/press>; rel="canonical"
 /privacy.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/privacy>; rel="canonical"
+/rnb-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/rnb-karaoke-songs>; rel="canonical"
+/rock-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/rock-karaoke-songs>; rel="canonical"
 /sound-credits.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/sound-credits>; rel="canonical"

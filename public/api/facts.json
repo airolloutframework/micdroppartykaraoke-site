@@ -1,0 +1,62 @@
+{
+ "name": "MicDrop Party Karaoke",
+ "url": "https://micdroppartykaraoke.com/",
+ "play_url": "https://micdroppartykaraoke.com/play/",
+ "join_url": "https://micdroppartykaraoke.com/join",
+ "publisher": "Blair Apps",
+ "support_email": "support@micdroppartykaraoke.com",
+ "updated": "2026-12-23",
+ "description": "MicDrop Party Karaoke is a karaoke party app you can play free in your browser now, with iPhone, iPad and Android apps coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock in the apps.",
+ "features": [
+  "Songbook of 500+ karaoke tracks across 10 genres",
+  "Party Rooms: guests join from their phone's browser with a 4-letter code, no app needed",
+  "Karaoke Roulette wheel with genre pools and no repeats",
+  "MicDrop Showdown: multi-round karaoke contest with a Champion podium",
+  "Chaos mode: guest praises, taunts, star votes and the Golden Mic",
+  "Stage mode for the TV with a walk-up banner for the next singer",
+  "Up Next singer queue"
+ ],
+ "availability": {
+  "web": "Available now, free, in a browser",
+  "ios": "Coming soon",
+  "ipados": "Coming soon",
+  "android": "Coming soon"
+ },
+ "pricing": {
+  "free": {
+   "price_usd": 0,
+   "includes": [
+    "Full songbook of 500+ tracks and the Up Next queue",
+    "Karaoke Roulette with Party Starters plus a few genre pools",
+    "2 three-round Showdowns a day",
+    "Party Rooms with up to 4 guests",
+    "Chaos mode with star votes, plus one praise and one taunt sound",
+    "Stage mode and one saved songbook"
+   ]
+  },
+  "pro_host": {
+   "price_usd": 4.99,
+   "billing": "one time, not a subscription",
+   "where": "In the iPhone, iPad and Android apps when they launch. Not sold on the web yet.",
+   "adds": [
+    "Unlimited Showdowns, including 5 and 7 rounds",
+    "Every Roulette pool and the Mercy Re-Spin",
+    "Twist wedges and custom wedges",
+    "5 or more guests in a Party Room",
+    "Full praise and taunt sound rows",
+    "Fair Order",
+    "Unlimited songbooks with backup and restore"
+   ]
+  }
+ },
+ "how_guests_join": [
+  "Scan the host’s QR code",
+  "Go to micdroppartykaraoke.com/join and type the 4-letter room code",
+  "Open the host’s Invite link"
+ ],
+ "notes": [
+  "Karaoke videos play through YouTube’s official player, so ads may play.",
+  "No lyrics are stored or served: the words are in the karaoke video.",
+  "Guests never need the app."
+ ]
+}

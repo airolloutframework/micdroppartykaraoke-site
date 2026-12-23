@@ -8,7 +8,7 @@ h1: Press kit
 subtitle: Everything you need to write about MicDrop Party Karaoke.
 crumb: Press kit
 teaser: Name, descriptions, icons and contact.
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 ## The name
 
@@ -20,14 +20,14 @@ MicDrop Party Karaoke is the karaoke party app that turns any room into a stage,
 
 ## Short description
 
-MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 500+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s coming soon to iPhone, iPad and Android, with a web version to follow.
+MicDrop Party Karaoke turns any living room into a karaoke night. It plays a songbook of 500+ karaoke tracks in 10 genres on your TV, keeps a fair singer queue, and adds party games: Karaoke Roulette spins up the next song, MicDrop Showdown turns the night into a game show with a Champion podium, and Chaos mode lets the crowd cheer and heckle from their phones. Guests join a Party Room by scanning a QR code or typing a 4-letter code in their phone’s browser. The app is free, with a one-time $4.99 Pro Host unlock and no subscription. It’s free to play in a browser now, with iPhone, iPad and Android apps coming soon.
 
 ## Key facts
 
 | | |
 |---|---|
 | Developer | Blair Apps |
-| Platforms | iPhone, iPad, Android (coming soon); web (coming later) |
+| Platforms | Web browser (available now); iPhone, iPad, Android (coming soon) |
 | Price | Free; Pro Host $4.99 one time |
 | Songbook | 500+ karaoke tracks in 10 genres |
 | Guests | Join from any phone browser, no app needed |
@@ -41,7 +41,9 @@ Please don’t recolor, crop or add effects to the icon.
 
 ## Screenshots
 
-<div class="press-grid"><div class="shot-ph">Screenshots coming soon <span class="todo">TODO</span></div><div class="shot-ph">Stage mode</div><div class="shot-ph">Party Room</div></div>
+<div class="press-grid shots"><a href="/img/app-roulette.webp" download><img src="/img/app-roulette.webp" width="540" height="1169" alt="Karaoke Roulette screen in MicDrop Party Karaoke" loading="lazy">Karaoke Roulette</a><a href="/img/app-standings.webp" download><img src="/img/app-standings.webp" width="540" height="1169" alt="Showdown standings screen in MicDrop Party Karaoke" loading="lazy">Showdown standings</a><a href="/img/app-champion.webp" download><img src="/img/app-champion.webp" width="540" height="1169" alt="Champion podium screen in MicDrop Party Karaoke" loading="lazy">Champion podium</a><a href="/img/app-party-room-guest.webp" download><img src="/img/app-party-room-guest.webp" width="540" height="1169" alt="Party Room guest screen in MicDrop Party Karaoke" loading="lazy">Party Room guest</a><a href="/img/app-chaos.webp" download><img src="/img/app-chaos.webp" width="540" height="1169" alt="Chaos mode screen in MicDrop Party Karaoke" loading="lazy">Chaos mode</a></div>
+
+The screens show Pro Host.
 
 ## Press contact
 

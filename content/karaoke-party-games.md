@@ -8,9 +8,9 @@ h1: <em>Karaoke party games</em> that get everyone singing
 keyword: karaoke party games
 crumb: Karaoke party games
 teaser: Ten games with simple rules, for any crowd.
-updated: 2026-12-11
+updated: 2026-12-23
 published: 2026-12-11
-related: karaoke-roulette, karaoke-party, karaoke-at-home, karaoke-on-tv
+related: karaoke-contest, karaoke-roulette, family-karaoke, duet-karaoke-songs
 ---
 Karaoke party games turn a night of taking turns into something the whole room plays together. The best ones are simple: spin a wheel to pick the song, run a few rounds of a karaoke contest with crowd voting, or play karaoke bingo. Pick one or two games per party, explain the rules in one sentence, and keep the songs moving.
 
@@ -35,7 +35,7 @@ It’s the single best icebreaker, because nobody has to choose a song or admit 
 
 **How it works:** singers compete over several rounds; after each song the crowd gives a verdict, and points add up to crown a champion.
 
-Keep it to three rounds for a quick game, or five to seven for a championship. Make the last round worth double to keep everyone in it. MicDrop Party Karaoke’s MicDrop Showdown runs this for you: add the singers, the crowd picks Good Effort, Nailed It or Mic Drop after each song, and the winner takes the Champion podium.
+Our [karaoke contest guide](/karaoke-contest) has scoring, round themes and tie-breakers. Keep it to three rounds for a quick game, or five to seven for a championship. Make the last round worth double to keep everyone in it. MicDrop Party Karaoke’s MicDrop Showdown runs this for you: add the singers, the crowd picks Good Effort, Nailed It or Mic Drop after each song, and the winner takes the Champion podium.
 
 ## 3. Karaoke bingo
 

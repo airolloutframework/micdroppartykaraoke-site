@@ -4,9 +4,9 @@
   "org": "Blair Apps",
   "author": "Steve",
   "email": "support@micdroppartykaraoke.com",
-  "buildDate": "2026-12-11",
+  "buildDate": "2026-12-23",
   "indexnowKey": "5cc57b5bb43cc0d2afee6f981ba6744c",
-  "appDescription": "MicDrop Party Karaoke is a karaoke party app for iPhone, iPad, Android and (soon) the web. It plays 500+ karaoke tracks in 10 genres on your phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock.",
+  "appDescription": "MicDrop Party Karaoke is a karaoke party app you can play free in your browser now, with iPhone, iPad and Android apps coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock in the apps.",
   "featureList": [
     "Songbook of 500+ karaoke tracks across 10 genres",
     "Party Rooms: guests join from their phone's browser with a 4-letter code, no app needed",
@@ -16,8 +16,18 @@
     "Stage mode for the TV with a walk-up banner for the next singer",
     "Up Next singer queue"
   ],
-  "genres": ["60s", "70s", "80s", "90s", "Rock", "Country", "Pop", "R&B/Soul", "Duets", "Christmas"],
-  "genreCounts": { "60s": 60, "70s": 60, "80s": 60, "90s": 60, "Rock": 60, "Country": 60, "Pop": 33, "R&B/Soul": 30, "Duets": 30, "Christmas": 60 },
+  "genres": [
+    "60s",
+    "70s",
+    "80s",
+    "90s",
+    "Rock",
+    "Country",
+    "Pop",
+    "R&B/Soul",
+    "Duets",
+    "Christmas"
+  ],
   "hero": {
     "poster": "https://airolloutframework.blob.core.windows.net/guides/site/hero-poster.v1.jpg",
     "mp4_1080": "https://airolloutframework.blob.core.windows.net/guides/site/hero-1080.v1.mp4",
@@ -27,15 +37,77 @@
   },
   "guideBase": "https://airolloutframework.blob.core.windows.net/guides/",
   "nav": [
-    { "href": "/karaoke-party", "label": "Host a party" },
-    { "href": "/karaoke-party-games", "label": "Party games" },
-    { "href": "/karaoke-on-tv", "label": "On your TV" },
-    { "href": "/guides", "label": "Guides" }
+    {
+      "href": "/best-karaoke-songs",
+      "label": "Songs"
+    },
+    {
+      "href": "/karaoke-party-games",
+      "label": "Party games"
+    },
+    {
+      "href": "/karaoke-party",
+      "label": "Host a party"
+    },
+    {
+      "href": "/karaoke-on-tv",
+      "label": "On your TV"
+    },
+    {
+      "href": "/guides",
+      "label": "Guides"
+    }
   ],
   "moreNav": [
-    { "href": "/karaoke-at-home", "label": "Karaoke at home" },
-    { "href": "/karaoke-roulette", "label": "Karaoke Roulette" },
-    { "href": "/about", "label": "About" },
-    { "href": "/support", "label": "Support" }
+    {
+      "href": "/karaoke-roulette",
+      "label": "Karaoke Roulette"
+    },
+    {
+      "href": "/karaoke-contest",
+      "label": "Karaoke contest"
+    },
+    {
+      "href": "/karaoke-at-home",
+      "label": "Karaoke at home"
+    },
+    {
+      "href": "/family-karaoke",
+      "label": "Family karaoke"
+    },
+    {
+      "href": "/karaoke-birthday-party",
+      "label": "Birthday party"
+    },
+    {
+      "href": "/join",
+      "label": "Join a Party Room"
+    },
+    {
+      "href": "/about",
+      "label": "About"
+    },
+    {
+      "href": "/support",
+      "label": "Support"
+    }
+  ],
+  "securityExpires": "2027-12-01T00:00:00.000Z",
+  "freeIncludes": [
+    "Full songbook of 500+ tracks and the Up Next queue",
+    "Karaoke Roulette with Party Starters plus a few genre pools",
+    "2 three-round Showdowns a day",
+    "Party Rooms with up to 4 guests",
+    "Chaos mode with star votes, plus one praise and one taunt sound",
+    "Stage mode and one saved songbook"
+  ],
+  "proAdds": [
+    "Unlimited Showdowns, including 5 and 7 rounds",
+    "Every Roulette pool and the Mercy Re-Spin",
+    "Twist wedges and custom wedges",
+    "5 or more guests in a Party Room",
+    "Full praise and taunt sound rows",
+    "Fair Order",
+    "Unlimited songbooks with backup and restore"
   ]
 }

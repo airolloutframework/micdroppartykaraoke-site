@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/privacy
-updated: 2026-12-22
+updated: 2026-12-23
 publisher: Blair Apps
 ---
 
@@ -24,6 +24,8 @@ Your favorite songs, saved Songbooks, Up Next list, sung-songs history (with sin
 - **Everything at once:** uninstall the app.
 
 **To export it (Pro Host only):** tap the gear (top right), then **Advanced**, then **Export backup**. The backup holds your favorites and saved Songbooks only, and it goes where you choose to share it. Restoring a backup is also part of Pro Host.
+
+**In the browser version** (micdroppartykaraoke.com/play), the same information is stored in your browser on that computer or phone, and the page saves its own files there so it opens faster. We do not receive it. There are no accounts, no analytics and no advertising cookies from us on that page. To clear it, delete the site data for micdroppartykaraoke.com in your browser's settings.
 
 ## 3. YouTube API Services & Third-Party Content
 
@@ -64,7 +66,9 @@ MicDrop Party Karaoke does not knowingly collect personal information from child
 
 ## 8. Launch Email List (Website)
 
-If you join the launch list on micdroppartykaraoke.com, we collect your email address, and only when you submit the signup form. We first send one email asking you to confirm it. We use your email address only to send launch news for MicDrop Party Karaoke. It is stored with our email provider, **MailerLite**, as described in the [MailerLite Privacy Policy](https://www.mailerlite.com/legal/privacy-policy). You can unsubscribe using the link in any email we send, or write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Launch%20List) and we will remove you.
+If you join the launch list on micdroppartykaraoke.com, we collect your email address, and only when you submit the signup form or tell an AI assistant connected to our site to add you and agree to it. We first send one email asking you to confirm it. We use your email address only to send launch news for MicDrop Party Karaoke. It is stored with our email provider, **MailerLite**, as described in the [MailerLite Privacy Policy](https://www.mailerlite.com/legal/privacy-policy). You can unsubscribe using the link in any email we send, or write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Launch%20List) and we will remove you.
+
+**AI assistants:** our site offers a public connection that AI assistants can use to look up songs, build a set list and read our party guides. We do not log what is asked through it.
 
 ## 9. Website Analytics
 

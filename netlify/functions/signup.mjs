@@ -76,8 +76,15 @@ export default async function handler(req) {
   if (!validEmail(email)) { log('invalid'); return respond(req, 400, 'invalid') }
   if (!truthy(data.consent)) { log('consent'); return respond(req, 400, 'consent') }
 
+  const r = await subscribe(email)
+  return respond(req, r.status, r.key)
+}
+
+// Adds one address to the launch group. Also used by the MCP server's notify_me_at_launch tool.
+// Returns { status, key } where key is a MESSAGES key. The caller has already checked validity and consent.
+export async function subscribe(email) {
   const key = env('MAILERLITE_API_KEY'), group = env('MAILERLITE_GROUP_ID')
-  if (!key || !group) { log('config-missing'); return respond(req, 503, 'unavailable') }
+  if (!key || !group) { log('config-missing'); return { status: 503, key: 'unavailable' } }
 
   let res
   try {
@@ -89,19 +96,19 @@ export default async function handler(req) {
     })
   } catch (e) {
     log(e?.name === 'TimeoutError' ? 'mailerlite-timeout' : 'mailerlite-network')
-    return respond(req, 502, 'later')
+    return { status: 502, key: 'later' }
   }
 
-  if (res.status === 200 || res.status === 201) { log(`ok-${res.status}`); return respond(req, 200, 'ok') }
+  if (res.status === 200 || res.status === 201) { log(`ok-${res.status}`); return { status: 200, key: 'ok' } }
   if (res.status === 422) {
     let errors = {}
     try { errors = (await res.json())?.errors || {} } catch {}
-    if (errors.email) { log('mailerlite-422-email'); return respond(req, 400, 'invalid') }
+    if (errors.email) { log('mailerlite-422-email'); return { status: 400, key: 'invalid' } }
     // e.g. a previously unsubscribed address: change nothing, never reveal it.
-    log('mailerlite-422'); return respond(req, 200, 'ok')
+    log('mailerlite-422'); return { status: 200, key: 'ok' }
   }
   log(`mailerlite-${res.status}`)
-  return respond(req, 502, 'later')
+  return { status: 502, key: 'later' }
 }
 
 // Netlify-managed rate limit (per IP and domain), plus the custom path. No database needed.
