@@ -212,6 +212,20 @@
   $$('form[data-signup]').forEach(f => {
     const email = $('input[type=email]', f), consent = $('input[name=consent]', f), btn = $('button', f), msg = $('.msg', f)
     const say = (text, kind) => { msg.textContent = text; f.dataset.state = kind; email.setAttribute('aria-invalid', kind === 'bad-email' ? 'true' : 'false') }
+    // Invisible bot check: the first real tap, click or key press on the form fetches a signed time
+    // stamp, and the server only accepts a sign-up whose stamp is at least 3 seconds old. If someone
+    // is quicker than that, the button simply shows "Joining…" for the moment that is left.
+    const FRESH = 100 * 60 * 1000, WAIT = 3300
+    let touched = false, stamp = null
+    const getStamp = () => {
+      if (stamp && Date.now() - stamp.asked < FRESH) return stamp
+      const s = stamp = { asked: Date.now() }
+      s.ready = fetch(f.action, { headers: { accept: 'application/json' }, cache: 'no-store' }).then(r => r.json())
+        .then(j => { if (!j.stamp) throw 0; s.at = Date.now(); return j.stamp })
+        .catch(() => { if (stamp === s) stamp = null; return '' })
+      return s
+    }
+    ;['pointerdown', 'keydown', 'click', 'input'].forEach(t => f.addEventListener(t, e => { if (e.isTrusted) { touched = true; getStamp() } }, { passive: true }))
     f.addEventListener('submit', async e => {
       e.preventDefault()
       if (f.dataset.state === 'busy') return
@@ -222,9 +236,12 @@
       track('signup_submit')
       let ok = false, text = 'Something went wrong. Please try again later.'
       try {
-        const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, trap: $('input[name=trap_q7]', f).value }) })
+        const s = touched ? getStamp() : null, token = s ? await s.ready : ''
+        if (token) await new Promise(done => setTimeout(done, Math.max(0, s.at + WAIT - Date.now())))
+        const r = await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ email: value, consent: true, trap: $('input[name=trap_q7]', f).value, stamp: token }) })
         const j = await r.json().catch(() => ({}))
-        ok = r.ok && j.ok === true; if (j.message) text = j.message
+        ok = r.ok && j.ok === true; if (!ok) stamp = null
+        if (j.message) text = j.message
       } catch {}
       btn.disabled = false; btn.removeAttribute('aria-busy')
       if (ok) {

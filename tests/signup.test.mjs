@@ -1,7 +1,7 @@
 // Tests for the MicDrop Party Karaoke signup function, with MailerLite stubbed. Run: node --test
 import { test, beforeEach, afterEach } from 'node:test'
 import assert from 'node:assert/strict'
-import handler, { MESSAGES, validEmail, config } from '../netlify/functions/signup.mjs'
+import handler, { MESSAGES, validEmail, config, makeStamp, stampProblem, MIN_AGE_MS, MAX_AGE_MS } from '../netlify/functions/signup.mjs'
 
 const ORIGIN = 'https://micdroppartykaraoke.com'
 const EMAIL = 'singer.test+launch@example.com'
@@ -24,10 +24,12 @@ afterEach(() => {
   assert.ok(!all.includes(KEY), 'no API key in logs')
 })
 
-const post = (body, { origin = ORIGIN, type = 'application/json', method = 'POST', accept = 'application/json', headers = {} } = {}) =>
+const goodStamp = () => makeStamp(KEY, Date.now() - 10_000)
+// Posts carry a genuine stamp, as site.js sends, unless a test passes its own.
+const post = (body, { stamp = goodStamp(), origin = ORIGIN, type = 'application/json', method = 'POST', accept = 'application/json', headers = {} } = {}) =>
   new Request('https://micdroppartykaraoke.com/api/signup', {
     method, headers: { origin, 'content-type': type, accept, ...headers },
-    body: method === 'GET' ? undefined : typeof body === 'string' ? body : JSON.stringify(body),
+    body: method === 'GET' ? undefined : typeof body === 'string' ? body : JSON.stringify({ stamp, ...body }),
   })
 const json = async r => ({ status: r.status, ...(await r.json()) })
 
@@ -42,8 +44,8 @@ test('valid email: creates the subscriber in the group with no status (account d
   assert.ok(!('status' in sent) && !('ip_address' in sent))
 })
 
-test('form-encoded post (no JavaScript) works and returns a small page', async () => {
-  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=`, { type: 'application/x-www-form-urlencoded', accept: 'text/html', headers: { referer: 'https://micdroppartykaraoke.com/karaoke-party' } }))
+test('form-encoded post with a stamp works and returns a small page', async () => {
+  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=&stamp=${goodStamp()}`, { type: 'application/x-www-form-urlencoded', accept: 'text/html', headers: { referer: 'https://micdroppartykaraoke.com/karaoke-party' } }))
   assert.equal(r.status, 200)
   const html = await r.text()
   assert.match(html, /Check your inbox to confirm your email\./)
@@ -92,6 +94,40 @@ test('honeypot filled: pretends success, calls nothing', async () => {
   assert.equal(calls.length, 0)
 })
 
+test('honeypot filled on a directly posted form (field name trap_q7): calls nothing', async () => {
+  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=spam&stamp=${goodStamp()}`, { type: 'application/x-www-form-urlencoded', accept: 'text/html' }))
+  assert.equal(r.status, 200); assert.equal(calls.length, 0)
+  assert.deepEqual(logs, ['signup: honeypot-form'])
+})
+
+test('a direct form post without a stamp (the bot’s second try) never reaches MailerLite', async () => {
+  const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=`, { type: 'application/x-www-form-urlencoded', accept: 'text/html' }))
+  assert.equal(r.status, 400); assert.match(await r.text(), /turn on JavaScript/); assert.equal(calls.length, 0)
+})
+
+test('missing, forged, too fast and expired stamps are refused', async () => {
+  const now = Date.now(), good = goodStamp()
+  const cases = { missing: '', forged: good.replace(/^\d/, d => (d === '1' ? '2' : '1')), 'too-fast': makeStamp(KEY, now), expired: makeStamp(KEY, now - MAX_AGE_MS - 1000) }
+  for (const [label, stamp] of Object.entries(cases)) {
+    const r = await json(await handler(post({ email: EMAIL, consent: true }, { stamp })))
+    assert.deepEqual([r.status, r.message], [400, MESSAGES.check], label)
+    assert.equal(logs.at(-1), `signup: stamp-${label}`)
+  }
+  for (const stamp of [42, {}, 'x', 'a'.repeat(500), makeStamp('another-key', now - 10_000)]) assert.equal(stampProblem(stamp, KEY) === null, false)
+  assert.equal(stampProblem(makeStamp(KEY, now - MIN_AGE_MS), KEY, now), null)
+  assert.equal(calls.length, 0)
+})
+
+test('GET hands out a stamp that works once it is old enough, and is never cached', async () => {
+  const r = await handler(new Request('https://micdroppartykaraoke.com/api/signup'))
+  assert.equal(r.status, 200); assert.equal(r.headers.get('cache-control'), 'no-store')
+  const { stamp } = await r.json()
+  assert.ok(!stamp.includes(KEY))
+  assert.equal(stampProblem(stamp, KEY), 'too-fast')
+  assert.equal(stampProblem(stamp, KEY, Date.now() + MIN_AGE_MS), null)
+  assert.equal(calls.length, 0)
+})
+
 test('wrong origin is refused; allowed origins include www and deploy previews', async () => {
   for (const origin of ['https://evil.example', '', 'http://micdroppartykaraoke.com', 'https://micdroppartykaraoke.com.evil.example', 'https://deploy-preview-3--someoneelse.netlify.app']) {
     assert.equal((await handler(post({ email: EMAIL, consent: true }, { origin }))).status, 403, origin)
@@ -101,10 +137,10 @@ test('wrong origin is refused; allowed origins include www and deploy previews',
   }
 })
 
-test('wrong method gets 405 with Allow: POST', async () => {
-  for (const method of ['GET', 'PUT', 'DELETE']) {
+test('wrong method gets 405 with an Allow header', async () => {
+  for (const method of ['PUT', 'DELETE']) {
     const r = await handler(post({}, { method }))
-    assert.equal(r.status, 405); assert.equal(r.headers.get('allow'), 'POST')
+    assert.equal(r.status, 405); assert.equal(r.headers.get('allow'), 'GET, POST')
   }
   assert.equal(calls.length, 0)
 })
@@ -146,6 +182,6 @@ test('logs carry only short labels', async () => {
 
 test('config: custom path and a Netlify rate limit', () => {
   assert.equal(config.path, '/api/signup')
-  assert.equal(config.rateLimit.windowLimit, 5)
+  assert.equal(config.rateLimit.windowLimit, 10)
   assert.ok(validEmail('Pat.O-Neil+tag@sub.example.co.uk'))
 })

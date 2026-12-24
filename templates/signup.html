@@ -8,7 +8,7 @@
       Launch list signup. The form posts to /api/signup, a Netlify Function
       (netlify/functions/signup.mjs) that adds the email to the MailerLite launch group with
       double opt-in. The MailerLite key lives ONLY in Netlify's environment variables:
-      never put a key in this file. Works without JavaScript too (the function returns a small page).
+      never put a key in this file. site.js adds an invisible bot check, so joining needs JavaScript.
     -->
     <form class="signup-form" data-signup data-clarity-mask="True" action="/api/signup" method="post" novalidate>
       <div class="signup-row">
@@ -27,6 +27,7 @@
         <label for="signup-trap">Leave this empty</label>
         <input id="signup-trap" type="text" name="trap_q7" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other">
       </div>
+      <noscript><p class="note">To join, please turn on JavaScript, or email <a href="mailto:support@micdroppartykaraoke.com">support@micdroppartykaraoke.com</a>.</p></noscript>
       <p class="msg" id="signup-msg" role="status" aria-live="polite"></p>
     </form>
     <p class="note">We’ll send a quick email to confirm it’s you. See our <a href="/privacy#8-launch-email-list-website">privacy policy</a>.</p>
