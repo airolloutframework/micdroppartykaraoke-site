@@ -1,7 +1,7 @@
 ---
 title: Support | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/support
-updated: 2026-12-23
+updated: 2026-12-26
 publisher: Blair Apps
 ---
 
@@ -24,7 +24,7 @@ On a phone, tap instead of click. The questions below cover the phone app too.
 
 ## Frequently asked questions
 
-### 1. How do I restore my MicDrop Pro Host purchase on a new device?
+### 1. How do I restore my Pro Host purchase on a new device?
 
 Pro Host comes with the phone app. Open MicDrop Party Karaoke on your device, tap the gear (top right), then tap Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
 

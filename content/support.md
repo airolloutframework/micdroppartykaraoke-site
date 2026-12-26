@@ -8,7 +8,7 @@ h1: Support &amp; Troubleshooting
 subtitle: Help for singing in your browser and in the phone app: setup, sound, Party Rooms and Pro Host.
 crumb: Support
 teaser: Contact us and fix the common hiccups.
-updated: 2026-12-23
+updated: 2026-12-26
 schemaType: ContactPage
 ---
 <div class="answer" style="max-width:none;margin:0 0 32px"><p><strong>Contact Support.</strong> Have a question, bug report, or song suggestion? Email us and tell us what you’re using: your browser (such as Chrome or Safari, on a computer or phone), or your iPhone, iPad or Android device:</p><p><strong>Email:</strong> <a href="mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Support">support@micdroppartykaraoke.com</a></p></div>
@@ -28,7 +28,7 @@ On a phone, tap instead of click. The questions below cover the phone app too.
 
 ## FAQ
 
-### 1. How do I restore my MicDrop Pro Host purchase on a new device?
+### 1. How do I restore my Pro Host purchase on a new device?
 Pro Host comes with the phone app. Open **MicDrop Party Karaoke** on your device, tap the **gear** (top right), then tap **Restore Purchases**. Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
