@@ -1067,7 +1067,7 @@ html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;c
   .home #party-rooms .phone{max-height:300px;overflow:hidden;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
   .home .plan ul{gap:8px;margin-top:16px}
   .home .meter{margin-bottom:0}
-  .plan .tag{position:static;display:inline-block;margin-bottom:12px}
+  .plan .tag{position:static;display:block;width:max-content;align-self:flex-start;justify-self:start;margin-bottom:12px}
   .signup{padding:56px 0}
 }
 
