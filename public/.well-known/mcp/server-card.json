@@ -1,0 +1,29 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+ "name": "com.micdroppartykaraoke/karaoke",
+ "title": "MicDrop Party Karaoke",
+ "version": "1.0.0",
+ "description": "Find karaoke songs, build a set list that opens ready to sing, and plan a karaoke party.",
+ "websiteUrl": "https://micdroppartykaraoke.com/",
+ "icons": [
+  {
+   "src": "https://micdroppartykaraoke.com/icon-512.png",
+   "mimeType": "image/png",
+   "sizes": [
+    "512x512"
+   ]
+  }
+ ],
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://micdroppartykaraoke.com/mcp",
+   "supportedProtocolVersions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26"
+   ]
+  }
+ ]
+}

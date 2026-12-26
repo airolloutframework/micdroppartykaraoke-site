@@ -1,7 +1,7 @@
 ---
 title: Video Guides | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/guides
-updated: 2026-12-23
+updated: 2026-12-26
 publisher: Blair Apps
 ---
 

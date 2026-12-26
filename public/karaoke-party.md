@@ -45,7 +45,7 @@ Open with songs the whole room can shout along to, then move to solos once peopl
 | Shake It Off | Taylor Swift | Easy range, high energy |
 | Bohemian Rhapsody | Queen | The grand finale everyone tries |
 
-Keep a few slower songs for the middle of the night, and save one massive group song for the end. Only song titles here: the lyrics come with the karaoke video. Want more? See the [72 best karaoke songs](/best-karaoke-songs).
+Keep a few slower songs for the middle of the night, and save one massive group song for the end. Only song titles here: the lyrics come with the karaoke video. Want more? See the [72 best karaoke songs](/best-karaoke-songs), or our picks [for groups](/karaoke-songs-for-groups).
 
 ## Keep the turns fair
 
@@ -61,6 +61,7 @@ The number one karaoke party complaint is “I waited an hour and never sang.”
 Not everyone walks in ready to perform. A few ways to coax them up:
 
 - **Start with group songs.** Nobody feels exposed when the whole room is singing.
+- **Hand them an easy one.** These [easy karaoke songs](/easy-karaoke-songs) are hard to get wrong.
 - **Offer a duet.** Pair a nervous guest with a confident one.
 - **Let the wheel choose.** “The wheel picked it” takes the pressure off choosing. Try [Karaoke Roulette](/karaoke-roulette).
 - **Make the crowd the star.** Cheering, sound effects and crowd voting shift the focus from the singer’s voice to the fun.

@@ -50,21 +50,27 @@ MicDrop Party Karaoke opens with a ready-made songbook of hand-picked karaoke tr
 - Tap a genre to see every song and sing one now
 
 See the 72 best karaoke songs →
+Need ideas?
 
 500+
 
 karaoke tracks, ready to sing
 
-- 60s (60 tracks): https://micdroppartykaraoke.com/60s-karaoke-songs
-- 70s (60 tracks): https://micdroppartykaraoke.com/70s-karaoke-songs
-- 80s (60 tracks): https://micdroppartykaraoke.com/80s-karaoke-songs
-- 90s (60 tracks): https://micdroppartykaraoke.com/90s-karaoke-songs
-- Christmas (59 tracks): https://micdroppartykaraoke.com/christmas-karaoke-songs
-- Country (60 tracks): https://micdroppartykaraoke.com/country-karaoke-songs
+- 60s songs (60 tracks): https://micdroppartykaraoke.com/60s-karaoke-songs
+- 70s songs (60 tracks): https://micdroppartykaraoke.com/70s-karaoke-songs
+- 80s songs (60 tracks): https://micdroppartykaraoke.com/80s-karaoke-songs
+- 90s songs (60 tracks): https://micdroppartykaraoke.com/90s-karaoke-songs
+- For guys (45 tracks): https://micdroppartykaraoke.com/best-karaoke-songs-for-guys
+- For women (50 tracks): https://micdroppartykaraoke.com/best-karaoke-songs-for-women
+- Christmas songs (59 tracks): https://micdroppartykaraoke.com/christmas-karaoke-songs
+- Country songs (60 tracks): https://micdroppartykaraoke.com/country-karaoke-songs
 - Duets (30 tracks): https://micdroppartykaraoke.com/duet-karaoke-songs
-- Pop (33 tracks): https://micdroppartykaraoke.com/pop-karaoke-songs
-- R&B/Soul (30 tracks): https://micdroppartykaraoke.com/rnb-karaoke-songs
-- Rock (60 tracks): https://micdroppartykaraoke.com/rock-karaoke-songs
+- Easy songs (40 tracks): https://micdroppartykaraoke.com/easy-karaoke-songs
+- Funny songs (35 tracks): https://micdroppartykaraoke.com/funny-karaoke-songs
+- For groups (38 tracks): https://micdroppartykaraoke.com/karaoke-songs-for-groups
+- Pop songs (33 tracks): https://micdroppartykaraoke.com/pop-karaoke-songs
+- R&B songs (30 tracks): https://micdroppartykaraoke.com/rnb-karaoke-songs
+- Rock songs (60 tracks): https://micdroppartykaraoke.com/rock-karaoke-songs
 
 Party Rooms
 ### Guests join from their phones. No app needed.

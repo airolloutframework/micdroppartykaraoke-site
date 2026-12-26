@@ -111,9 +111,16 @@ for (const p of pages) {
   p.index = p.noindex !== 'true' && p.layout !== 'notfound'
 }
 
-const listOf = p => (p.list === 'starters' ? starters : SONGS.filter(s => s.genre === p.list))
+// Hand-picked lists (women, easy, funny...) are ids in content/lists.json, in the order they are shown.
+const PICKS = JSON.parse(read('content/lists.json'))
+for (const [k, ids] of Object.entries(PICKS)) {
+  const bad = ids.filter((id, i) => !SONGS.some(s => s.id === id) || ids.indexOf(id) !== i)
+  if (bad.length) throw new Error(`content/lists.json "${k}": not in content/songs.json, or listed twice: ${bad.join(', ')}`)
+}
+const listOf = p => (p.list === 'starters' ? starters : PICKS[p.list] ? PICKS[p.list].map(id => SONGS.find(s => s.id === id)) : SONGS.filter(s => s.genre === p.list))
 const songPages = pages.filter(p => p.layout === 'songs')
 const pageForGenre = Object.fromEntries(songPages.map(p => [p.list, p]))
+const pickPages = Object.keys(PICKS).map(k => pageForGenre[k] ?? (() => { throw new Error(`content/lists.json "${k}" has no page`) })())
 // Every *Song Title* in a song page or its FAQ must be in the Songbook, so the copy never promises a missing song
 {
   const known = new Set(SONGS.flatMap(s => [s.title, s.title.replace(/!$/, '')]))
@@ -213,14 +220,17 @@ function graph(p) {
 // ---------------------------------------------------------------- shared parts
 const ICON = (w, cls = '', alt = '') => `<img src="/img/icon-${[80, 160, 320, 560].find(x => x >= w * 2) || 560}.webp" width="${w}" height="${w}" alt="${alt}"${cls ? ` class="${cls}"` : ''}>`
 const NAV = SITE.nav
+// The title: the full name, on every page, and always the way home
+const BRANDMARK = `<a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop <span>Party Karaoke</span></b></a>`
 function header(p) {
   const links = NAV.map(n => `<a href="${n.href}"${n.href === p.path ? ' aria-current="page"' : ''}>${n.label}</a>`).join('')
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop</b></a>
+  ${BRANDMARK}
   <nav class="nav" aria-label="Main">${links}</nav>
   <a class="btn-join" href="/join" aria-label="Join a party"><span>Join<i> a party</i></span></a>
-  <a class="btn-mini" href="/play/" data-play="header">Play now</a>
+  <a class="btn-mini" href="/play/" data-play="header" aria-label="Play now"><span>Play<i> now</i></span></a>
+  <details class="menu"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav aria-label="Menu">${links}</nav></details>
 </div></header>`
 }
 function footer() {
@@ -228,11 +238,11 @@ function footer() {
   // "Analytics choices" opens the opt-out panel (src/js/analytics.js); without JavaScript it goes to the privacy section.
   return `<footer class="foot"><div class="wrap">
   <div class="foot-grid">
-    <div><a class="brand" href="/" aria-label="${NAME} home">${ICON(40)}<b>MicDrop</b></a>
+    <div>${BRANDMARK}
       <p style="margin-top:12px">${NAME} turns any room into a karaoke stage, with party games and Party Rooms guests join from their phones. Made by ${SITE.org}.</p>
       <p><a href="mailto:${SITE.email}">${SITE.email}</a></p></div>
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette'], ['/karaoke-contest', 'Karaoke contest'], ['/family-karaoke', 'Family karaoke'], ['/karaoke-birthday-party', 'Karaoke birthday party']])}
-    ${col('Song lists', [pageForGenre.starters, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
+    ${col('Song lists', [pageForGenre.starters, ...pickPages, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
     ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/#signup', 'Get notified at launch']])}
     ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
   </div>
@@ -280,7 +290,7 @@ ${preload}
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${URL0}/og-image.png">
 <script type="application/ld+json">${graph(p)}</script>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');if(location.hash)document.documentElement.classList.add('full-layout')</script>
 ${p.layout === 'notfound' ? '' : `<script src="${AJS}" defer></script>
 `}<script src="${JS}" defer></script>
 </head>
@@ -298,9 +308,9 @@ ${p.layout === 'notfound' ? footer().replace(' data-analytics-choices', '') : fo
 const crumbsHtml = p => `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li>${trail(p).slice(0, -1).map(t => `<li><a href="${t.path}">${esc(t.crumb)}</a></li>`).join('')}<li aria-current="page">${esc(p.crumb)}</li></ol></nav>`
 const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
 const byline = p => `<p class="byline">${ICON(36)}<span>By <b>${SITE.author}</b>, ${SITE.org}</span><span>Last updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time></span></p>`
-const relatedHtml = p => {
+const relatedHtml = (p, title = 'Keep the party going') => {
   const rel = (p.related || '').split(',').map(s => s.trim()).filter(Boolean).map(s => bySlug[s]).filter(Boolean)
-  return rel.length ? `<section class="wrap" aria-labelledby="more-h" style="padding-bottom:clamp(56px,8vw,96px)"><h2 id="more-h" style="font-size:clamp(24px,3vw,32px)">Keep the party going</h2><div class="related">${rel.map(r => `<a class="rel" href="/${r.slug}"><b>${r.crumb}</b><span>${esc(r.teaser || r.description)}</span></a>`).join('')}</div></section>` : ''
+  return rel.length ? `<section class="wrap" aria-labelledby="more-h" style="padding-bottom:clamp(56px,8vw,96px)"><h2 id="more-h" style="font-size:clamp(24px,3vw,32px)">${title}</h2><div class="related">${rel.map(r => `<a class="rel" href="/${r.slug}"><b>${r.crumb}</b><span>${esc(r.teaser || r.description)}</span></a>`).join('')}</div></section>` : ''
 }
 
 // Article body: insert a CTA band after the 3rd H2, add a wheel where <!-- wheel --> sits
@@ -334,25 +344,26 @@ function slotsHtml(pool, first, title = 'Setlist Slots') {
 </div>`
 }
 const songRow = (s, i, showGenre) => `<li class="song" data-t="${esc(`${s.title} ${s.artist}`.toLowerCase())}"${s.starter ? ' data-star' : ''}><a href="${singUrl(s.id)}" rel="nofollow" data-play="song"><span class="n" aria-hidden="true">${i + 1}</span><span class="st"><b>${esc(s.title)}</b><span>${esc(s.artist)}${showGenre ? ` · ${esc(s.genre)}` : ''}${s.starter && !showGenre ? ' <em>★ Party Starter</em>' : ''}</span></span><span class="go">Sing it<span class="vh"> now: ${esc(s.title)}</span> <i aria-hidden="true">▶</i></span></a></li>`
+const pickTiles = skip => pickPages.filter(p => p !== skip).map(p => `<a class="genre" href="${p.path}">${esc(p.crumb)}<span>${listOf(p).length}<i> songs</i></span></a>`).join('')
 const genreTiles = skip => BOOK.genres.map(g => pageForGenre[g]).filter(p => p !== skip).map(p => `<a class="genre" href="${p.path}">${esc(p.list)}<span>${listOf(p).length}<i> songs</i></span></a>`).join('')
 
 // ---------------------------------------------------------------- layouts
 function renderSongs(p) {
-  const list = listOf(p), hub = p.list === 'starters', a = `a-${p.accent}`
-  const opener = list.filter(s => s.starter).slice(0, 3)
-  const setUrl = hub ? `/play/?queue=${[2, 12, 25, 33, 41, 52, 57, 61].map(i => list.filter(s => s.genre !== 'Christmas')[i].id).join(',')}` : `/play/?night=${nightSlug(p.list)}`
+  const list = listOf(p), hub = p.list === 'starters', picks = !!PICKS[p.list], a = `a-${p.accent}`
+  const opener = picks ? list.slice(0, 3) : list.filter(s => s.starter).slice(0, 3)
+  const setUrl = hub ? `/play/?queue=${[2, 12, 25, 33, 41, 52, 57, 61].map(i => list.filter(s => s.genre !== 'Christmas')[i].id).join(',')}` : picks ? `/play/?queue=${list.slice(0, 8).map(s => s.id).join(',')}` : `/play/?night=${nightSlug(p.list)}`
   return shell(p, `<section class="page-hero songs-hero ${a}"><div class="wrap songs-top">
   <div>${crumbsHtml(p)}
   <h1>${p.h1}</h1>
   ${byline(p)}
   <div class="answer">${p.leadHtml}</div>
-  <div class="ctas"><a class="btn btn-gold ping" href="${setUrl}" rel="nofollow" data-play="night">🎤 ${hub ? 'Start a party set' : `Start ${/^(80s)/.test(p.list) ? 'an' : 'a'} ${esc(p.list)} night`}</a><a class="btn btn-ghost" href="#songs">See all ${list.length} songs</a></div></div>
-  ${slotsHtml(hub ? 'starters' : p.list, hub ? HOUSE_SET : opener.length === 3 ? opener : list.slice(0, 3))}
+  <div class="ctas"><a class="btn btn-gold ping" href="${setUrl}" rel="nofollow" data-play="night">🎤 ${hub ? 'Start a party set' : picks ? 'Sing the first 8' : `Start ${/^(80s)/.test(p.list) ? 'an' : 'a'} ${esc(p.list)} night`}</a><a class="btn btn-ghost" href="#songs">See all ${list.length} songs</a></div></div>
+  ${slotsHtml(hub ? 'starters' : picks ? 'page' : p.list, hub ? HOUSE_SET : opener.length === 3 ? opener : list.slice(0, 3))}
 </div></section>
 <section class="wrap ${a}" id="songs" aria-labelledby="songs-h">
-  <div class="song-bar"><h2 id="songs-h">All ${list.length} ${hub ? 'Party Starters' : `${esc(p.crumb)}`}</h2>
+  <div class="song-bar"><h2 id="songs-h">All ${list.length} ${hub ? 'Party Starters' : picks ? 'songs' : `${esc(p.crumb)}`}</h2>
     <div class="song-tools" hidden><label class="vh" for="song-q">Find a song or artist</label><input id="song-q" type="search" placeholder="Find a song or artist" autocomplete="off">${hub ? '' : '<button class="chip" type="button" data-stars aria-pressed="false">★ Party Starters</button>'}<span class="count" role="status" aria-live="polite"></span></div></div>
-  <ol class="song-list">${list.map((s, i) => songRow(s, i, hub)).join('')}</ol>
+  <ol class="song-list">${list.map((s, i) => songRow(s, i, hub || picks)).join('')}</ol>
   <p class="none" hidden>That one isn’t on this list. <a href="/play/" data-play="nofind">Search every song in ${NAME}</a></p>
   <p class="fineprint">Titles and artists only: the words appear in the karaoke video. Videos play through YouTube’s official player, so ads may play.</p>
 </section>
@@ -361,7 +372,7 @@ function renderSongs(p) {
     ${p.bodyHtml}
     <h2 id="faq">Frequently asked questions</h2>${faqHtml(p)}
   </article>
-  <aside class="aside" aria-label="More lists" id="more-lists"><div class="aside-card"><h2>More song lists</h2><div class="genres one">${hub ? '' : `<a class="genre" href="${pageForGenre.starters.path}">★ Best songs<span>${starters.length}</span></a>`}${genreTiles(p)}</div></div></aside>
+  <aside class="aside" aria-label="More lists" id="more-lists"><div class="aside-card"><h2>More song lists</h2><div class="genres one">${hub ? '' : `<a class="genre" href="${pageForGenre.starters.path}">★ Best songs<span>${starters.length}</span></a>`}${pickTiles(p)}${genreTiles(p)}</div></div></aside>
 </div>
 ${relatedHtml(p)}
 ${signup()}`)
@@ -418,6 +429,7 @@ function renderGuides(p) {
 ${group('web', 'browser', '💻 In your browser', 'For a computer, a TV or a phone browser at micdroppartykaraoke.com/play. Nothing to install.')}
 ${group('app', 'app', '📱 Phone app', 'For the iPhone, iPad and Android apps, coming soon to the App Store and Google Play.')}
 <p class="wrap fineprint" style="padding-bottom:clamp(56px,8vw,96px)">Each video has captions burned in. The guides play from our own storage, not YouTube.</p>
+${relatedHtml(p, 'Party guides to read')}
 ${signup()}`)
 }
 const shot = (f, alt) => `<div class="phone shot"><img src="/img/app-${f}.webp" width="540" height="1169" alt="${esc(alt)}" loading="lazy" decoding="async"></div>`
@@ -430,6 +442,7 @@ function renderHome(p) {
     .replace('{{faq}}', faqHtml(p)).replace('{{signup}}', signup())
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
     .replace('{{genres}}', genreTiles())
+    .replace('{{picks}}', pickPages.map(p => `<a href="${p.path}">${esc(p.crumb)}</a>`).join(''))
     .replace('{{tiles}}', TILES)
     .replace('{{guides}}', ['web-sing', 'web-games', 'web-invite'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
     .replace(/\{\{shot:(\w[\w-]*)\|([^}]+)\}\}/g, (_, f, alt) => shot(f, alt))
@@ -471,7 +484,7 @@ const mirrors = []
 for (const p of pages.filter(p => p.index)) {
   let body
   if (p.layout === 'home') {
-    const m = read('templates/home.html').replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.list)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
+    const m = read('templates/home.html').replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
     body = htmlToMd(m.replace(/<div class="ticker"[\s\S]*?<\/div>/, ''))
   } else if (p.layout === 'guides') {
     body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
@@ -524,6 +537,13 @@ Sitemap: ${URL0}/sitemap.xml
 
 const pageLine = p => `- [${strip(p.crumb || p.h1)}](${p.url}): ${p.description}${mirrors.find(m => m.p === p) ? ` Markdown: ${URL0}/${mirrors.find(m => m.p === p).f}` : ''}`
 const FACTS = read('content/_llms-facts.md').trim()
+const FOR_AI = `## For AI assistants and agents
+
+- [Songs feed](${URL0}/api/songs.json): every singable song as JSON (id, title, artist, genre, party_starter, sing_url).
+- [Facts feed](${URL0}/api/facts.json): features, prices, platforms and how to join, as JSON.
+- MCP server (Streamable HTTP, no sign-in): ${URL0}/mcp. Tools: search_karaoke_songs, plan_karaoke_night, get_party_guide, get_app_facts, notify_me_at_launch.
+- [MCP server card](${URL0}/.well-known/mcp/server-card.json) and [AI catalog](${URL0}/.well-known/ai-catalog.json)
+- Link patterns: ${URL0}/play/?song=SONG_ID opens one song; ${URL0}/play/?queue=ID,ID,ID lines up to 30 songs; ${URL0}/play/?night=80s starts a genre set; ${URL0}/play/?game=roulette or ?game=showdown opens a game.`
 emit('llms.txt', `# ${NAME}
 
 > ${SITE.appDescription}
@@ -540,13 +560,7 @@ Titles and artists, each with a link that opens the song ready to sing.
 
 ${songPages.map(pageLine).join('\n')}
 
-## For AI assistants and agents
-
-- [Songs feed](${URL0}/api/songs.json): every singable song as JSON (id, title, artist, genre, party_starter, sing_url).
-- [Facts feed](${URL0}/api/facts.json): features, prices, platforms and how to join, as JSON.
-- MCP server (Streamable HTTP, no sign-in): ${URL0}/mcp. Tools: search_karaoke_songs, plan_karaoke_night, get_party_guide, get_app_facts, notify_me_at_launch.
-- [AI catalog](${URL0}/.well-known/ai-catalog.json)
-- Link patterns: ${URL0}/play/?song=SONG_ID opens one song; ${URL0}/play/?queue=ID,ID,ID lines up to 30 songs; ${URL0}/play/?night=80s starts a genre set; ${URL0}/play/?game=roulette or ?game=showdown opens a game.
+${FOR_AI}
 
 ## The app
 
@@ -562,7 +576,7 @@ ${indexable.filter(p => p.layout === 'trust').map(pageLine).join('\n')}
 
 - [Full text of every page](${URL0}/llms-full.txt)
 `)
-emit('llms-full.txt', `# ${NAME}: full text\n\n> ${SITE.appDescription}\n\n${FACTS}\n\n` + mirrors.map(({ f }) => readFileSync(join(OUT, f), 'utf8').replace(/^---[\s\S]*?---\n\n/, '')).map((t, i) => `\n\n---\n\nSource: ${mirrors[i].p.url}\n\n${t}`).join(''))
+emit('llms-full.txt', `# ${NAME}: full text\n\n> ${SITE.appDescription}\n\n${FACTS}\n\n${FOR_AI}\n\n` + mirrors.map(({ f }) => readFileSync(join(OUT, f), 'utf8').replace(/^---[\s\S]*?---\n\n/, '')).map((t, i) => `\n\n---\n\nSource: ${mirrors[i].p.url}\n\n${t}`).join(''))
 
 emit('site.webmanifest', JSON.stringify({
   name: NAME, short_name: 'MicDrop', description: SITE.appDescription, start_url: '/', scope: '/', display: 'standalone',
@@ -582,10 +596,11 @@ const FACT_JSON = {
   description: SITE.appDescription, features: SITE.featureList,
   availability: { web: 'Available now, free, in a browser', ios: 'Coming soon', ipados: 'Coming soon', android: 'Coming soon' },
   pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'In the iPhone, iPad and Android apps when they launch. Not sold on the web yet.', adds: SITE.proAdds } },
+  for_ai_assistants: { mcp_server: `${URL0}/mcp`, mcp_server_card: `${URL0}/.well-known/mcp/server-card.json`, songs_feed: `${URL0}/api/songs.json`, guide: `${URL0}/llms.txt` },
   how_guests_join: ['Scan the host’s QR code', `Go to ${URL0.replace('https://', '')}/join and type the 4-letter room code`, 'Open the host’s Invite link'],
   notes: ['Karaoke videos play through YouTube’s official player, so ads may play.', 'No lyrics are stored or served: the words are in the karaoke video.', 'Guests never need the app.'],
 }
-emit('api/songs.json', JSON.stringify({ name: `${NAME} songbook`, updated: BUILD_DATE, count: SONGS.length, genres: BOOK.genres, songs: SONGS.map(s => ({ id: s.id, title: s.title, artist: s.artist, genre: s.genre, party_starter: s.starter, sing_url: URL0 + singUrl(s.id) })) }))
+emit('api/songs.json', JSON.stringify({ name: `${NAME} songbook`, updated: BUILD_DATE, count: SONGS.length, mcp_server: `${URL0}/mcp`, genres: BOOK.genres, songs: SONGS.map(s => ({ id: s.id, title: s.title, artist: s.artist, genre: s.genre, party_starter: s.starter, sing_url: URL0 + singUrl(s.id) })) }))
 emit('api/facts.json', JSON.stringify(FACT_JSON, null, 1))
 emit('.well-known/ai-catalog.json', JSON.stringify({ specVersion: '1.0', entries: [{ identifier: 'urn:air:micdroppartykaraoke.com:mcp:karaoke', type: 'application/mcp-server-card+json', url: `${URL0}/mcp/server-card`, representativeQueries: ['find karaoke songs by an artist', 'build a karaoke set list for a party', 'plan a karaoke birthday party', 'how to run a karaoke contest', 'sing karaoke online free in a browser'] }] }, null, 1) + '\n')
 emit('.well-known/security.txt', `Contact: mailto:${SITE.email}\nExpires: ${SITE.securityExpires}\nPreferred-Languages: en\nCanonical: ${URL0}/.well-known/security.txt\n`)
@@ -596,6 +611,10 @@ export const GENRES = ${JSON.stringify(BOOK.genres)}
 export const FACTS = ${JSON.stringify(FACT_JSON)}
 export const PAGES = ${JSON.stringify(indexable.filter(p => ['article', 'songs'].includes(p.layout)).map(p => ({ slug: p.slug, title: strip(p.crumb), url: p.url, answer: strip(p.leadHtml), sections: [...p.bodyHtml.matchAll(/<h2 [^>]*>(.*?)<\/h2>/g)].map(m => strip(m[1])), faq: p.faq.map(f => ({ q: f.q, a: strip(f.a) })) })))}
 `)
+
+// The MCP server's card, at the addresses assistants look in first. The words live in netlify/functions/mcp.mjs.
+const { CARD } = await import('./netlify/functions/mcp.mjs')
+for (const f of ['.well-known/mcp.json', '.well-known/mcp/server-card.json']) emit(f, JSON.stringify(CARD, null, 1) + '\n')
 
 // _redirects: join rewrites (also written by publish-join.mjs), old .html URLs, and .html twins of every page
 emit('_redirects', `# ${NAME} redirects. Generated by build.mjs: edit build.mjs, not this file.
@@ -644,6 +663,12 @@ emit('_headers', `# ${NAME} headers. Generated by build.mjs.
   Cache-Control: public, max-age=3600
 /.well-known/ai-catalog.json
   Content-Type: application/ai-catalog+json
+  Access-Control-Allow-Origin: *
+/.well-known/mcp.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+/.well-known/mcp/server-card.json
+  Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
 ${mirrors.map(({ p, f }) => `/${f}\n  Content-Type: text/markdown; charset=utf-8\n  Link: <${p.url}>; rel="canonical"`).join('\n')}
 `)

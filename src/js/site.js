@@ -55,13 +55,22 @@
   const spot = $('#spot')
   if (spot && !reduce && matchMedia('(pointer:fine)').matches) addEventListener('pointermove', e => { spot.style.transform = `translate3d(${e.clientX}px,${e.clientY}px,0)` }, { passive: true })
 
+  /* ---------- phone menu: a tap outside or Escape closes it ---------- */
+  const menu = $('.menu')
+  if (menu) {
+    document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false })
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus() } })
+  }
+
   /* ---------- ticker: duplicate once for a seamless loop ---------- */
   $$('.ticker ul').forEach(ul => { if (!reduce) ul.innerHTML += ul.innerHTML.replace(/<li/g, '<li aria-hidden="true"') })
 
   /* ---------- songbook: titles and artists, loaded the first time someone plays ---------- */
   let book
   const songs = () => (book ??= fetch('/api/songs.json').then(r => (r.ok ? r.json() : Promise.reject())).then(j => j.songs).catch(() => { book = undefined; return [] }))
-  const poolOf = (all, name) => (name === 'starters' ? all.filter(s => s.party_starter) : all.filter(s => s.genre === name))
+  // 'page' is a hand-picked list: exactly the songs shown on this page
+  const onPage = () => new Set($$('.song a').map(a => a.href.split('song=')[1]))
+  const poolOf = (all, name) => (name === 'page' ? (ids => all.filter(s => ids.has(s.id)))(onPage()) : name === 'starters' ? all.filter(s => s.party_starter) : all.filter(s => s.genre === name))
   const any = a => a[Math.floor(Math.random() * a.length)]
   const text = (tag, t) => { const e = document.createElement(tag); e.textContent = t; return e }
 
@@ -177,6 +186,9 @@
     wrap(h)
   })
 
+  /* ---------- jump links (/#pricing): lay the whole page out first, so the heading lands in the right place ---------- */
+  document.addEventListener('click', e => { if (e.target.closest?.('a[href*="#"]')) document.documentElement.classList.add('full-layout') }, true)
+
   /* ---------- sing bar: on phones, once the first button has scrolled away and until the sign-up ---------- */
   const hero = $('.hero-tiles') || $('.ctas'), end = $('#signup') || $('.foot')
   if (hero && end && 'IntersectionObserver' in window && !document.body.classList.contains('notfound')) {
@@ -184,7 +196,8 @@
     const link = text('a', '🎤 Play now'); link.className = 'btn btn-gold'; link.href = '/play/'; link.dataset.play = 'singbar'; bar.append(link); document.body.append(bar)
     const seen = new Set()
     const io = new IntersectionObserver(es => {
-      es.forEach(e => (e.isIntersecting || (e.target === end && e.boundingClientRect.top < 0) ? seen.add(e.target) : seen.delete(e.target)))
+      // Still to come (a first button below the fold) counts as seen, so the bar never covers the opening words
+      es.forEach(e => (e.isIntersecting || (e.target === end) === (e.boundingClientRect.top < 0) ? seen.add(e.target) : seen.delete(e.target)))
       const up = seen.size === 0; bar.classList.toggle('up', up); bar.inert = !up
     })
     io.observe(hero); io.observe(end)

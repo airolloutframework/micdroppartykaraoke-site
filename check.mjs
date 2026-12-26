@@ -88,6 +88,11 @@ for (const md of readdirSync(join(ROOT, 'content')).filter(f => f.endsWith('.md'
   const ok = { title: title.includes(kw), h1: h1.includes(kw), slug: fm.slug === slugify(kw) }
   kings.push(`${fm.keyword.padEnd(22)} title ${ok.title ? 'yes' : 'NO'}  H1 ${ok.h1 ? 'yes' : 'NO'}  URL ${ok.slug ? 'yes' : 'NO'}`)
   for (const [k, v] of Object.entries(ok)) if (!v) err(f, `main keyword "${fm.keyword}" missing from the ${k}`)
+  // "50 Picks" in a song page's title, description or opening must be the number of songs really on the page
+  if (fm.layout === 'songs') {
+    const shown = (h.match(/<li class="song"/g) || []).length, say = fm.title.match(/: .*?\b(\d+)\b/)?.[1]
+    if (say && +say !== shown) err(f, `the title says ${say} songs, the page has ${shown}`)
+  }
   if (fm.layout === 'article') {
     const words = strip(h.split('<article class="prose">')[1].split('</article>')[0]).split(' ').length + strip(h.match(/<div class="answer">([\s\S]*?)<\/div>/)[1]).split(' ').length
     kings[kings.length - 1] += `  ${words} words`

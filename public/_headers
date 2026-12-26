@@ -32,6 +32,12 @@
 /.well-known/ai-catalog.json
   Content-Type: application/ai-catalog+json
   Access-Control-Allow-Origin: *
+/.well-known/mcp.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+/.well-known/mcp/server-card.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
 /60s-karaoke-songs.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/60s-karaoke-songs>; rel="canonical"
@@ -47,6 +53,12 @@
 /about.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/about>; rel="canonical"
+/best-karaoke-songs-for-guys.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/best-karaoke-songs-for-guys>; rel="canonical"
+/best-karaoke-songs-for-women.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/best-karaoke-songs-for-women>; rel="canonical"
 /best-karaoke-songs.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/best-karaoke-songs>; rel="canonical"
@@ -59,9 +71,15 @@
 /duet-karaoke-songs.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/duet-karaoke-songs>; rel="canonical"
+/easy-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/easy-karaoke-songs>; rel="canonical"
 /family-karaoke.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/family-karaoke>; rel="canonical"
+/funny-karaoke-songs.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/funny-karaoke-songs>; rel="canonical"
 /guides.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/guides>; rel="canonical"
@@ -89,6 +107,9 @@
 /karaoke-roulette.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/karaoke-roulette>; rel="canonical"
+/karaoke-songs-for-groups.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://micdroppartykaraoke.com/karaoke-songs-for-groups>; rel="canonical"
 /pop-karaoke-songs.md
   Content-Type: text/markdown; charset=utf-8
   Link: <https://micdroppartykaraoke.com/pop-karaoke-songs>; rel="canonical"

@@ -132,7 +132,7 @@ async function takeNotifySlot() {
 
 // ---------------------------------------------------------------- transport
 const ORIGINS = [/^https:\/\/(www\.)?micdroppartykaraoke\.com$/, /^https:\/\/deploy-preview-\d+--micdroppartykaraoke\.netlify\.app$/, /^https:\/\/([a-z0-9-]+\.)?(claude\.ai|claude\.com|chatgpt\.com|openai\.com|perplexity\.ai|mistral\.ai)$/, /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/]
-const CARD = {
+export const CARD = {
   $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', ...INFO,
   description: 'Find karaoke songs, build a set list that opens ready to sing, and plan a karaoke party.',
   websiteUrl: `${SITE}/`, icons: [{ src: `${SITE}/icon-512.png`, mimeType: 'image/png', sizes: ['512x512'] }],

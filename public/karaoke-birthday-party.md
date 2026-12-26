@@ -41,7 +41,7 @@ Microphones are nice to have, not essential. More on gear in [karaoke at home](/
 - **From the best friend:** You’re the One That I Want or Don’t Go Breaking My Heart, sung as a [duet](/duet-karaoke-songs).
 - **For the finale:** Bohemian Rhapsody, Hey Jude or Dancing Queen.
 
-Still not sure? The [72 best karaoke songs](/best-karaoke-songs) are sorted for exactly this moment.
+Still not sure? The [72 best karaoke songs](/best-karaoke-songs) are sorted for exactly this moment, and the [funny karaoke songs](/funny-karaoke-songs) are there for the best friend.
 
 ## Games starring the birthday person
 

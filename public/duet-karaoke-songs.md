@@ -1,13 +1,13 @@
 ---
 title: Duet Karaoke Songs: 30 for Two Singers | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/duet-karaoke-songs
-updated: 2026-12-23
+updated: 2026-12-26
 publisher: Blair Apps
 ---
 
 # Duet karaoke songs for couples and best friends
 
-By Steve, Blair Apps. Last updated 2026-12-23.
+By Steve, Blair Apps. Last updated 2026-12-26.
 
 The best duet karaoke songs are *Summer Nights*, *Islands in the Stream*, *Don't Go Breaking My Heart*, *You're the One That I Want* and *(I've Had) The Time of My Life*. A duet halves the nerves and doubles the fun, so it’s the easiest way to get a shy friend to the mic. Tap any song below to sing it now.
 
@@ -44,7 +44,20 @@ The best duet karaoke songs are *Summer Nights*, *Islands in the Stream*, *Don't
 29. [Don't Let the Sun Go Down on Me](https://micdroppartykaraoke.com/play/?song=don-t-let-the-sun-go-down-on-me-george-michael-elton-john) by George Michael & Elton John
 30. [Almost Paradise](https://micdroppartykaraoke.com/play/?song=almost-paradise-mike-reno-ann-wilson) by Mike Reno & Ann Wilson
 
-## Duets for every kind of pair
+## Top 10 karaoke duets
+
+1. **Summer Nights (John Travolta & Olivia Newton-John).** Two sides of one story, and the crowd plays the friends.
+2. **Islands in the Stream (Kenny Rogers & Dolly Parton).** Warm, easy and kind to every voice.
+3. **Don't Go Breaking My Heart (Elton John & Kiki Dee).** Quick turns, so nobody stands around.
+4. **You're the One That I Want (John Travolta & Olivia Newton-John).** Dancing expected.
+5. **(I've Had) The Time of My Life (Bill Medley & Jennifer Warnes).** The lift is optional.
+6. **Under Pressure (Queen & David Bowie).** For two people who both want the big part.
+7. **I Got You Babe (Sonny & Cher).** The simplest of them all.
+8. **Jackson (Johnny Cash & June Carter Cash).** A cheerful argument at full speed.
+9. **Endless Love (Diana Ross & Lionel Richie).** Slow dance on demand.
+10. **Die With a Smile (Lady Gaga & Bruno Mars).** The new favorite for couples.
+
+## Karaoke duets for every kind of pair
 
 - **Couples:** *Endless Love*, *Lucky*, *Almost Paradise* and *Die With a Smile*.
 - **Best friends:** *Don't Go Breaking My Heart*, *Summer Nights* and *Under Pressure*.
@@ -71,7 +84,7 @@ Summer Nights from Grease. The parts are obvious, the story is funny and the cro
 
 ### What are easy karaoke duets?
 
-I Got You Babe , Jackson , Don't Go Breaking My Heart and Somethin' Stupid have simple melodies and clear turns.
+I Got You Babe , Jackson , Don't Go Breaking My Heart and Somethin' Stupid have simple melodies and clear turns. Singing solo instead? Try these easy karaoke songs .
 
 ### What are good karaoke duets for two women or two men?
 
