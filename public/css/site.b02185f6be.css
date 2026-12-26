@@ -1045,6 +1045,11 @@ a.genre span{color:var(--muted);white-space:nowrap}
 html:not(.full-layout) .home :is(.sec,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1000px)}
 .home #how{--h:2440px}.home #features{--h:5110px}.home #chaos{--h:1550px}.home #stage{--h:1090px}.home #pricing{--h:2210px}.home #faq{--h:880px}.home #signup{--h:790px}.home .foot{--h:1650px}
 @media(min-width:900px){.home #how{--h:1390px}.home #features{--h:3515px}.home #chaos{--h:980px}.home #stage{--h:780px}.home #pricing{--h:1390px}.home #faq{--h:875px}.home #signup{--h:785px}.home .foot{--h:990px}}
+/* The same on the song lists: the reading part, the sign-up and the footer wait, and on phones so do the rows off screen. */
+html:not(.full-layout) .songs :is(.article-grid,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1650px)}
+.songs .article-grid{--h:4600px}.songs .signup{--h:790px}
+@media(min-width:900px){.songs .article-grid{--h:3000px}.songs .foot{--h:990px}}
+@media(max-width:819px){html:not(.full-layout) .songs .song{content-visibility:auto;contain-intrinsic-block-size:auto 84px}}
 
 /* ---------- calm version ---------- */
 @media (prefers-reduced-motion: reduce){
