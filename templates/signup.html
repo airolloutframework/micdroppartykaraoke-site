@@ -2,8 +2,8 @@
   <div class="spot-l" aria-hidden="true"></div><div class="spot-r" aria-hidden="true"></div>
   <div class="wrap">
     <span class="kicker" style="--accent:var(--gold-hi)">Launch list</span>
-    <h2 id="signup-h">Get the app <span class="kw">first</span></h2>
-    <p>You can <a href="/play/" data-play="signup">sing in your browser today</a>. The iPhone, iPad and Android apps are next: leave your email and we’ll tell you the day they launch. Launch news only, no spam.</p>
+    <h2 id="signup-h">On Android? <span class="kw">You’re next.</span></h2>
+    <p>You can <a href="/play/" data-play="signup">sing in your browser today</a>. The <a href="{{appStore}}">iPhone and iPad app</a> is out now. Android is next: leave your email and we’ll tell you the day it launches. Launch news only, no spam.</p>
     <!--
       Launch list signup. The form posts to /api/signup, a Netlify Function
       (netlify/functions/signup.mjs) that adds the email to the MailerLite launch group with
@@ -21,7 +21,7 @@
       <label class="consent" for="signup-consent">
         <input id="signup-consent" type="checkbox" name="consent" value="true" required>
         <span class="box" aria-hidden="true"></span>
-        <span>Email me when the MicDrop Party Karaoke apps launch. No spam. Unsubscribe any time.</span>
+        <span>Email me when the MicDrop Party Karaoke Android app launches. No spam. Unsubscribe any time.</span>
       </label>
       <div class="hp" aria-hidden="true">
         <label for="signup-trap">Leave this empty</label>

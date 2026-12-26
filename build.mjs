@@ -144,13 +144,13 @@ const BRAND = { '@type': 'Brand', '@id': `${URL0}/#brand`, name: NAME, logo: `${
 const WEBSITE = { '@type': 'WebSite', '@id': `${URL0}/#website`, name: NAME, alternateName: 'MicDrop', url: `${URL0}/`, inLanguage: 'en-US', publisher: { '@id': `${URL0}/#org` } }
 const APP = {
   '@type': 'SoftwareApplication', '@id': `${URL0}/#app`, name: NAME, url: `${URL0}/`,
-  applicationCategory: 'EntertainmentApplication', applicationSubCategory: 'Karaoke', operatingSystem: 'iOS, iPadOS, Android, Web',
+  applicationCategory: 'EntertainmentApplication', applicationSubCategory: 'Karaoke', operatingSystem: 'iOS, iPadOS, Web', installUrl: SITE.appStoreUrl,
   description: SITE.appDescription, image: `${URL0}/og-image.png`,
   author: { '@id': `${URL0}/#org` }, publisher: { '@id': `${URL0}/#org` },
   featureList: SITE.featureList,
   offers: [
     { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD', description: 'The free version, in the browser now: full songbook and queue, Roulette, Showdown, Party Rooms for up to 4 guests.', url: `${URL0}/play/` },
-    { '@type': 'Offer', name: 'Pro Host', price: '4.99', priceCurrency: 'USD', description: 'Pro Host: a one-time in-app purchase that unlocks every host feature. Not a subscription.' },
+    { '@type': 'Offer', name: 'Pro Host', price: '4.99', priceCurrency: 'USD', description: 'Pro Host: a one-time in-app purchase that unlocks every host feature. Not a subscription.', url: SITE.appStoreUrl },
   ],
 }
 // Same @id as the node on /play/ itself, so machines join the two
@@ -243,14 +243,14 @@ function footer() {
       <p><a href="mailto:${SITE.email}">${SITE.email}</a></p></div>
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette'], ['/karaoke-contest', 'Karaoke contest'], ['/family-karaoke', 'Family karaoke'], ['/karaoke-birthday-party', 'Karaoke birthday party']])}
     ${col('Song lists', [pageForGenre.starters, ...pickPages, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
-    ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], ['/#signup', 'Get notified at launch']])}
+    ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], [SITE.appStoreUrl, 'iPhone and iPad app'], ['/#signup', 'Android launch list']])}
     ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
   </div>
   <p><a class="ac-link" href="/privacy#9-website-analytics" data-analytics-choices>Analytics choices</a></p>
   <p class="legal">© 2026 ${SITE.org}. ${NAME} plays karaoke videos through YouTube’s official player, so ads may play for people without YouTube Premium. ${NAME} does not host any music or video and is not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
 </div></footer>`
 }
-const signup = () => read('templates/signup.html')
+const signup = () => read('templates/signup.html').replaceAll('{{appStore}}', SITE.appStoreUrl)
 const faqHtml = p => p.faq.length ? `<div class="faq">${p.faq.map(f => `<details><summary>${inline(f.q)}</summary><div class="ans">${f.a}</div></details>`).join('')}</div>` : ''
 
 function shell(p, main) {
@@ -427,7 +427,7 @@ function renderGuides(p) {
   ${GUIDES.some(g => g.where === 'web') ? `<nav class="jump" aria-label="Choose your guides"><a href="#browser">💻 In your browser</a><a href="#app">📱 Phone app</a></nav>` : ''}
 </div><div class="eqbar" aria-hidden="true">${'<i></i>'.repeat(7)}</div></section>
 ${group('web', 'browser', '💻 In your browser', 'For a computer, a TV or a phone browser at micdroppartykaraoke.com/play. Nothing to install.')}
-${group('app', 'app', '📱 Phone app', 'For the iPhone, iPad and Android apps, coming soon to the App Store and Google Play.')}
+${group('app', 'app', '📱 Phone app', `For the <a href="${SITE.appStoreUrl}">iPhone and iPad app</a>. Android is coming soon to Google Play.`)}
 <p class="wrap fineprint" style="padding-bottom:clamp(56px,8vw,96px)">Each video has captions burned in. The guides play from our own storage, not YouTube.</p>
 ${relatedHtml(p, 'Party guides to read')}
 ${signup()}`)
@@ -443,7 +443,7 @@ function renderHome(p) {
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
     .replace('{{genres}}', genreTiles())
     .replace('{{picks}}', pickPages.map(p => `<a href="${p.path}">${esc(p.crumb)}</a>`).join(''))
-    .replace('{{tiles}}', TILES)
+    .replace('{{tiles}}', TILES).replaceAll('{{appStore}}', SITE.appStoreUrl)
     .replace('{{guides}}', ['web-sing', 'web-games', 'web-invite'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
     .replace(/\{\{shot:(\w[\w-]*)\|([^}]+)\}\}/g, (_, f, alt) => shot(f, alt))
   return shell(p, h)
@@ -484,7 +484,7 @@ const mirrors = []
 for (const p of pages.filter(p => p.index)) {
   let body
   if (p.layout === 'home') {
-    const m = read('templates/home.html').replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
+    const m = read('templates/home.html').replaceAll('{{appStore}}', SITE.appStoreUrl).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
     body = htmlToMd(m.replace(/<div class="ticker"[\s\S]*?<\/div>/, ''))
   } else if (p.layout === 'guides') {
     body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
@@ -594,8 +594,8 @@ emit(`${SITE.indexnowKey}.txt`, SITE.indexnowKey + '\n')
 const FACT_JSON = {
   name: NAME, url: `${URL0}/`, play_url: `${URL0}/play/`, join_url: `${URL0}/join`, publisher: SITE.org, support_email: SITE.email, updated: BUILD_DATE,
   description: SITE.appDescription, features: SITE.featureList,
-  availability: { web: 'Available now, free, in a browser', ios: 'Coming soon', ipados: 'Coming soon', android: 'Coming soon' },
-  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'In the iPhone, iPad and Android apps when they launch. Not sold on the web yet.', adds: SITE.proAdds } },
+  availability: { web: 'Available now, free, in a browser', ios: 'Available now, free, on the App Store', ipados: 'Available now, free, on the App Store', app_store_url: SITE.appStoreUrl, android: 'Coming soon' },
+  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'Inside the iPhone and iPad app. Not sold on the web yet.', adds: SITE.proAdds } },
   for_ai_assistants: { mcp_server: `${URL0}/mcp`, mcp_server_card: `${URL0}/.well-known/mcp/server-card.json`, songs_feed: `${URL0}/api/songs.json`, guide: `${URL0}/llms.txt` },
   how_guests_join: ['Scan the host’s QR code', `Go to ${URL0.replace('https://', '')}/join and type the 4-letter room code`, 'Open the host’s Invite link'],
   notes: ['Karaoke videos play through YouTube’s official player, so ads may play.', 'No lyrics are stored or served: the words are in the karaoke video.', 'Guests never need the app.'],
