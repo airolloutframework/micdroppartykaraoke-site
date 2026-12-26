@@ -36,7 +36,7 @@ That’s what MicDrop Party Karaoke is for.
 | App | MicDrop Party Karaoke |
 | Developer | Blair Apps |
 | Made by | Steve |
-| Platforms | Web browser (available now), iPhone, iPad and Android (coming soon) |
+| Platforms | Web browser and [iPhone and iPad](https://apps.apple.com/app/id6843828438) (available now), Android (coming soon) |
 | Price | Free, with a one-time $4.99 Pro Host unlock |
 | Contact | [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com) |
 

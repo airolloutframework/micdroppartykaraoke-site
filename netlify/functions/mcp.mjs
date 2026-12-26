@@ -83,8 +83,8 @@ export const TOOLS = [
     run: () => ok(JSON.stringify(FACTS, null, 1), FACTS),
   },
   {
-    name: 'notify_me_at_launch', title: 'Email me when the apps launch',
-    description: 'Add a person’s email address to the launch list for the iPhone, iPad and Android apps. Only use it when the person asked for this, gave the address themselves and agreed to get launch emails. They must click a confirmation email before anything else is sent.',
+    name: 'notify_me_at_launch', title: 'Email me when the Android app launches',
+    description: 'Add a person’s email address to the launch list for the Android app (the iPhone and iPad app is already on the App Store). Only use it when the person asked for this, gave the address themselves and agreed to get launch emails. They must click a confirmation email before anything else is sent.',
     inputSchema: obj({ email: str('The person’s own email address.', { maxLength: 254 }), person_agreed: { type: 'boolean', const: true, description: 'True only if the person clearly agreed to receive launch emails at this address.' } }, ['email', 'person_agreed']),
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run({ email, person_agreed }, deps) {
