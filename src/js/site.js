@@ -62,8 +62,6 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus() } })
   }
 
-  /* ---------- ticker: duplicate once for a seamless loop ---------- */
-  $$('.ticker ul').forEach(ul => { if (!reduce) ul.innerHTML += ul.innerHTML.replace(/<li/g, '<li aria-hidden="true"') })
 
   /* ---------- songbook: titles and artists, loaded the first time someone plays ---------- */
   let book

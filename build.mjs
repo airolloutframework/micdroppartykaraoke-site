@@ -374,8 +374,7 @@ function renderSongs(p) {
   </article>
   <aside class="aside" aria-label="More lists" id="more-lists"><div class="aside-card"><h2>More song lists</h2><div class="genres one">${hub ? '' : `<a class="genre" href="${pageForGenre.starters.path}">★ Best songs<span>${starters.length}</span></a>`}${pickTiles(p)}${genreTiles(p)}</div></div></aside>
 </div>
-${relatedHtml(p)}
-${signup()}`)
+${relatedHtml(p)}`)
 }
 function renderArticle(p) {
   const toc = [...p.bodyHtml.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)]
@@ -396,8 +395,7 @@ function renderArticle(p) {
     <div class="aside-card cta"><h2>Ready to sing?</h2><p>500+ karaoke tracks, Roulette, Showdown and Party Rooms. Free in your browser.</p><a class="btn btn-gold" href="/play/" data-play="aside">🎤 Play now</a></div>
   </aside>
 </div>
-${relatedHtml(p)}
-${signup()}`)
+${relatedHtml(p)}`)
 }
 function renderTrust(p) {
   return shell(p, `<section class="page-hero a-${p.accent || 'gold'}"><div class="wrap">
@@ -429,8 +427,7 @@ function renderGuides(p) {
 ${group('web', 'browser', '💻 In your browser', 'For a computer, a TV or a phone browser at micdroppartykaraoke.com/play. Nothing to install.')}
 ${group('app', 'app', '📱 Phone app', `For the <a href="${SITE.appStoreUrl}">iPhone and iPad app</a>. Android is coming soon to Google Play.`)}
 <p class="wrap fineprint" style="padding-bottom:clamp(56px,8vw,96px)">Each video has captions burned in. The guides play from our own storage, not YouTube.</p>
-${relatedHtml(p, 'Party guides to read')}
-${signup()}`)
+${relatedHtml(p, 'Party guides to read')}`)
 }
 const shot = (f, alt) => `<div class="phone shot"><img src="/img/app-${f}.webp" width="540" height="1169" alt="${esc(alt)}" loading="lazy" decoding="async"></div>`
 const guideFacade = g => `<div class="reel-card rv"><button class="facade" type="button" data-video="${SITE.guideBase}${g.file}.mp4" data-captions="/captions/${g.file}.vtt" data-poster="/img/${g.poster}.webp" aria-label="Play ${esc(g.title)} (${g.length})"><img src="/img/${g.poster}.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1a1205"><path d="M6 4l14 8-14 8z"/></svg></span><span class="len">${g.length}</span></button><h3>${g.emoji} ${esc(g.title)}</h3><p>${esc(g.description)}</p></div>`
@@ -485,7 +482,7 @@ for (const p of pages.filter(p => p.index)) {
   let body
   if (p.layout === 'home') {
     const m = read('templates/home.html').replaceAll('{{appStore}}', SITE.appStoreUrl).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
-    body = htmlToMd(m.replace(/<div class="ticker"[\s\S]*?<\/div>/, ''))
+    body = htmlToMd(m.replace(/<span class="narrow">[\s\S]*?<\/span>/g, ''))
   } else if (p.layout === 'guides') {
     body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
   } else {

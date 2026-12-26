@@ -99,7 +99,7 @@ for (const md of readdirSync(join(ROOT, 'content')).filter(f => f.endsWith('.md'
     if (words < 900 || words > 1500) warn(f, `${words} words (aim for 900 to 1,500)`)
     const faqN = (h.match(/<details>/g) || []).length
     if (faqN < 4 || faqN > 6) err(f, `${faqN} FAQ questions (want 4 to 6)`)
-    if (!h.includes('class="byline"')) err(f, 'no author line'); if (!h.includes('class="crumbs"')) err(f, 'no breadcrumb'); if (!h.includes('id="signup"')) err(f, 'no signup CTA')
+    if (!h.includes('class="byline"')) err(f, 'no author line'); if (!h.includes('class="crumbs"')) err(f, 'no breadcrumb'); if (h.includes('id="signup"')) err(f, 'the sign-up form belongs on the home page only')
   }
 }
 

@@ -84,8 +84,10 @@ p{margin:0 0 1em}
 .badges{display:flex;gap:10px;flex-wrap:wrap}
 .badge{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 16px 8px 12px;border-radius:14px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.22);color:#fff}
 .badge svg{width:24px;height:24px;flex:none}
-a.badge{color:inherit;text-decoration:none;border-color:rgba(255,210,122,.6);box-shadow:0 0 22px rgba(217,155,38,.28);transition:transform .16s ease}
-a.badge:hover{transform:translateY(-2px)}a.badge:active{transform:scale(.96)}a.badge small{color:var(--gold-hi)}
+/* Apple's own badge: never recoloured, squeezed or crowded. */
+.badges{align-items:center}
+.store-official{display:block;border-radius:9px;transition:transform .16s ease}.store-official img{display:block;width:156px;height:52px}
+.store-official:hover{transform:translateY(-2px)}.store-official:active{transform:scale(.96)}
 .badge small{display:block;font-size:11px;color:var(--muted);line-height:1.15}
 .badge span{font-weight:700;font-size:16px;line-height:1.15}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05)}
@@ -98,7 +100,7 @@ a.badge:hover{transform:translateY(-2px)}a.badge:active{transform:scale(.96)}a.b
 
 /* ---------- hero ---------- */
 .stage{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;display:grid;align-content:center;justify-items:center;gap:clamp(14px,2.4svh,24px);
-  padding:84px clamp(14px,4vw,64px) 72px}
+  padding:84px clamp(14px,4vw,64px) 36px}
 @media(min-width:1800px){.stage{padding-inline:max(72px,calc((100vw - 1640px)/2))}}
 .stage .bg{position:absolute;inset:0;z-index:-3;background:var(--navy)}
 .stage .bg img,.stage .bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
@@ -134,12 +136,6 @@ a.badge:hover{transform:translateY(-2px)}a.badge:active{transform:scale(.96)}a.b
 .lede{font-size:clamp(17px,2.1vw,21px);line-height:1.55;color:var(--muted);max-width:580px}
 .lede strong{color:#fff}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px;align-items:center}
-.ticker{position:absolute;left:0;right:0;bottom:0;z-index:6;overflow:hidden;border-top:1px solid rgba(255,210,122,.35);background:rgba(8,12,26,.85);height:52px;display:flex;align-items:center}
-.ticker ul{display:flex;gap:40px;margin:0;padding:0;list-style:none;white-space:nowrap;animation:marquee 32s linear infinite}
-.ticker li{font:600 14px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hi)}
-.ticker li:nth-child(3n+2){color:var(--cyan)}.ticker li:nth-child(3n){color:var(--pink)}
-.ticker li::before{content:"★";margin-right:40px;color:rgba(255,255,255,.35)}
-@keyframes marquee{to{transform:translateX(-50%)}}
 
 /* ---------- roulette wheel ---------- */
 .wheel-zone{position:relative;justify-self:center;width:min(84vw,520px);aspect-ratio:1;display:grid;place-items:center;margin-bottom:64px}
@@ -619,13 +615,37 @@ a.genre span{color:var(--muted);white-space:nowrap}
 /* ---------- home page speed: sections far below the screen are laid out only as you get near them.
    The heights are the real ones (phone, then desktop), so links like /#pricing land in the right place. ---------- */
 html:not(.full-layout) .home :is(.sec,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1000px)}
-.home #how{--h:2440px}.home #features{--h:5110px}.home #chaos{--h:1550px}.home #stage{--h:1090px}.home #pricing{--h:2210px}.home #faq{--h:880px}.home #signup{--h:790px}.home .foot{--h:1650px}
+.home #how{--h:1180px}.home #features{--h:3375px}.home #chaos{--h:560px}.home #stage{--h:705px}.home #pricing{--h:2095px}.home #faq{--h:850px}.home #signup{--h:775px}.home .foot{--h:1700px}
 @media(min-width:900px){.home #how{--h:1390px}.home #features{--h:3515px}.home #chaos{--h:980px}.home #stage{--h:780px}.home #pricing{--h:1390px}.home #faq{--h:875px}.home #signup{--h:785px}.home .foot{--h:990px}}
-/* The same on the song lists: the reading part, the sign-up and the footer wait, and on phones so do the rows off screen. */
-html:not(.full-layout) .songs :is(.article-grid,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1650px)}
-.songs .article-grid{--h:4600px}.songs .signup{--h:790px}
+/* The same on the song lists: the reading part and the footer wait, and on phones so do the rows off screen. */
+html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1650px)}
+.songs .article-grid{--h:4600px}
 @media(min-width:900px){.songs .article-grid{--h:3000px}.songs .foot{--h:990px}}
 @media(max-width:819px){html:not(.full-layout) .songs .song{content-visibility:auto;contain-intrinsic-block-size:auto 84px}}
+/* Phones get the short home page: one idea per block, no lists that say it twice, videos in a swipe row. */
+.narrow{display:none}
+@media(max-width:719px){
+  .home .wide,.home .feat ul,.home .qr-note,.home #chaos .phone{display:none!important}
+  .home .narrow{display:inline}
+  .home .sec{padding:48px 0}
+  .home .sec-head{margin-bottom:22px}
+  .home .steps{gap:10px}
+  .home .step{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px}
+  .home .step::before{font-size:56px;top:-6px;right:10px;opacity:.28}
+  .home .step .ico{grid-row:1/3;margin:0;font-size:30px}
+  .home .step h3{font-size:18px;margin:0 0 4px;padding-right:34px}
+  .home .step p{font-size:16px}
+  .home .reel-row{display:flex;gap:12px;margin-inline:-20px;padding:4px 20px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .home .reel-row::-webkit-scrollbar{display:none}
+  .home .reel-row>*{flex:0 0 78%;scroll-snap-align:center}
+  .home .feat{gap:20px;padding:26px 0}
+  .home .feat p{font-size:17px}
+  .home #party-rooms .phone{max-height:300px;overflow:hidden;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+  .home .plan ul{gap:8px;margin-top:16px}
+  .home .meter{margin-bottom:0}
+  .plan .tag{position:static;display:inline-block;margin-bottom:12px}
+  .signup{padding:56px 0}
+}
 
 /* ---------- calm version ---------- */
 @media (prefers-reduced-motion: reduce){
@@ -633,8 +653,6 @@ html:not(.full-layout) .songs :is(.article-grid,.signup,.foot){content-visibilit
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}
   .beam,.halo,.wheel,.kw,.glitch::before,.glitch::after,.plan.pro::before,.eq i,.page-hero .eqbar i,.btn-gold.ping::after,.soon .dot,.signup-btn .spin,.consent .box,.signup-form .msg,.cb-card,.cb-card::before,.cb-mic,.cb-btn,.ac-bg,.ac-card,.ac-knob,.ac-knob i{animation:none!important;transition:none!important}
   .cb-card{opacity:1;transform:none}
-  .ticker ul{animation:none;flex-wrap:wrap;justify-content:center;gap:6px 28px}
-  .ticker{height:auto;min-height:52px;padding:8px 0}
   .spot{display:none}
   .js .rv{opacity:1;transform:none;transition:none}
   .meter i{transition:none}
@@ -643,7 +661,7 @@ html:not(.full-layout) .songs :is(.article-grid,.signup,.foot){content-visibilit
   .js .feat-art.rv .phone.shot,.js .feat-art.rv.in .phone.shot{transform:none!important}
   .js .sec h2 .w{opacity:1;transform:none;transition:none}
 }
-@media print{.singbar,.slots,.top,.ticker,.beam,#fx,.signup,.foot,.cb,.ac{display:none}}
+@media print{.singbar,.slots,.top,.beam,#fx,.signup,.foot,.cb,.ac{display:none}}
 
 /* spacing fixes */
 .prose .wheel-zone{margin:48px auto 130px}
