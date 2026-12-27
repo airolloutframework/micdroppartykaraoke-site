@@ -1011,6 +1011,10 @@ a.genre span{color:var(--muted);white-space:nowrap}
 .phone.shot img{width:100%;height:auto;border-radius:26px}
 .js .feat-art.rv .phone.shot{transform:translateY(40px) rotate(5deg)}
 .js .feat-art.rv.in .phone.shot{transform:rotate(-2deg)}
+.judge-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,16px)}
+.judge-row figure{margin:0;border-radius:18px;overflow:hidden;text-align:center;background:linear-gradient(180deg,rgb(255 255 255/.1),rgb(255 255 255/.02));border:1px solid rgb(255 255 255/.18)}
+.judge-row img{display:block;width:100%;height:auto}
+.judge-row figcaption{padding:8px 4px 10px;font-weight:700;font-size:clamp(13px,1.3vw,17px);color:var(--gold-hi)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
 .js .feat-art.rv.in.duo .phone.shot:first-child{transform:translateY(16px) rotate(-3deg)}
 .js .feat-art.rv.in.duo .phone.shot:last-child{transform:translateY(-10px) rotate(3deg)}

@@ -107,6 +107,21 @@ Add your singers, pick 3 rounds, and battle it out. Each round raises the stakes
 More karaoke party games →
 Start a Showdown now →
 
+AI Judges · in your browser
+### Three judges. One very honest.
+
+Sing into your computer’s or phone’s microphone, and Max Static, Rosie Bloom and DJ Boom give you 1 to 5 stars after the song. With a Party Room open, the crowd’s votes count for 60% and the judges for 40%.
+
+- Your first judged song is free, then it’s part of Pro Host
+- Your voice is never recorded and never leaves the page
+- Just for fun: energy and joining in count, not perfect pitch
+
+Sing for the judges →
+
+Max Static
+Rosie Bloom
+DJ Boom
+
 Chaos mode
 ## Let the crowd loose.
 
@@ -158,6 +173,8 @@ Everything you need for a party night.
 
 - Stage mode and one saved songbook
 
+- One song for the AI Judges, in your browser
+
 - Guests always join free, from any phone browser
 
 🎤 Play now, free
@@ -180,6 +197,8 @@ One purchase. Yours to keep.
 
 - Fair Order, plus unlimited songbooks with backup and restore
 
+- The AI Judges for every song, in the browser version
+
 - Buy Pro once, use it on all your devices Coming
 
 Get it in your browser
@@ -198,6 +217,9 @@ No. Guests never need the app. They scan the host’s QR code, go to micdroppart
 
 ### Is MicDrop Party Karaoke free?
 Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the browser or in the iPhone and iPad app, and for now it works where you bought it. There is no subscription.
+
+### What are the AI Judges?
+Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
 No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.

@@ -13,6 +13,7 @@
     "Party Rooms: guests join from their phone's browser with a 4-letter code, no app needed",
     "Karaoke Roulette wheel with genre pools and no repeats",
     "MicDrop Showdown: multi-round karaoke contest with a Champion podium",
+    "AI Judges in the browser: three cartoon judges give 1 to 5 stars after a song",
     "Chaos mode: guest praises, taunts, star votes and the Golden Mic",
     "Stage mode for the TV with a walk-up banner for the next singer",
     "Up Next singer queue"
@@ -50,7 +51,8 @@
     "2 three-round Showdowns a day",
     "Party Rooms with up to 4 guests",
     "Chaos mode with star votes, plus one praise and one taunt sound",
-    "Stage mode and one saved songbook"
+    "Stage mode and one saved songbook",
+    "One song for the AI Judges, in the browser"
   ],
   "proAdds": [
     "Unlimited Showdowns, including 5 and 7 rounds",
@@ -59,6 +61,7 @@
     "5 or more guests in a Party Room",
     "Full praise and taunt sound rows",
     "Fair Order",
-    "Unlimited songbooks with backup and restore"
+    "Unlimited songbooks with backup and restore",
+    "The AI Judges for every song, in the browser"
   ]
 }

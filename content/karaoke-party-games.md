@@ -9,7 +9,7 @@ h1: <em>Karaoke party games</em> that get everyone singing
 keyword: karaoke party games
 crumb: Karaoke party games
 teaser: Ten games with simple rules, for any crowd.
-updated: 2026-12-23
+updated: 2026-12-26
 published: 2026-12-11
 related: karaoke-contest, karaoke-roulette, family-karaoke, duet-karaoke-songs
 ---
@@ -85,6 +85,12 @@ It lowers the stakes for shy singers, who know they can tap out, and it creates 
 **How it works:** everyone writes a song request on a slip of paper and puts it in a bowl. Singers draw a slip and sing it.
 
 It’s Roulette, paper edition. Ask people to stick to songs most of the room will know.
+
+## Bonus: sing for the AI Judges
+
+**How it works:** one person sings into the microphone, and three cartoon judges give 1 to 5 stars after the song. Guests vote from their phones too, and the crowd counts for more than the judges.
+
+It works in the browser version of MicDrop Party Karaoke, on a computer or phone with a microphone. The first judged song is free. [Sing for the judges](/play/?open=judges).
 
 ## Tips for running karaoke games smoothly
 

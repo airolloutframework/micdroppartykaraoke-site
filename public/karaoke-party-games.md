@@ -1,13 +1,13 @@
 ---
 title: Karaoke Party Games: 10 Fun Ideas | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/karaoke-party-games
-updated: 2026-12-23
+updated: 2026-12-26
 publisher: Blair Apps
 ---
 
 # Karaoke party games that get everyone singing
 
-By Steve, Blair Apps. Last updated 2026-12-23.
+By Steve, Blair Apps. Last updated 2026-12-26.
 
 Karaoke party games turn a night of taking turns into something the whole room plays together. The best ones are simple: spin a wheel to pick the song, run a few rounds of a karaoke contest with crowd voting, or play karaoke bingo. Pick one or two games per party, explain the rules in one sentence, and keep the songs moving.
 
@@ -81,6 +81,12 @@ It lowers the stakes for shy singers, who know they can tap out, and it creates 
 **How it works:** everyone writes a song request on a slip of paper and puts it in a bowl. Singers draw a slip and sing it.
 
 It’s Roulette, paper edition. Ask people to stick to songs most of the room will know.
+
+## Bonus: sing for the AI Judges
+
+**How it works:** one person sings into the microphone, and three cartoon judges give 1 to 5 stars after the song. Guests vote from their phones too, and the crowd counts for more than the judges.
+
+It works in the browser version of MicDrop Party Karaoke, on a computer or phone with a microphone. The first judged song is free. [Sing for the judges](/play/?open=judges).
 
 ## Tips for running karaoke games smoothly
 

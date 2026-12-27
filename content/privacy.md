@@ -62,6 +62,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 ## 6. Device Permissions
 
+- **Microphone:** The phone app never asks for it. In the browser version, only the **AI Judges** game uses it, and your browser asks you first. The page listens only while you sing, and works out loudness, clear notes and energy on your own device, right there in the page. Your voice is **never recorded, saved or sent** to us or anyone else, and no AI service hears it. The microphone switches off when the song ends, when you leave the page, and when you close the game. The judges’ comments are recordings we made in advance with computer voices. You can take the permission back at any time in your browser’s settings.
 - **Camera:** Not used. MicDrop Party Karaoke does not ask for camera access. Guests scan a Party Room QR code with their phone's own camera app, which opens the join page.
 - **Network access:** Used to play YouTube videos and guide videos, search karaoke tracks, check Pro Host, and run Party Rooms.
 

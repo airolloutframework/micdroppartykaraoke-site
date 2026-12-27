@@ -42,7 +42,9 @@ Pro Host is an optional, one-time purchase. It isn’t a subscription. Features 
 
 **Your account:** please keep your sign-in code to yourself. You can [delete your account](/delete-account) at any time. Deleting it also removes Pro Host bought in a browser, and is not a refund.
 
-## 6. Sounds and other content
+## 6. Sounds, scores and other content
+
+The AI Judges and their scores are for entertainment. The judges are made-up cartoon characters with computer voices, and they don’t measure how well you really sing.
 
 Sound effects in the app are licensed as listed on the [sound credits](/sound-credits) page. The app’s logo, design and code belong to Blair Apps, except for open-source parts, which belong to their authors.
 

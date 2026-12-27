@@ -19,6 +19,7 @@
 - Stage mode: the karaoke video full screen for the TV, with a walk-up banner for the next singer.
 - Karaoke Roulette: a wheel picks the song from the pools you choose, with no repeats. Surprise me, in Browse, picks a song instantly.
 - MicDrop Showdown: a multi-round karaoke contest that ends on a Champion podium.
+- AI Judges (browser version only): three cartoon judges, Max Static, Rosie Bloom and DJ Boom, listen through the microphone and give 1 to 5 stars after a song. In a Party Room the crowd's votes count 60% and the judges 40%. The sound is analyzed in the browser and never recorded or sent. For entertainment only.
 - Chaos mode: in a Party Room, guests send praises and taunts that play sounds on the host's speaker, fill a chaos meter, and rate each singer from 1 to 5 stars.
 
 ## How guests join (Party Rooms)
@@ -30,8 +31,8 @@
 
 ## Free vs Pro Host
 
-- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
-- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore.
+- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook; one song for the AI Judges in the browser. Joining as a guest is always free.
+- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore; the AI Judges for every song in the browser.
 - Coming: buy Pro once and use it on all your devices.
 
 ## For AI assistants and agents
@@ -1871,6 +1872,21 @@ Add your singers, pick 3 rounds, and battle it out. Each round raises the stakes
 More karaoke party games →
 Start a Showdown now →
 
+AI Judges · in your browser
+### Three judges. One very honest.
+
+Sing into your computer’s or phone’s microphone, and Max Static, Rosie Bloom and DJ Boom give you 1 to 5 stars after the song. With a Party Room open, the crowd’s votes count for 60% and the judges for 40%.
+
+- Your first judged song is free, then it’s part of Pro Host
+- Your voice is never recorded and never leaves the page
+- Just for fun: energy and joining in count, not perfect pitch
+
+Sing for the judges →
+
+Max Static
+Rosie Bloom
+DJ Boom
+
 Chaos mode
 ## Let the crowd loose.
 
@@ -1922,6 +1938,8 @@ Everything you need for a party night.
 
 - Stage mode and one saved songbook
 
+- One song for the AI Judges, in your browser
+
 - Guests always join free, from any phone browser
 
 🎤 Play now, free
@@ -1944,6 +1962,8 @@ One purchase. Yours to keep.
 
 - Fair Order, plus unlimited songbooks with backup and restore
 
+- The AI Judges for every song, in the browser version
+
 - Buy Pro once, use it on all your devices Coming
 
 Get it in your browser
@@ -1962,6 +1982,9 @@ No. Guests never need the app. They scan the host’s QR code, go to micdroppart
 
 ### Is MicDrop Party Karaoke free?
 Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the browser or in the iPhone and iPad app, and for now it works where you bought it. There is no subscription.
+
+### What are the AI Judges?
+Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
 No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.
@@ -2386,7 +2409,7 @@ Source: https://micdroppartykaraoke.com/karaoke-party-games
 
 # Karaoke party games that get everyone singing
 
-By Steve, Blair Apps. Last updated 2026-12-23.
+By Steve, Blair Apps. Last updated 2026-12-26.
 
 Karaoke party games turn a night of taking turns into something the whole room plays together. The best ones are simple: spin a wheel to pick the song, run a few rounds of a karaoke contest with crowd voting, or play karaoke bingo. Pick one or two games per party, explain the rules in one sentence, and keep the songs moving.
 
@@ -2460,6 +2483,12 @@ It lowers the stakes for shy singers, who know they can tap out, and it creates 
 **How it works:** everyone writes a song request on a slip of paper and puts it in a bowl. Singers draw a slip and sing it.
 
 It’s Roulette, paper edition. Ask people to stick to songs most of the room will know.
+
+## Bonus: sing for the AI Judges
+
+**How it works:** one person sings into the microphone, and three cartoon judges give 1 to 5 stars after the song. Guests vote from their phones too, and the crowd counts for more than the judges.
+
+It works in the browser version of MicDrop Party Karaoke, on a computer or phone with a microphone. The first judged song is free. [Sing for the judges](/play/?open=judges).
 
 ## Tips for running karaoke games smoothly
 
@@ -2999,6 +3028,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 ## 6. Device Permissions
 
+- **Microphone:** The phone app never asks for it. In the browser version, only the **AI Judges** game uses it, and your browser asks you first. The page listens only while you sing, and works out loudness, clear notes and energy on your own device, right there in the page. Your voice is **never recorded, saved or sent** to us or anyone else, and no AI service hears it. The microphone switches off when the song ends, when you leave the page, and when you close the game. The judges’ comments are recordings we made in advance with computer voices. You can take the permission back at any time in your browser’s settings.
 - **Camera:** Not used. MicDrop Party Karaoke does not ask for camera access. Guests scan a Party Room QR code with their phone's own camera app, which opens the join page.
 - **Network access:** Used to play YouTube videos and guide videos, search karaoke tracks, check Pro Host, and run Party Rooms.
 
@@ -3327,7 +3357,11 @@ No. Open micdroppartykaraoke.com/play and start singing: no download and no acco
 
 For Pro Host bought in a browser, email support@micdroppartykaraoke.com within 14 days and we’ll refund you in full. For Pro Host bought in the iPhone or iPad app, ask Apple at reportaproblem.apple.com . To delete your account, tap the gear , then Delete account , or see Delete your account .
 
-### 10. About content and YouTube
+### 10. The AI Judges can’t hear me. What should I do?
+
+The AI Judges listen through your computer’s or phone’s microphone, in the browser version only. If you said no when the browser asked, click the icon beside the web address, choose Allow for the microphone, and try again. If another program such as a video call is using the microphone, close it. Stand closer to the microphone than to the speaker playing the song, so the judges hear you and not the track. Your voice is never recorded or sent anywhere.
+
+### 11. About content and YouTube
 
 MicDrop Party Karaoke does not host, upload, download or change any music or video. Every song plays from YouTube inside YouTube's own player, with YouTube's controls, branding and ads, and the app links to the original video on YouTube. Song titles and artist names are used only to find and label videos. The rights to each video belong to its uploader and the rights holders. YouTube is a trademark of Google LLC, and MicDrop Party Karaoke is not affiliated with or endorsed by YouTube or Google. Using the app's search and playback means you agree to the YouTube Terms of Service and the Google Privacy Policy . If a video is yours and you have a concern, please report it to YouTube directly, or email us and we will remove it from our Songbook list.
 
@@ -3370,7 +3404,9 @@ Pro Host is an optional, one-time purchase. It isn’t a subscription. Features 
 
 **Your account:** please keep your sign-in code to yourself. You can [delete your account](/delete-account) at any time. Deleting it also removes Pro Host bought in a browser, and is not a refund.
 
-## 6. Sounds and other content
+## 6. Sounds, scores and other content
+
+The AI Judges and their scores are for entertainment. The judges are made-up cartoon characters with computer voices, and they don’t measure how well you really sing.
 
 Sound effects in the app are licensed as listed on the [sound credits](/sound-credits) page. The app’s logo, design and code belong to Blair Apps, except for open-source parts, which belong to their authors.
 

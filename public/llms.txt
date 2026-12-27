@@ -19,6 +19,7 @@
 - Stage mode: the karaoke video full screen for the TV, with a walk-up banner for the next singer.
 - Karaoke Roulette: a wheel picks the song from the pools you choose, with no repeats. Surprise me, in Browse, picks a song instantly.
 - MicDrop Showdown: a multi-round karaoke contest that ends on a Champion podium.
+- AI Judges (browser version only): three cartoon judges, Max Static, Rosie Bloom and DJ Boom, listen through the microphone and give 1 to 5 stars after a song. In a Party Room the crowd's votes count 60% and the judges 40%. The sound is analyzed in the browser and never recorded or sent. For entertainment only.
 - Chaos mode: in a Party Room, guests send praises and taunts that play sounds on the host's speaker, fill a chaos meter, and rate each singer from 1 to 5 stars.
 
 ## How guests join (Party Rooms)
@@ -30,8 +31,8 @@
 
 ## Free vs Pro Host
 
-- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook. Joining as a guest is always free.
-- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore.
+- Free: the full songbook and queue; Karaoke Roulette with Party Starters plus a few genre pools; 2 three-round Showdowns a day; Party Rooms with up to 4 guests; Chaos mode with star votes, Chaos rounds, and one praise and one taunt sound; Stage mode; one saved songbook; one song for the AI Judges in the browser. Joining as a guest is always free.
+- Pro Host ($4.99, one time): unlimited Showdowns, including 5 and 7 rounds; every Roulette pool and the Mercy Re-Spin; twist wedges and your own custom wedges; 5 or more guests in a Party Room; the full praise and taunt sound rows; Fair Order; unlimited songbooks with backup and restore; the AI Judges for every song in the browser.
 - Coming: buy Pro once and use it on all your devices.
 
 ## Party guides
