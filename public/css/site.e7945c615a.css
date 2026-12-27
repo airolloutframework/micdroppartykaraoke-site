@@ -1,5 +1,5 @@
-/* MicDrop Party Karaoke: the four big tiles (Sing a Song, Roulette, MicDrop Showdown, Invite Friends) on the
-   browser version's first screen and the website's home page. Colours and rays match the app's Games cards.
+/* MicDrop Party Karaoke: the four ways to play (Sing a Song, Roulette, Showdown, AI Judges) on the browser
+   version's first screen, the website's home page and the Games screen.
    The website build reads its copy at src/css/tiles.css: scripts/publish-play.mjs keeps the two the same. */
 .game-tiles {
   display: grid;
@@ -38,7 +38,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.35rem;
-  min-height: clamp(10.2rem, 26.5svh, 15rem);
+  min-height: clamp(9.6rem, 22.5svh, 15rem);
   padding: 0.8rem 0.6rem 0.75rem;
   border: 1px solid rgb(255 255 255 / 0.3);
   border-radius: 1.5rem;
@@ -72,11 +72,11 @@
   --c: #b87a14;
   --glow: #ffc64d;
 }
-.t-invite {
-  --a: #047857;
-  --b: #0b6e63;
-  --c: #0c4f6e;
-  --glow: #34d399;
+.t-judges {
+  --a: #a21caf;
+  --b: #86198f;
+  --c: #9a3412;
+  --glow: #e879f9;
 }
 .t-showdown,
 .gtile.t-showdown:hover {
@@ -127,10 +127,7 @@
   }
 }
 .gtile b {
-  font: 400 clamp(1.75rem, 7.6vw, 2.3rem) / 0.95 'Tile Bebas', 'Lobby Bebas', 'Arial Narrow', sans-serif;
-  display: grid;
-  align-items: center;
-  min-height: 1.9em;
+  font: 400 clamp(1.6rem, 7.8vw, 2.4rem) / 0.95 'Tile Bebas', 'Lobby Bebas', 'Arial Narrow', sans-serif;
   letter-spacing: 0.02em;
   text-wrap: balance;
 }
@@ -270,70 +267,60 @@
 .t-podium i:nth-child(1) {
   height: 1.65em;
 }
-/* Invite: rings leave the phone, friends light up around it. */
-.t-invite .t-art > i {
+/* Judges: the three of them lean in while five stars light up. */
+.t-judges .t-art {
+  align-items: end;
+}
+.t-judges img {
   position: absolute;
-  inset: 0;
-  border: 0.18em solid #a7f3d0;
-  border-radius: 50%;
-  animation: tile-ring 2.4s linear infinite;
+  bottom: 0;
+  width: 8.1em;
+  max-width: none;
+  height: auto;
+  -webkit-mask-image: linear-gradient(#000 78%, transparent);
+  mask-image: linear-gradient(#000 78%, transparent);
+  transform-origin: 50% 100%;
+  animation: tile-lean 3.6s ease-in-out infinite;
 }
-.t-invite .t-art > i:nth-of-type(2) {
-  animation-delay: -1.2s;
-}
-/* The phone itself, with a 4-letter party code lighting up on it. */
-.t-phone {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.16em;
-  align-content: center;
-  width: 2.7em;
-  height: 4.5em;
-  padding: 0.3em;
-  border: 0.2em solid #fff;
-  border-radius: 0.6em;
-  background: #0f172a;
-  box-shadow: 0 0.3em 0.8em rgb(0 0 0 / 0.5);
-  animation: tile-float 3.2s ease-in-out infinite;
-}
-.t-phone s {
-  display: grid;
-  place-items: center;
-  height: 1.05em;
-  border-radius: 0.2em;
-  background: #ffd476;
-  color: #1b1202;
-  font: 800 0.95em/1 system-ui, sans-serif;
-  text-decoration: none;
-  animation: tile-code 2.4s ease-in-out infinite;
-}
-.t-phone s:nth-child(2) {
-  animation-delay: 0.2s;
-}
-.t-phone s:nth-child(3) {
-  animation-delay: 0.4s;
-}
-.t-phone s:nth-child(4) {
-  animation-delay: 0.6s;
-}
-@keyframes tile-code {
-  30% {
-    transform: scale(1.18);
+@keyframes tile-lean {
+  50% {
+    transform: scale(1.05) rotate(1.5deg);
   }
+}
+.t-stars {
+  position: absolute;
+  bottom: -0.3em;
+  display: flex;
+  gap: 0.1em;
+  color: #ffd476;
+  -webkit-text-stroke: 0.05em #3b0a45;
+  text-shadow: 0 0.08em 0.2em rgb(0 0 0 / 0.7);
+}
+.t-stars s {
+  font: 800 1.35em/1 system-ui, sans-serif;
+  text-decoration: none;
+  animation: tile-star 3.6s ease-in-out infinite;
+}
+.t-stars s:nth-child(2) {
+  animation-delay: 0.14s;
+}
+.t-stars s:nth-child(3) {
+  animation-delay: 0.28s;
+}
+.t-stars s:nth-child(4) {
+  animation-delay: 0.42s;
+}
+.t-stars s:nth-child(5) {
+  animation-delay: 0.56s;
+}
+@keyframes tile-star {
   0%,
-  60% {
+  22%,
+  100% {
     transform: none;
   }
-}
-@keyframes tile-ring {
-  from {
-    transform: scale(0.45);
-    opacity: 0.95;
-  }
-  to {
-    transform: scale(1.35);
-    opacity: 0;
+  10% {
+    transform: scale(1.55) rotate(18deg);
   }
 }
 
@@ -352,21 +339,59 @@
     transform: translateY(-8px) scale(1.025) rotate(0.6deg);
   }
 }
-.t-code {
-  margin: 0;
-  color: #cbd5e1;
-  font-size: 1rem;
+/* Under the cards: two clear ways to bring people together. */
+.t-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 26rem);
+  margin: 0.35rem auto 0;
 }
-.t-code a {
+.t-links a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 0 0.4rem;
-  color: #ffd476;
-  font-weight: 800;
-  text-underline-offset: 4px;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 0.5rem;
+  border: 2px solid var(--edge);
+  border-radius: 999px;
+  background: rgb(15 23 42 / 0.82);
+  color: #fff;
+  font: 800 clamp(0.88rem, 4.1vw, 1.05rem)/1.1 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: transform 0.16s cubic-bezier(0.3, 1.8, 0.5, 1);
 }
-
+.t-links a::before {
+  margin-right: 0.45em;
+  font-size: 1.15em;
+}
+.t-links .t-join {
+  --edge: #ffd476;
+}
+.t-links .t-join::before {
+  content: '🎟️' / '';
+}
+.t-links .t-invite {
+  --edge: #34d399;
+}
+.t-links .t-invite::before {
+  content: '📲' / '';
+}
+.t-links a:active {
+  transform: scale(0.95);
+}
+.t-links a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .t-links a:hover {
+    background: var(--edge);
+    color: #0f172a;
+  }
+}
 /* Short phones, or a phone browser with its bars showing: smaller pictures, so all four still fit. */
 @media (max-width: 639px) and (max-height: 720px) {
   .gtile {
