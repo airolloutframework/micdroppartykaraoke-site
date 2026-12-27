@@ -1,7 +1,7 @@
 ---
 title: Delete Your Account | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/delete-account
-updated: 2026-12-26
+updated: 2026-12-27
 publisher: Blair Apps
 ---
 
