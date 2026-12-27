@@ -1,6 +1,6 @@
 # MicDrop Party Karaoke
 
-> MicDrop Party Karaoke is a karaoke party app you can play free in your browser or in the iPhone and iPad app, with an Android app coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock in the app.
+> MicDrop Party Karaoke is a karaoke party app you can play free in your browser or in the iPhone and iPad app, with an Android app coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with an optional one-time $4.99 Pro Host unlock.
 
 ## Brand facts
 
@@ -8,8 +8,8 @@
 - Developer and publisher: Blair Apps. Built by Steve.
 - Website: https://micdroppartykaraoke.com
 - Support: support@micdroppartykaraoke.com
-- Platforms: any modern browser at https://micdroppartykaraoke.com/play/ (available now, free, no account), and the iPhone and iPad app on the App Store (available now, free): https://apps.apple.com/app/id6843828438. The Android app is coming soon; its store listing is not live yet.
-- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription, and it is sold inside the iPhone and iPad app: it is not sold on the web yet.
+- Platforms: any modern browser at https://micdroppartykaraoke.com/play/ (available now, free, no account needed), and the iPhone and iPad app on the App Store (available now, free): https://apps.apple.com/app/id6843828438. The Android app is coming soon; its store listing is not live yet.
+- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription. It is sold inside the iPhone and iPad app and in the browser version. For now each purchase works where it was bought: a browser purchase does not unlock the phone app.
 
 ## What the app does
 
@@ -84,8 +84,9 @@ Titles and artists, each with a link that opens the song ready to sing.
 ## About and policies
 
 - [About](https://micdroppartykaraoke.com/about): Who makes MicDrop Party Karaoke: Steve, building under the developer name Blair Apps. Why it exists, what it believes about karaoke nights, and how to get in touch. Markdown: https://micdroppartykaraoke.com/about.md
+- [Delete account](https://micdroppartykaraoke.com/delete-account): How to delete your MicDrop Party Karaoke account: two taps in Settings, or one email to us. What gets deleted, what stays, and what happens to Pro Host. Markdown: https://micdroppartykaraoke.com/delete-account.md
 - [Press kit](https://micdroppartykaraoke.com/press): The MicDrop Party Karaoke press kit: the name, one-line and short descriptions, key facts, icon downloads, screenshots and press contact. Markdown: https://micdroppartykaraoke.com/press.md
-- [Privacy](https://micdroppartykaraoke.com/privacy): The MicDrop Party Karaoke privacy policy: no accounts, what stays on your device, YouTube, in-app search, guide videos, Party Rooms, purchases and contact. Markdown: https://micdroppartykaraoke.com/privacy.md
+- [Privacy](https://micdroppartykaraoke.com/privacy): The MicDrop Party Karaoke privacy policy: what stays on your device, YouTube, search, Party Rooms, purchases, the optional account and how to delete it. Markdown: https://micdroppartykaraoke.com/privacy.md
 - [Sound credits](https://micdroppartykaraoke.com/sound-credits): Credits and licenses for the sound effects in MicDrop Party Karaoke's Crowd Soundboard and Chaos mode, all from Freesound under CC0 or CC BY. Markdown: https://micdroppartykaraoke.com/sound-credits.md
 - [Support](https://micdroppartykaraoke.com/support): MicDrop Party Karaoke support for your browser and phone app: videos that won't play, sound, mic delay, Party Rooms, Chaos mode and restoring Pro Host. Markdown: https://micdroppartykaraoke.com/support.md
 - [Terms](https://micdroppartykaraoke.com/terms): The MicDrop Party Karaoke terms of use, in plain language: using the app and website, YouTube content, Party Rooms, the Pro Host purchase, and limits. Markdown: https://micdroppartykaraoke.com/terms.md

@@ -6,7 +6,7 @@
  "publisher": "Blair Apps",
  "support_email": "support@micdroppartykaraoke.com",
  "updated": "2026-12-26",
- "description": "MicDrop Party Karaoke is a karaoke party app you can play free in your browser or in the iPhone and iPad app, with an Android app coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with a one-time $4.99 Pro Host unlock in the app.",
+ "description": "MicDrop Party Karaoke is a karaoke party app you can play free in your browser or in the iPhone and iPad app, with an Android app coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with an optional one-time $4.99 Pro Host unlock.",
  "features": [
   "Songbook of 500+ karaoke tracks across 10 genres",
   "Party Rooms: guests join from their phone's browser with a 4-letter code, no app needed",
@@ -38,7 +38,7 @@
   "pro_host": {
    "price_usd": 4.99,
    "billing": "one time, not a subscription",
-   "where": "Inside the iPhone and iPad app. Not sold on the web yet.",
+   "where": "In the browser version and inside the iPhone and iPad app. For now each purchase works where it was bought.",
    "adds": [
     "Unlimited Showdowns, including 5 and 7 rounds",
     "Every Roulette pool and the Mercy Re-Spin",

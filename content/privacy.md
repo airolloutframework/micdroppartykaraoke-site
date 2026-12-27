@@ -3,16 +3,16 @@ slug: privacy
 layout: trust
 accent: violet
 title: Privacy Policy | MicDrop Party Karaoke
-description: The MicDrop Party Karaoke privacy policy: no accounts, what stays on your device, YouTube, in-app search, guide videos, Party Rooms, purchases and contact.
+description: The MicDrop Party Karaoke privacy policy: what stays on your device, YouTube, search, Party Rooms, purchases, the optional account and how to delete it.
 h1: Privacy Policy
-subtitle: Effective Date: December 23, 2026 • App: MicDrop Party Karaoke (iOS, iPadOS, Android &amp; web)
+subtitle: Effective Date: December 26, 2026 • App: MicDrop Party Karaoke (iOS, iPadOS, Android &amp; web)
 crumb: Privacy
 teaser: What we collect (very little) and why.
-updated: 2026-12-23
+updated: 2026-12-26
 ---
 ## 1. Overview & Data Minimization
 
-**MicDrop Party Karaoke** works without user accounts, email sign-ups, or personal profiles. We do not sell, rent, or trade personal information.
+**MicDrop Party Karaoke** works without an account. You can sing, host and join parties without giving us your name or email. There is one optional account, just an email address, for people who want to keep Pro Host with them (section 10). We do not sell, rent, or trade personal information.
 
 ## 2. Information Stored on Your Device
 
@@ -28,7 +28,7 @@ Your favorite songs, saved Songbooks, Up Next list, sung-songs history (with sin
 
 **To export it (Pro Host only):** tap the gear (top right), then **Advanced**, then **Export backup**. The backup holds your favorites and saved Songbooks only, and it goes where you choose to share it. Restoring a backup is also part of Pro Host.
 
-**In the browser version** (micdroppartykaraoke.com/play), the same information is stored in your browser on that computer or phone, and the page saves its own files there so it opens faster. We do not receive it. There are no accounts, no analytics and no advertising cookies from us on that page. To clear it, delete the site data for micdroppartykaraoke.com in your browser's settings.
+**In the browser version** (micdroppartykaraoke.com/play), the same information is stored in your browser on that computer or phone, and the page saves its own files there so it opens faster. We do not receive it. You don't need an account, and there are no analytics and no advertising cookies from us on that page. If you sign in, the page remembers that in your browser until you sign out. To clear it, delete the site data for micdroppartykaraoke.com in your browser's settings.
 
 ## 3. YouTube API Services & Third-Party Content
 
@@ -54,9 +54,11 @@ The host's phone sends everyone in the room the Up Next list (singer nicknames a
 
 The host can remove a guest or lock a room at any time. The host can also mute taunts or turn Chaos mode off at any time. Sounds play only on the host's device.
 
-## 5. In-App Purchases
+## 5. Purchases
 
-The optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
+**In the phone app:** the optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
+
+**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID and email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it.
 
 ## 6. Device Permissions
 
@@ -89,6 +91,16 @@ Your choice is saved in your browser (local storage) so we don't ask again; clea
 
 **Settings:** Google Signals and ad personalization are turned off, and Google Analytics keeps data for **14 months**. We do not show ads, and we never sell or share this data for advertising. Google and Microsoft process it as our service providers, as described in the [Google Privacy Policy](https://policies.google.com/privacy) and the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 
-## 10. Contact Us
+## 10. Your Optional Account
+
+You only need an account to buy Pro Host in a browser, or to bring it with you to another one. There is no password: you type your email address and we send a 6-digit code.
+
+**What we keep:** your email address, a random account ID, when the account was made and last used, and technical details of each sign-in, such as the IP address and browser type. We use them only to sign you in, keep Pro Host linked to you, prevent abuse and answer you if you write to us. Signing in does not add you to our email list.
+
+**Who handles it:** accounts are stored by **Supabase** in its Canada (Central) region ([Supabase Privacy Policy](https://supabase.com/privacy)). The code is emailed by **Resend** ([Resend Privacy Policy](https://resend.com/legal/privacy-policy)). Your songs, Songbooks, scores and parties are never added to your account.
+
+**Sign out or delete it:** tap the gear (top right). **Sign out** and **Delete account** are under **Account**. Deleting removes your email address, account ID and sign-in records for good. See [Delete your account](/delete-account), which also explains what to do if you can't sign in.
+
+## 11. Contact Us
 
 Questions about this policy? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Privacy).

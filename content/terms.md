@@ -5,10 +5,10 @@ accent: violet
 title: Terms of Use | MicDrop Party Karaoke
 description: The MicDrop Party Karaoke terms of use, in plain language: using the app and website, YouTube content, Party Rooms, the Pro Host purchase, and limits.
 h1: Terms of Use
-subtitle: Effective Date: December 22, 2026 • Plain-language terms for the MicDrop Party Karaoke app and website.
+subtitle: Effective Date: December 26, 2026 • Plain-language terms for the MicDrop Party Karaoke app and website.
 crumb: Terms
 teaser: The rules, in plain language.
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 ## 1. Who we are
 
@@ -32,7 +32,15 @@ If you host a Party Room, you’re responsible for who you invite. You can remov
 
 ## 5. Pro Host
 
-Pro Host is an optional, one-time in-app purchase. It’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. Pro Host isn’t a subscription. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other. Features may change over time as the app improves.
+Pro Host is an optional, one-time purchase. It isn’t a subscription. Features may change over time as the app improves. Pro Host doesn’t remove YouTube’s ads.
+
+**Bought in the phone app:** it’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other.
+
+**Bought in a browser:** it’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email.
+
+**Refunds for browser purchases:** changed your mind? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Refund) within 14 days of buying and we’ll refund you in full, no reason needed. After a refund, Pro Host switches off. This doesn’t limit any rights your local consumer law gives you.
+
+**Your account:** please keep your sign-in code to yourself. You can [delete your account](/delete-account) at any time. Deleting it also removes Pro Host bought in a browser, and is not a refund.
 
 ## 6. Sounds and other content
 

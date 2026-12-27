@@ -182,9 +182,10 @@ One purchase. Yours to keep.
 
 - Buy Pro once, use it on all your devices Coming
 
+Get it in your browser
 Get it on iPhone or iPad
 
-Screens on this page show Pro Host. It’s a one-time purchase inside the iPhone and iPad app, and it isn’t sold on the web yet. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
+Screens on this page show Pro Host. It’s a one-time purchase, in the browser or in the iPhone and iPad app. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
 
 FAQ
 ## Questions before the first song
@@ -196,7 +197,7 @@ MicDrop Party Karaoke is a karaoke party app you can use free in your browser or
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.
 
 ### Is MicDrop Party Karaoke free?
-Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. It comes with the phone and tablet apps and isn’t sold on the web yet. There is no subscription.
+Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the browser or in the iPhone and iPad app, and for now it works where you bought it. There is no subscription.
 
 ### Do I need a karaoke machine or special microphones?
 No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.

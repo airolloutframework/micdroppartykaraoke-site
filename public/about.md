@@ -23,7 +23,7 @@ That’s what MicDrop Party Karaoke is for.
 - **Guests never need the app.** Joining a Party Room happens in the phone’s browser, with a 4-letter code.
 - **Respect the video.** Karaoke videos play in YouTube’s official player, with its own controls and ads. We never cover or hide them.
 - **Pay once, if at all.** The free version runs a great party. Pro Host is a one-time $4.99 unlock, not a subscription.
-- **Collect as little as possible.** No accounts and no tracking in the app. See the [privacy policy](/privacy).
+- **Collect as little as possible.** No account needed and no tracking in the app. See the [privacy policy](/privacy).
 
 ## The details
 

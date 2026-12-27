@@ -244,7 +244,7 @@ function footer() {
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette'], ['/karaoke-contest', 'Karaoke contest'], ['/family-karaoke', 'Family karaoke'], ['/karaoke-birthday-party', 'Karaoke birthday party']])}
     ${col('Song lists', [pageForGenre.starters, ...pickPages, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
     ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], [SITE.appStoreUrl, 'iPhone and iPad app'], ['/#signup', 'Android launch list']])}
-    ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
+    ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/delete-account', 'Delete account'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
   </div>
   <p><a class="ac-link" href="/privacy#9-website-analytics" data-analytics-choices>Analytics choices</a></p>
   <p class="legal">© 2026 ${SITE.org}. ${NAME} plays karaoke videos through YouTube’s official player, so ads may play for people without YouTube Premium. ${NAME} does not host any music or video and is not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
@@ -592,7 +592,7 @@ const FACT_JSON = {
   name: NAME, url: `${URL0}/`, play_url: `${URL0}/play/`, join_url: `${URL0}/join`, publisher: SITE.org, support_email: SITE.email, updated: BUILD_DATE,
   description: SITE.appDescription, features: SITE.featureList,
   availability: { web: 'Available now, free, in a browser', ios: 'Available now, free, on the App Store', ipados: 'Available now, free, on the App Store', app_store_url: SITE.appStoreUrl, android: 'Coming soon' },
-  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'Inside the iPhone and iPad app. Not sold on the web yet.', adds: SITE.proAdds } },
+  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'In the browser version and inside the iPhone and iPad app. For now each purchase works where it was bought.', adds: SITE.proAdds } },
   for_ai_assistants: { mcp_server: `${URL0}/mcp`, mcp_server_card: `${URL0}/.well-known/mcp/server-card.json`, songs_feed: `${URL0}/api/songs.json`, guide: `${URL0}/llms.txt` },
   how_guests_join: ['Scan the host’s QR code', `Go to ${URL0.replace('https://', '')}/join and type the 4-letter room code`, 'Open the host’s Invite link'],
   notes: ['Karaoke videos play through YouTube’s official player, so ads may play.', 'No lyrics are stored or served: the words are in the karaoke video.', 'Guests never need the app.'],

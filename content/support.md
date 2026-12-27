@@ -29,7 +29,7 @@ On a phone, tap instead of click. The questions below cover the phone app too.
 ## FAQ
 
 ### 1. How do I restore my Pro Host purchase on a new device?
-Pro Host comes with the phone app. Open **MicDrop Party Karaoke** on your device, tap the **gear** (top right), then tap **Restore Purchases**. Make sure your device is signed into the same Apple or Google Play account you used for the original purchase.
+**In the phone app:** tap the **gear** (top right), then **Restore Purchases**. Make sure your device is signed into the same Apple or Google Play account you used for the original purchase. **In a browser:** tap the **gear**, then **Sign in** with the email address you bought it with. Pro Host bought in a browser works in browsers only; Pro Host bought in the phone app works in the phone app.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
 Some YouTube uploaders restrict third-party playback. Tap **Swap Video** in the message under the video to find another version. On the Stage, you can also tap **More**, then **Swap Video** or **Open in YouTube App**.
@@ -50,7 +50,10 @@ In a browser, click **Invite friends** and the Party Room opens. In the phone ap
 Chaos mode is a Party Room mode the host can turn on or off at any time: tap **Games**, then switch **Open Mic** from Classic to Chaos. During each song every guest gets one praise and one taunt (three each in a host "Chaos round"), which play a short sound on the host's speaker and fill the chaos meter. Taunts are just for fun: they never lower a score, and the host can mute them. When a song ends, in Classic or Chaos, guests have 15 seconds to give the singer 1 to 5 stars. The vote is anonymous, it needs at least two votes when two or more guests can vote, and the next singer never waits for it. (In a Showdown, guests vote on the verdict instead.) When enough of the room praises a singer, they earn the **Golden Mic**.
 
 ### 8. Do I need to install anything to use it in my browser?
-No. Open [micdroppartykaraoke.com/play](/play/) and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host isn’t sold on the web yet, so there is nothing to buy or restore there.
+No. Open [micdroppartykaraoke.com/play](/play/) and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, and you only sign in if you buy it.
 
-### 9. About content and YouTube
+### 9. How do I get a refund or delete my account?
+For Pro Host bought in a browser, email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Refund) within 14 days and we’ll refund you in full. For Pro Host bought in the iPhone or iPad app, ask Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). To delete your account, tap the **gear**, then **Delete account**, or see [Delete your account](/delete-account).
+
+### 10. About content and YouTube
 MicDrop Party Karaoke does not host, upload, download or change any music or video. Every song plays from YouTube inside YouTube's own player, with YouTube's controls, branding and ads, and the app links to the original video on YouTube. Song titles and artist names are used only to find and label videos. The rights to each video belong to its uploader and the rights holders. YouTube is a trademark of Google LLC, and MicDrop Party Karaoke is not affiliated with or endorsed by YouTube or Google. Using the app's search and playback means you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy). If a video is yours and you have a concern, please report it to YouTube directly, or email us and we will remove it from our Songbook list.
