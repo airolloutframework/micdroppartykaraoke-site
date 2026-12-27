@@ -1,0 +1,2 @@
+# One line ending everywhere, so node build.mjs makes the same pages on every computer.
+* text=auto eol=lf

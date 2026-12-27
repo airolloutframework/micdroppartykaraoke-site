@@ -201,10 +201,10 @@ One purchase. Yours to keep.
 
 - Buy Pro once, use it on all your devices Coming
 
-Get it in your browser
+Get it in your browser (US)
 Get it on iPhone or iPad
 
-Screens on this page show Pro Host. It’s a one-time purchase, in the browser or in the iPhone and iPad app. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
+Screens on this page show Pro Host. It’s a one-time purchase in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
 
 FAQ
 ## Questions before the first song
@@ -216,7 +216,7 @@ MicDrop Party Karaoke is a karaoke party app you can use free in your browser or
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.
 
 ### Is MicDrop Party Karaoke free?
-Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the browser or in the iPhone and iPad app, and for now it works where you bought it. There is no subscription.
+Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. There is no subscription.
 
 ### What are the AI Judges?
 Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.

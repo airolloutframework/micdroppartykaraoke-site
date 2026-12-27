@@ -592,7 +592,7 @@ const FACT_JSON = {
   name: NAME, url: `${URL0}/`, play_url: `${URL0}/play/`, join_url: `${URL0}/join`, publisher: SITE.org, support_email: SITE.email, updated: BUILD_DATE,
   description: SITE.appDescription, features: SITE.featureList,
   availability: { web: 'Available now, free, in a browser', ios: 'Available now, free, on the App Store', ipados: 'Available now, free, on the App Store', app_store_url: SITE.appStoreUrl, android: 'Coming soon' },
-  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'In the browser version and inside the iPhone and iPad app. For now each purchase works where it was bought.', adds: SITE.proAdds } },
+  pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'Inside the iPhone and iPad app, and in the browser version in the United States only for now. For now each purchase works where it was bought.', adds: SITE.proAdds } },
   for_ai_assistants: { mcp_server: `${URL0}/mcp`, mcp_server_card: `${URL0}/.well-known/mcp/server-card.json`, songs_feed: `${URL0}/api/songs.json`, guide: `${URL0}/llms.txt` },
   how_guests_join: ['Scan the host’s QR code', `Go to ${URL0.replace('https://', '')}/join and type the 4-letter room code`, 'Open the host’s Invite link'],
   notes: ['Karaoke videos play through YouTube’s official player, so ads may play.', 'No lyrics are stored or served: the words are in the karaoke video.', 'Guests never need the app.'],

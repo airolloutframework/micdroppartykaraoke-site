@@ -146,7 +146,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 1. Click Invite friends, and your party opens.
 2. Friends scan the code, tap your invite link, or go to micdroppartykaraoke.com/join and type the 4 letters.
 3. They request songs, cheer the singer and rate each song from one to five stars. Votes are anonymous.
-4. Up to four friends can join for free. Bigger parties are part of Pro Host, a one-time $4.99.
+4. Up to four friends can join for free. Bigger parties are part of Pro Host, a one-time $4.99 and on sale in the US for now.
 
 ### Transcript
 
@@ -161,7 +161,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 1. Open Games, click Roulette, then click Spin. Party Starters, 80s, Pop and Rock are free to spin.
 2. For a contest, start a MicDrop Showdown. Add your players and play three rounds. The finale counts double.
 3. After each song the crowd decides: Good Effort, Nailed It or Mic Drop. Then the podium rises for your Champion.
-4. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, a one-time $4.99.
+4. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, a one-time $4.99 and on sale in the US for now.
 
 ### Transcript
 
