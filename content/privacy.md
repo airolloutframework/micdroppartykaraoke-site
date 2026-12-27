@@ -56,7 +56,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 ## 5. In-App Purchases
 
-The optional one-time **MicDrop Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
+The optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
 
 ## 6. Device Permissions
 
