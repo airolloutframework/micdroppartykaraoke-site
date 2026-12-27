@@ -1053,6 +1053,20 @@ a.genre span{color:var(--muted);white-space:nowrap}
 .reel-card video{width:100%;aspect-ratio:16/9;background:#000}
 .reel-card h3{font-size:19px;margin:18px 20px 6px}
 .reel-card p{margin:0 20px 20px;color:var(--muted);font-size:16px}
+/* The 29-second promo: a gold stage frame with a slow glow behind it. The play button sits beside the picture's blocks, not on them. */
+.home .promo-sec{padding-bottom:clamp(52px,7vw,96px)}
+.home .promo-sec+.sec{padding-top:clamp(8px,2.6vw,44px)}
+.promo-sec .sec-head{position:relative;z-index:1;margin-bottom:clamp(20px,3vw,36px)}
+.promo{position:relative;isolation:isolate;max-width:min(1040px,max(560px,calc((100svh - 290px)*1.778)));margin-inline:auto}
+.promo::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:28px;box-shadow:0 0 clamp(28px,4vw,56px) 4px rgba(255,43,214,.55),0 0 clamp(44px,6vw,90px) 8px rgba(139,92,246,.45);animation:promoGlow 3.6s ease-in-out infinite alternate}
+@keyframes promoGlow{from{opacity:.4}to{opacity:1}}
+.promo .facade,.promo video{display:block;width:100%;aspect-ratio:16/9;border-radius:clamp(16px,2.4vw,28px);background:#000;box-shadow:0 0 0 3px var(--gold),0 24px 70px rgba(0,0,0,.55)}
+.promo .facade{overflow:hidden}
+.promo .facade .play{left:3.4%;top:50%;width:clamp(52px,9.4vw,104px);height:clamp(52px,9.4vw,104px);margin:0;translate:0 -50%}
+.promo .facade .play svg{width:42%;height:42%;margin-left:7%}
+.promo .facade .play::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--gold-hi);animation:promoPing 2.2s ease-out infinite}
+@keyframes promoPing{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.55)}}
+.promo .facade:active{transform:scale(.985)}
 .center-link{text-align:center;margin:24px 0 0}
 .center-link a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 .plan .btn{margin-top:26px;width:100%}
@@ -1072,8 +1086,8 @@ a.genre span{color:var(--muted);white-space:nowrap}
 /* ---------- home page speed: sections far below the screen are laid out only as you get near them.
    The heights are the real ones (phone, then desktop), so links like /#pricing land in the right place. ---------- */
 html:not(.full-layout) .home :is(.sec,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1000px)}
-.home #how{--h:1180px}.home #features{--h:3375px}.home #chaos{--h:560px}.home #stage{--h:705px}.home #pricing{--h:2095px}.home #faq{--h:850px}.home #signup{--h:775px}.home .foot{--h:1700px}
-@media(min-width:900px){.home #how{--h:1390px}.home #features{--h:3515px}.home #chaos{--h:980px}.home #stage{--h:780px}.home #pricing{--h:1390px}.home #faq{--h:875px}.home #signup{--h:785px}.home .foot{--h:990px}}
+.home #promo{--h:375px}.home #how{--h:1180px}.home #features{--h:3375px}.home #chaos{--h:560px}.home #stage{--h:705px}.home #pricing{--h:2095px}.home #faq{--h:850px}.home #signup{--h:775px}.home .foot{--h:1700px}
+@media(min-width:900px){.home #promo{--h:910px}.home #how{--h:1390px}.home #features{--h:3515px}.home #chaos{--h:980px}.home #stage{--h:780px}.home #pricing{--h:1390px}.home #faq{--h:875px}.home #signup{--h:785px}.home .foot{--h:990px}}
 /* The same on the song lists: the reading part and the footer wait, and on phones so do the rows off screen. */
 html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1650px)}
 .songs .article-grid{--h:4600px}
@@ -1085,6 +1099,7 @@ html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;c
   .home .wide,.home .feat ul,.home .qr-note,.home #chaos .phone{display:none!important}
   .home .narrow{display:inline}
   .home .sec{padding:48px 0}
+  .home .promo-sec{padding:36px 0 52px}
   .home .sec-head{margin-bottom:22px}
   .home .eyebrow{display:none}
   .home .steps{gap:10px}
@@ -1111,7 +1126,7 @@ html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;c
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}
   .beam,.halo,.wheel,.kw,.glitch::before,.glitch::after,.plan.pro::before,.eq i,.page-hero .eqbar i,.btn-gold.ping::after,.soon .dot,.signup-btn .spin,.consent .box,.signup-form .msg,.cb-card,.cb-card::before,.cb-mic,.cb-btn,.ac-bg,.ac-card,.ac-knob,.ac-knob i{animation:none!important;transition:none!important}
   .cb-card{opacity:1;transform:none}
-  .spot{display:none}
+  .spot,.promo .facade .play::after{display:none}
   .js .rv{opacity:1;transform:none;transition:none}
   .meter i{transition:none}
   .slots-top i,.wheel-song,.reel.hit{animation:none!important}

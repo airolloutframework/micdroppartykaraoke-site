@@ -184,6 +184,15 @@
   <url>
     <loc>https://micdroppartykaraoke.com/</loc>
     <lastmod>2026-12-27</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://micdroppartykaraoke.com/img/promo.jpg</video:thumbnail_loc>
+      <video:title>MicDrop Party Karaoke in 29 seconds</video:title>
+      <video:description>Friends join from their phones with a 4-letter code, then there are four ways to play: Sing a Song, Roulette, Showdown and the AI Judges.</video:description>
+      <video:content_loc>https://micdroppartykaraoke.com/video/micdrop-party-karaoke-promo-1080.v1.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-27T15:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://micdroppartykaraoke.com/karaoke-at-home</loc>

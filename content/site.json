@@ -37,6 +37,17 @@
     "webm": "https://airolloutframework.blob.core.windows.net/guides/site/hero.v1.webm",
     "uploadDate": "2026-12-11T17:40:58+00:00"
   },
+  "promo": {
+    "name": "MicDrop Party Karaoke in 29 seconds",
+    "description": "Friends join from their phones with a 4-letter code, then there are four ways to play: Sing a Song, Roulette, Showdown and the AI Judges.",
+    "mp4_1080": "/video/micdrop-party-karaoke-promo-1080.v1.mp4",
+    "mp4_720": "/video/micdrop-party-karaoke-promo-720.v1.mp4",
+    "vtt": "MicDrop-Party-Karaoke-Promo.vtt",
+    "length": "0:29",
+    "seconds": 29,
+    "duration": "PT29S",
+    "uploadDate": "2026-12-27T15:00:00-05:00"
+  },
   "guideBase": "https://airolloutframework.blob.core.windows.net/guides/",
   "nav": [
     { "href": "/best-karaoke-songs", "label": "Songs" },

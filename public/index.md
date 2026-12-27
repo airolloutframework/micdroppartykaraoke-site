@@ -15,6 +15,11 @@ Live now in your browser
 
 Coming soon on Google Play
 
+## See it in 29 seconds
+
+Friends join from their phones with a 4-letter code, then there are four ways to play: Sing a Song, Roulette, Showdown and the AI Judges.
+Video: https://micdroppartykaraoke.com/video/micdrop-party-karaoke-promo-1080.v1.mp4
+
 How it works
 ## From couch to main stage in three steps
 

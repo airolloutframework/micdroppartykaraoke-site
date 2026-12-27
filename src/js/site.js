@@ -267,12 +267,12 @@
     })
   })
 
-  /* ---------- guide videos: click to load, nothing downloads before that ---------- */
+  /* ---------- the promo and guide videos: click to load, nothing downloads before that (phones get the smaller promo) ---------- */
   $$('.facade[data-video]').forEach(b => b.addEventListener('click', () => {
     const v = document.createElement('video')
     v.controls = true; v.playsInline = true; v.preload = 'auto'; v.poster = b.dataset.poster
     v.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^Play /, ''))
-    v.innerHTML = `<source src="${b.dataset.video}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${b.dataset.captions}">`
+    v.innerHTML = `<source src="${b.dataset.small && innerWidth < 768 ? b.dataset.small : b.dataset.video}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${b.dataset.captions}">`
     b.replaceWith(v); v.play().catch(() => {}); v.focus()
     track('guide_video_play', { video_title: v.getAttribute('aria-label') })
   }))

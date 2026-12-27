@@ -18,6 +18,8 @@ A `## FAQ` section with `### Question` lines becomes the page's FAQ and its FAQ 
 - `content/`: page words, `site.json` (brand facts, nav, hero video links), `guides.json` (the 7 guide videos), `_llms-facts.md` (facts for llms.txt).
 - `templates/`: the home page, the launch signup block (with the MailerLite slot) and the 404 page.
 - `src/css`, `src/js`: the stylesheet and script. The build copies them to `public/` with a hashed name.
+- `public/video/`: the 29-second promo on the home page (wide, 1080 and 720). Made in the app repo with `node scripts/render-promo.mjs wide` in `video/`.
+  Browsers keep these files for a year: a new version needs a new name (`.v2`) here and in `content/site.json`.
 - `tools/make-assets.py`: rebuilds icons, the share image and posters from the app repo (`python tools/make-assets.py C:\micdropparty`).
 - `public/`: the finished site. `player.html`, `join-app/` and `play/` are NOT generated: leave them alone.
   `play/` is the browser version, copied in by `scripts/publish-play.mjs` in the app repo.

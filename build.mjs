@@ -185,6 +185,11 @@ const HERO_VIDEO = {
   description: 'A short, silent loop of friends singing karaoke at home in front of a TV. AI-generated footage used as the website background.',
   thumbnailUrl: [SITE.hero.poster], uploadDate: SITE.hero.uploadDate, duration: 'PT10S', contentUrl: SITE.hero.mp4_1080, publisher: { '@id': `${URL0}/#org` },
 }
+const PROMO_VIDEO = {
+  '@type': 'VideoObject', '@id': `${URL0}/#promo`, name: SITE.promo.name, description: SITE.promo.description,
+  thumbnailUrl: [`${URL0}/img/promo.jpg`], uploadDate: SITE.promo.uploadDate, duration: SITE.promo.duration, contentUrl: URL0 + SITE.promo.mp4_1080,
+  embedUrl: `${URL0}/#promo`, inLanguage: 'en-US', publisher: { '@id': `${URL0}/#org` },
+}
 const guideVideoLd = g => ({
   '@type': 'VideoObject', '@id': `${URL0}/guides#${g.id}`, name: `${g.title}: ${NAME} guide`, description: g.description + ' ' + g.steps.join(' '),
   thumbnailUrl: [`${URL0}/img/${g.poster}.jpg`], uploadDate: g.uploadDate, duration: g.duration, contentUrl: SITE.guideBase + g.file + '.mp4',
@@ -197,7 +202,7 @@ function graph(p) {
     '@type': p.schemaType || (p.layout === 'article' ? 'WebPage' : 'WebPage'), '@id': `${p.url}#webpage`, url: p.url, name: strip(p.title), description: p.description,
     isPartOf: { '@id': `${URL0}/#website` }, inLanguage: 'en-US', breadcrumb: { '@id': `${p.url}#breadcrumb` }, dateModified: p.updated,
   }
-  if (p.layout === 'home') { nodes.push(APP, WEBAPP, HERO_VIDEO); page.about = { '@id': `${URL0}/#app` }; page.primaryImageOfPage = `${URL0}/og-image.png`; page.video = { '@id': `${URL0}/#hero-video` } }
+  if (p.layout === 'home') { nodes.push(APP, WEBAPP, PROMO_VIDEO, HERO_VIDEO); page.about = { '@id': `${URL0}/#app` }; page.primaryImageOfPage = `${URL0}/og-image.png`; page.video = [{ '@id': `${URL0}/#promo` }, { '@id': `${URL0}/#hero-video` }] }
   nodes.push(page); if (p.layout !== 'notfound') nodes.push(crumbsLd(p)); else delete page.breadcrumb
   if (p.layout === 'songs') { page['@type'] = 'CollectionPage'; page.mainEntity = { '@id': `${p.url}#songs` }; page.author = { '@id': `${URL0}/about#steve` }; page.datePublished = p.published; nodes.push(PERSON, WEBAPP, itemListLd(p)) }
   if (p.layout === 'article') {
@@ -431,6 +436,8 @@ ${relatedHtml(p, 'Party guides to read')}`)
 }
 const shot = (f, alt) => `<div class="phone shot"><img src="/img/app-${f}.webp" width="540" height="1169" alt="${esc(alt)}" loading="lazy" decoding="async"></div>`
 const guideFacade = g => `<div class="reel-card rv"><button class="facade" type="button" data-video="${SITE.guideBase}${g.file}.mp4" data-captions="/captions/${g.file}.vtt" data-poster="/img/${g.poster}.webp" aria-label="Play ${esc(g.title)} (${g.length})"><img src="/img/${g.poster}.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1a1205"><path d="M6 4l14 8-14 8z"/></svg></span><span class="len">${g.length}</span></button><h3>${g.emoji} ${esc(g.title)}</h3><p>${esc(g.description)}</p></div>`
+// The 29-second promo on the home page: nothing but the cover picture loads until someone taps it (site.js)
+const promoFacade = () => `<div class="promo rv d1"><button class="facade" type="button" data-video="${SITE.promo.mp4_1080}" data-small="${SITE.promo.mp4_720}" data-captions="/captions/${SITE.promo.vtt}" data-poster="/img/promo.webp" aria-label="Play ${esc(SITE.promo.name)}"><img src="/img/promo.webp" srcset="/img/promo-720.webp 720w, /img/promo.webp 1280w" sizes="(min-width:1100px) 1040px, 92vw" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1a1205"><path d="M6 4l14 8-14 8z"/></svg></span><span class="len">${SITE.promo.length}</span></button></div>`
 // The four tiles, handed over by the app repo's scripts/publish-play.mjs so both sites always match
 const TILES = read('templates/tiles.html').replace(/<!--.*?-->\n/, '').trim()
 function renderHome(p) {
@@ -438,7 +445,7 @@ function renderHome(p) {
   h = h.replace('{{wheel}}', wheelHtml(SITE.genres, '', 'Spin it: the wheel picks a genre and a song. Tap to sing it.'))
     .replace('{{faq}}', faqHtml(p)).replace('{{signup}}', signup())
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
-    .replace('{{genres}}', genreTiles())
+    .replace('{{genres}}', genreTiles()).replace('{{promo}}', promoFacade())
     .replace('{{picks}}', pickPages.map(p => `<a href="${p.path}">${esc(p.crumb)}</a>`).join(''))
     .replace('{{tiles}}', TILES).replaceAll('{{appStore}}', SITE.appStoreUrl)
     .replace('{{guides}}', ['web-sing', 'web-games', 'web-invite'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
@@ -454,6 +461,7 @@ for (const g of GUIDES) {
   g.transcript = vtt.split('\n\n').slice(1).map(b => b.split('\n').filter(l => l && !/^\d+$/.test(l) && !/-->/.test(l)).join(' ')).join(' ').replace(/\s+/g, ' ').trim()
   writeFileSync(join(OUT, 'captions', g.file + '.vtt'), vtt)
 }
+writeFileSync(join(OUT, 'captions', SITE.promo.vtt), read(`content/guides-vtt/${SITE.promo.vtt}`).replace(/\r/g, ''))
 
 // ---------------------------------------------------------------- render
 const R = { home: renderHome, article: renderArticle, trust: renderTrust, guides: renderGuides, songs: renderSongs, notfound: renderNotFound }
@@ -481,7 +489,7 @@ const mirrors = []
 for (const p of pages.filter(p => p.index)) {
   let body
   if (p.layout === 'home') {
-    const m = read('templates/home.html').replaceAll('{{appStore}}', SITE.appStoreUrl).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
+    const m = read('templates/home.html').replaceAll('{{appStore}}', SITE.appStoreUrl).replace('{{promo}}', `<p>${esc(SITE.promo.description)}</p><p>Video: ${URL0}${SITE.promo.mp4_1080}</p>`).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
     body = htmlToMd(m.replace(/<span class="narrow">[\s\S]*?<\/span>/g, ''))
   } else if (p.layout === 'guides') {
     body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
@@ -502,7 +510,16 @@ emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${indexable.map(p => `  <url>
     <loc>${p.url}</loc>
-    <lastmod>${p.updated}</lastmod>${p.layout === 'guides' ? GUIDES.map(g => `
+    <lastmod>${p.updated}</lastmod>${p.layout === 'home' ? `
+    <video:video>
+      <video:thumbnail_loc>${URL0}/img/promo.jpg</video:thumbnail_loc>
+      <video:title>${esc(SITE.promo.name)}</video:title>
+      <video:description>${esc(SITE.promo.description)}</video:description>
+      <video:content_loc>${URL0}${SITE.promo.mp4_1080}</video:content_loc>
+      <video:duration>${SITE.promo.seconds}</video:duration>
+      <video:publication_date>${SITE.promo.uploadDate}</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>` : ''}${p.layout === 'guides' ? GUIDES.map(g => `
     <video:video>
       <video:thumbnail_loc>${URL0}/img/${g.poster}.jpg</video:thumbnail_loc>
       <video:title>${esc(g.title)}: ${NAME} guide</video:title>
@@ -634,6 +651,8 @@ emit('_headers', `# ${NAME} headers. Generated by build.mjs.
 /js/*
   Cache-Control: public, max-age=31536000, immutable
 /fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/video/*
   Cache-Control: public, max-age=31536000, immutable
 /img/*
   Cache-Control: public, max-age=604800
