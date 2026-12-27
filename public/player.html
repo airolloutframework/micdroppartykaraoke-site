@@ -21,7 +21,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
   'use strict';
   var NS = 'mpk.player';
   var VERSION = 1;
-  var PAGE_VERSION = '1.0.0';
+  var PAGE_VERSION = '1.1.0';
   var ALLOWED_ORIGINS = [
     'capacitor://localhost',
     'https://localhost',
@@ -40,6 +40,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
   var player = null;
   var playerReady = false;
   var pendingLoad = null;   // newest load received before the API was ready
+  var primeWanted = false;  // build the player, empty, as soon as the API is ready
   var queued = [];          // commands received before the player was ready
   var currentLoadId = null;
   var currentVideoId = null;
@@ -119,35 +120,47 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
     for (var i = 0; i < jobs.length; i++) { try { jobs[i](); } catch (e) { /* ignore */ } }
   }
 
+  function createPlayer(videoId, autoplay, start) {
+    var vars = {
+      autoplay: autoplay ? 1 : 0,
+      controls: 1,
+      playsinline: 1,
+      rel: 0,
+      fs: 1,
+      enablejsapi: 1,
+      origin: location.origin
+    };
+    if (start > 0) { vars.start = Math.floor(start); }
+    var options = {
+      width: '100%',
+      height: '100%',
+      playerVars: vars,
+      events: {
+        onReady: onPlayerReady,
+        onStateChange: onStateChange,
+        onError: onError,
+        onAutoplayBlocked: onAutoplayBlocked
+      }
+    };
+    if (videoId) { options.videoId = videoId; }
+    player = new YT.Player('player', options);
+  }
+
+  // "prime": build the player with no video in it, so the first song can start inside the host's tap.
+  // iPhones only let a video start with sound inside a tap, and building the player outlasts one.
+  function prime() {
+    if (!apiReady) { primeWanted = true; return; }
+    if (!player && !pendingLoad) { createPlayer('', false, 0); }
+  }
+
   function doLoad(cmd) {
     currentLoadId = cmd.loadId;
     currentVideoId = cmd.videoId;
     stopProgress();
     var start = typeof cmd.startSeconds === 'number' ? cmd.startSeconds : 0;
     if (!player) {
-      // The YouTube player is created on the first load, with that videoId.
-      var vars = {
-        autoplay: cmd.autoplay ? 1 : 0,
-        controls: 1,
-        playsinline: 1,
-        rel: 0,
-        fs: 1,
-        enablejsapi: 1,
-        origin: location.origin
-      };
-      if (start > 0) { vars.start = Math.floor(start); }
-      player = new YT.Player('player', {
-        width: '100%',
-        height: '100%',
-        videoId: cmd.videoId,
-        playerVars: vars,
-        events: {
-          onReady: onPlayerReady,
-          onStateChange: onStateChange,
-          onError: onError,
-          onAutoplayBlocked: onAutoplayBlocked
-        }
-      });
+      // Not primed (the apps never ask for it): created on the first load, with that videoId.
+      createPlayer(cmd.videoId, cmd.autoplay, start);
       return;
     }
     var args = { videoId: cmd.videoId, startSeconds: start };
@@ -176,6 +189,9 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
         // A load before the player finished creating replaces anything queued for it.
         if (player && !playerReady) { queued = []; whenPlayerReady(function () { doLoad(cmd); }); return; }
         doLoad(cmd);
+        break;
+      case 'prime':
+        prime();
         break;
       case 'play':
         whenPlayerReady(function () { player.playVideo(); });
@@ -224,6 +240,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
     apiReady = true;
     maybeReady();
     if (pendingLoad) { var cmd = pendingLoad; pendingLoad = null; doLoad(cmd); }
+    else if (primeWanted) { prime(); }
   };
 
   var tag = document.createElement('script');
