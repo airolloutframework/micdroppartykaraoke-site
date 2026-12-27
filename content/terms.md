@@ -36,7 +36,7 @@ Pro Host is an optional, one-time purchase. It isn’t a subscription. Features 
 
 **Bought in the phone app:** it’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other.
 
-**Bought in a browser:** it’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email.
+**Bought in a browser:** it’s on sale in the United States only for now. It’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email, wherever you are.
 
 **Refunds for browser purchases:** changed your mind? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Refund) within 14 days of buying and we’ll refund you in full, no reason needed. After a refund, Pro Host switches off. This doesn’t limit any rights your local consumer law gives you.
 

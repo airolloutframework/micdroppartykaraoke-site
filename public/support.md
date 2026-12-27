@@ -54,7 +54,7 @@ Chaos mode is a Party Room mode the host can turn on or off at any time: tap Gam
 
 ### 8. Do I need to install anything to use it in my browser?
 
-No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, and you only sign in if you buy it.
+No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you only sign in if you buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
 
 ### 9. How do I get a refund or delete my account?
 

@@ -9,7 +9,7 @@
 - Website: https://micdroppartykaraoke.com
 - Support: support@micdroppartykaraoke.com
 - Platforms: any modern browser at https://micdroppartykaraoke.com/play/ (available now, free, no account needed), and the iPhone and iPad app on the App Store (available now, free): https://apps.apple.com/app/id6843828438. The Android app is coming soon; its store listing is not live yet.
-- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription. It is sold inside the iPhone and iPad app and in the browser version. For now each purchase works where it was bought: a browser purchase does not unlock the phone app.
+- Price: free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription. It is sold inside the iPhone and iPad app, and in the browser version in the United States only for now. For now each purchase works where it was bought: a browser purchase does not unlock the phone app.
 
 ## What the app does
 
@@ -1711,7 +1711,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 1. Click Invite friends, and your party opens.
 2. Friends scan the code, tap your invite link, or go to micdroppartykaraoke.com/join and type the 4 letters.
 3. They request songs, cheer the singer and rate each song from one to five stars. Votes are anonymous.
-4. Up to four friends can join for free. Bigger parties are part of Pro Host, a one-time $4.99.
+4. Up to four friends can join for free. Bigger parties are part of Pro Host, a one-time $4.99 and on sale in the US for now.
 
 ### Transcript
 
@@ -1726,7 +1726,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 1. Open Games, click Roulette, then click Spin. Party Starters, 80s, Pop and Rock are free to spin.
 2. For a contest, start a MicDrop Showdown. Add your players and play three rounds. The finale counts double.
 3. After each song the crowd decides: Good Effort, Nailed It or Mic Drop. Then the podium rises for your Champion.
-4. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, a one-time $4.99.
+4. You get two free Showdowns a day. Five and seven round championships are part of Pro Host, a one-time $4.99 and on sale in the US for now.
 
 ### Transcript
 
@@ -1946,10 +1946,10 @@ One purchase. Yours to keep.
 
 - Buy Pro once, use it on all your devices Coming
 
-Get it in your browser
+Get it in your browser (US)
 Get it on iPhone or iPad
 
-Screens on this page show Pro Host. It’s a one-time purchase, in the browser or in the iPhone and iPad app. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
+Screens on this page show Pro Host. It’s a one-time purchase in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
 
 FAQ
 ## Questions before the first song
@@ -1961,7 +1961,7 @@ MicDrop Party Karaoke is a karaoke party app you can use free in your browser or
 No. Guests never need the app. They scan the host’s QR code, go to micdroppartykaraoke.com/join and type the 4-letter room code, or tap the host’s Invite link. It all runs in their phone’s browser.
 
 ### Is MicDrop Party Karaoke free?
-Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the browser or in the iPhone and iPad app, and for now it works where you bought it. There is no subscription.
+Yes. The free version includes the full songbook, the Up Next queue, Roulette, daily Showdowns and Party Rooms for up to 4 guests. Pro Host is an optional one-time $4.99 purchase that unlocks every game, more guests and the full sound rows. You can buy it in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. There is no subscription.
 
 ### Do I need a karaoke machine or special microphones?
 No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.
@@ -2995,7 +2995,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 **In the phone app:** the optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
 
-**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID and email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it.
+**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID and email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it. Pro Host is on sale in browsers in the United States only for now, so when you look at it, our website works out your country from your IP address to see if it’s on sale there. We don’t store the answer.
 
 ## 6. Device Permissions
 
@@ -3321,7 +3321,7 @@ Chaos mode is a Party Room mode the host can turn on or off at any time: tap Gam
 
 ### 8. Do I need to install anything to use it in my browser?
 
-No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, and you only sign in if you buy it.
+No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you only sign in if you buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
 
 ### 9. How do I get a refund or delete my account?
 
@@ -3364,7 +3364,7 @@ Pro Host is an optional, one-time purchase. It isn’t a subscription. Features 
 
 **Bought in the phone app:** it’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other.
 
-**Bought in a browser:** it’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email.
+**Bought in a browser:** it’s on sale in the United States only for now. It’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email, wherever you are.
 
 **Refunds for browser purchases:** changed your mind? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Refund) within 14 days of buying and we’ll refund you in full, no reason needed. After a refund, Pro Host switches off. This doesn’t limit any rights your local consumer law gives you.
 
