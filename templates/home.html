@@ -14,7 +14,11 @@
   <div class="hero-copy">
     <span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Live now in your browser</span>
     <h1 id="h1">The <span class="kw">karaoke party app</span> that turns any room into a <span class="neon">stage</span>.</h1>
-    <p class="lede"><strong>500+ karaoke tracks, free in your browser.</strong> No download, no sign-up.</p>
+    <div class="lede-row">
+      <p class="lede"><strong>500+ karaoke tracks, free in your browser.</strong> No download, no sign-up.</p>
+      <!-- One button for everyone: site.js sends iPhone and iPad to the App Store, all others go to the web checkout. -->
+      <a class="btn btn-ghost get-pro" href="/play/?open=pro" rel="nofollow" data-ios="{{appStore}}" data-play="pro-hero">👑 Get Pro · $4.99</a>
+    </div>
   </div>
   <div class="hero-tiles" id="games">
     {{tiles}}
@@ -177,11 +181,10 @@
         <li>The AI Judges for every song, in the browser version</li>
         <li>Buy Pro once, use it on all your devices <span class="coming">Coming</span></li>
       </ul>
-      <a class="btn btn-ghost" href="/play/?open=pro" data-play="pro">Get it in your browser (US)</a>
-      <a class="btn btn-ghost" href="{{appStore}}">Get it on iPhone or iPad</a>
+      <a class="btn btn-gold get-pro" href="/play/?open=pro" rel="nofollow" data-ios="{{appStore}}" data-play="pro">👑 Get Pro · $4.99</a>
     </div>
   </div>
-  <p class="fineprint" style="text-align:center">Screens on this page show Pro Host. It’s a one-time purchase in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.</p>
+  <p class="fineprint" style="text-align:center">Screens on this page show Pro Host. On an iPhone or iPad, Get Pro opens the App Store: get the free app, then unlock Pro inside it. Everywhere else you buy it right in your browser, in the US only for now. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.</p>
 </div></section>
 
 <section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:0"><div class="wrap">

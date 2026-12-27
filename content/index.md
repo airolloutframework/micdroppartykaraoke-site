@@ -4,7 +4,7 @@ layout: home
 title: MicDrop Party Karaoke: The Karaoke Party App for Any Room
 description: The karaoke party app you can play free in your browser: 500+ tracks in 10 genres, Karaoke Roulette, Showdowns and Party Rooms guests join with no app.
 crumb: Home
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 The home page copy lives in templates/home.html. This file holds its title, description and FAQ.
 
@@ -23,7 +23,7 @@ Yes. The free version includes the full songbook, the Up Next queue, Roulette, d
 Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
-No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.
+No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and leaves your mics alone, so there’s no delay. Only the optional AI Judges game listens, through your computer’s or phone’s own microphone.
 
 ### Will there be ads?
 Karaoke videos play through YouTube’s official player, so YouTube may show ads to people who don’t have YouTube Premium. MicDrop Party Karaoke never hides, covers or skips YouTube’s ads or controls.

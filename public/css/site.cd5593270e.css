@@ -545,6 +545,10 @@ p{margin:0 0 1em}
 .hero-copy{max-width:1080px;text-align:center}
 .hero-copy h1{font-weight:900;line-height:1.05;font-size:clamp(27px,min(4.2vw,6.6svh),60px);margin:clamp(8px,1.6svh,16px) 0;text-wrap:balance}
 .hero-copy .lede{max-width:none;margin:0;font-size:clamp(16px,2.4svh,20px)}
+/* Free play leads; Get Pro sits beside it, small and quiet, and in view before anyone scrolls */
+.lede-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 20px}
+.lede-row .get-pro{min-height:44px;padding:0 18px;font-size:16px;color:var(--gold-hi);border:1.5px solid var(--gold-hi);background:rgba(15,23,42,.72)}
+.lede-row .get-pro:hover{color:#1a1205;background:var(--gold-hi)}
 /* The four tiles, right under the headline (their own look is in tiles.css) */
 @font-face{font-family:"Tile Bebas";src:url(/fonts/bebas.woff2) format("woff2");font-display:swap}
 .sheet-grip{width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin:4px auto 14px}
@@ -1057,6 +1061,7 @@ html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;c
   .home .narrow{display:inline}
   .home .sec{padding:48px 0}
   .home .sec-head{margin-bottom:22px}
+  .home .eyebrow{display:none}
   .home .steps{gap:10px}
   .home .step{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px}
   .home .step::before{font-size:56px;top:-6px;right:10px;opacity:.28}

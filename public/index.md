@@ -1,7 +1,7 @@
 ---
 title: MicDrop Party Karaoke: The Karaoke Party App for Any Room
 url: https://micdroppartykaraoke.com/
-updated: 2026-12-23
+updated: 2026-12-27
 publisher: Blair Apps
 ---
 
@@ -10,6 +10,8 @@ Live now in your browser
 # The karaoke party app that turns any room into a stage.
 
 500+ karaoke tracks, free in your browser. No download, no sign-up.
+
+👑 Get Pro · $4.99
 
 Coming soon on Google Play
 
@@ -201,10 +203,9 @@ One purchase. Yours to keep.
 
 - Buy Pro once, use it on all your devices Coming
 
-Get it in your browser (US)
-Get it on iPhone or iPad
+👑 Get Pro · $4.99
 
-Screens on this page show Pro Host. It’s a one-time purchase in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
+Screens on this page show Pro Host. On an iPhone or iPad, Get Pro opens the App Store: get the free app, then unlock Pro inside it. Everywhere else you buy it right in your browser, in the US only for now. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
 
 FAQ
 ## Questions before the first song
@@ -222,7 +223,7 @@ Yes. The free version includes the full songbook, the Up Next queue, Roulette, d
 Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
-No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.
+No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and leaves your mics alone, so there’s no delay. Only the optional AI Judges game listens, through your computer’s or phone’s own microphone.
 
 ### Will there be ads?
 Karaoke videos play through YouTube’s official player, so YouTube may show ads to people who don’t have YouTube Premium. MicDrop Party Karaoke never hides, covers or skips YouTube’s ads or controls.

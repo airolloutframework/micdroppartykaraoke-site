@@ -45,7 +45,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 1. Watching on a phone or tablet? Bluetooth to a speaker is fine: it keeps the picture and the sound together.
 2. On a TV, let the TV play the music, through its own speakers or a wired connection to your sound system. Avoid a separate Bluetooth speaker: the lyrics can run ahead of the music.
-3. Plug wireless mics into their own receiver and speaker or mixer. MicDrop Party Karaoke only plays the backing track and never touches your mic, so there is no delay.
+3. Plug wireless mics into their own receiver and speaker or mixer. MicDrop Party Karaoke only plays the backing track and leaves your mics alone, so there is no delay.
 
 ### Transcript
 

@@ -55,6 +55,10 @@
   const spot = $('#spot')
   if (spot && !reduce && matchMedia('(pointer:fine)').matches) addEventListener('pointermove', e => { spot.style.transform = `translate3d(${e.clientX}px,${e.clientY}px,0)` }, { passive: true })
 
+  /* ---------- Get Pro: iPhone and iPad go to the App Store, everyone else to the web checkout (iPads say they are Macs) ---------- */
+  const ua = navigator.userAgent
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) for (const a of $$('[data-ios]')) a.href = a.dataset.ios
+
   /* ---------- phone menu: a tap outside or Escape closes it ---------- */
   const menu = $('.menu')
   if (menu) {

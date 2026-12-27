@@ -55,7 +55,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 **In the phone app:** the optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
 
-**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID and email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it. Pro Host is on sale in browsers in the United States only for now, so when you look at it, our website works out your country from your IP address to see if it’s on sale there. We don’t store the answer.
+**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID, or a random purchase number if you aren’t signed in, and your email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it. Pro Host is on sale in browsers in the United States only for now, so when you look at it, our website works out your country from your IP address to see if it’s on sale there. We don’t store the answer.
 
 ## 6. Device Permissions
 
@@ -91,13 +91,15 @@ Your choice is saved in your browser (local storage) so we don't ask again; clea
 
 ## 10. Your Optional Account
 
-You only need an account to buy Pro Host in a browser, or to bring it with you to another one. There is no password: you type your email address and we send a 6-digit code.
+You never need an account to sing or to buy Pro Host. You make one only if you want Pro Host back in another browser. There is no password: you type your email address and we send a 6-digit code.
+
+**If you buy Pro Host in a browser without signing in:** we ask for your email address before you pay. Our website then stores a random purchase number and a scrambled version of that address (a one-way hash, not the address itself), kept by our website host, **Netlify**, so you can find your purchase again later. This happens when you continue to the payment step, even if you don’t finish paying. The number is also saved in your browser.
 
 **What we keep:** your email address, a random account ID, when the account was made and last used, and technical details of each sign-in, such as the IP address and browser type. We use them only to sign you in, keep Pro Host linked to you, prevent abuse and answer you if you write to us. Signing in does not add you to our email list.
 
 **Who handles it:** accounts are stored by **Supabase** in its Canada (Central) region ([Supabase Privacy Policy](https://supabase.com/privacy)). The code is emailed by **Resend** ([Resend Privacy Policy](https://resend.com/legal/privacy-policy)). Your songs, Songbooks, scores and parties are never added to your account.
 
-**Sign out or delete it:** tap the gear (top right). **Sign out** and **Delete account** are under **Account**. Deleting removes your email address, account ID and sign-in records for good. See [Delete your account](/delete-account), which also explains what to do if you can't sign in.
+**Sign out or delete it:** tap the gear (top right). **Sign out** and **Delete account** are under **Account**. Deleting removes your email address, account ID, sign-in records and the scrambled address for good. See [Delete your account](/delete-account), which also explains what to do if you can't sign in.
 
 ## 11. Contact Us
 

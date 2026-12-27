@@ -22,11 +22,11 @@ It is deleted right away and can’t be undone.
 
 ## Can’t sign in? Email us
 
-Write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Delete%20my%20account) from the email address you signed in with, and ask us to delete your account. We’ll do it within 30 days and tell you when it’s done.
+Write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Delete%20my%20account) from the email address you signed in or paid with, and ask us to delete your account. We’ll do it within 30 days and tell you when it’s done.
 
 ## What is deleted
 
-Your email address, your account ID and your sign-in records.
+Your email address, your account ID, your sign-in records, and the link between your email and any Pro Host you bought in a browser.
 
 ## What stays
 
@@ -35,5 +35,5 @@ Your email address, your account ID and your sign-in records.
 
 ## What happens to Pro Host
 
-- **Bought in a browser:** it belongs to the account, so it is lost with it. Deleting an account is not a refund. To ask for a refund, see the [terms](/terms#5-pro-host) and write to us **before** you delete.
+- **Bought in a browser:** it belongs to your email, so it is lost with the account. Deleting an account is not a refund. To ask for a refund, see the [terms](/terms#5-pro-host) and write to us **before** you delete.
 - **Bought in the iPhone or iPad app:** it stays with your Apple account. Tap **Restore Purchases** in the app to get it back.

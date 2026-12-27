@@ -26,7 +26,7 @@ On a phone, tap instead of click. The questions below cover the phone app too.
 
 ### 1. How do I restore my Pro Host purchase on a new device?
 
-In the phone app: tap the gear (top right), then Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase. In a browser: tap the gear , then Sign in with the email address you bought it with. Pro Host bought in a browser works in browsers only; Pro Host bought in the phone app works in the phone app.
+In the phone app: tap the gear (top right), then Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase. In a browser: tap the gear , then Sign in . Use the email address you paid with, and type the 6-digit code we send you. If no code comes, check your junk folder. Typed the wrong email when you paid? Write to us and we’ll sort it out. Pro Host bought in a browser works in browsers only; Pro Host bought in the phone app works in the phone app.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
 
@@ -54,7 +54,7 @@ Chaos mode is a Party Room mode the host can turn on or off at any time: tap Gam
 
 ### 8. Do I need to install anything to use it in my browser?
 
-No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you only sign in if you buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
+No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you don’t need an account to buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
 
 ### 9. How do I get a refund or delete my account?
 

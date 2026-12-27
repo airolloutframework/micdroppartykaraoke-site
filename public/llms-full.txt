@@ -1139,11 +1139,11 @@ It is deleted right away and can’t be undone.
 
 ## Can’t sign in? Email us
 
-Write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Delete%20my%20account) from the email address you signed in with, and ask us to delete your account. We’ll do it within 30 days and tell you when it’s done.
+Write to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Delete%20my%20account) from the email address you signed in or paid with, and ask us to delete your account. We’ll do it within 30 days and tell you when it’s done.
 
 ## What is deleted
 
-Your email address, your account ID and your sign-in records.
+Your email address, your account ID, your sign-in records, and the link between your email and any Pro Host you bought in a browser.
 
 ## What stays
 
@@ -1152,7 +1152,7 @@ Your email address, your account ID and your sign-in records.
 
 ## What happens to Pro Host
 
-- **Bought in a browser:** it belongs to the account, so it is lost with it. Deleting an account is not a refund. To ask for a refund, see the [terms](/terms#5-pro-host) and write to us **before** you delete.
+- **Bought in a browser:** it belongs to your email, so it is lost with the account. Deleting an account is not a refund. To ask for a refund, see the [terms](/terms#5-pro-host) and write to us **before** you delete.
 - **Bought in the iPhone or iPad app:** it stays with your Apple account. Tap **Restore Purchases** in the app to get it back.
 
 
@@ -1611,7 +1611,7 @@ Video: https://airolloutframework.blob.core.windows.net/guides/MicDrop-Party-Kar
 
 1. Watching on a phone or tablet? Bluetooth to a speaker is fine: it keeps the picture and the sound together.
 2. On a TV, let the TV play the music, through its own speakers or a wired connection to your sound system. Avoid a separate Bluetooth speaker: the lyrics can run ahead of the music.
-3. Plug wireless mics into their own receiver and speaker or mixer. MicDrop Party Karaoke only plays the backing track and never touches your mic, so there is no delay.
+3. Plug wireless mics into their own receiver and speaker or mixer. MicDrop Party Karaoke only plays the backing track and leaves your mics alone, so there is no delay.
 
 ### Transcript
 
@@ -1775,6 +1775,8 @@ Live now in your browser
 # The karaoke party app that turns any room into a stage.
 
 500+ karaoke tracks, free in your browser. No download, no sign-up.
+
+👑 Get Pro · $4.99
 
 Coming soon on Google Play
 
@@ -1966,10 +1968,9 @@ One purchase. Yours to keep.
 
 - Buy Pro once, use it on all your devices Coming
 
-Get it in your browser (US)
-Get it on iPhone or iPad
+👑 Get Pro · $4.99
 
-Screens on this page show Pro Host. It’s a one-time purchase in the iPhone and iPad app or, in the US only for now, in the browser. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
+Screens on this page show Pro Host. On an iPhone or iPad, Get Pro opens the App Store: get the free app, then unlock Pro inside it. Everywhere else you buy it right in your browser, in the US only for now. For now it works where you bought it. Karaoke videos play through YouTube’s official player, so ads may play for people without YouTube Premium.
 
 FAQ
 ## Questions before the first song
@@ -1987,7 +1988,7 @@ Yes. The free version includes the full songbook, the Up Next queue, Roulette, d
 Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
-No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and never touches your mic, so there’s no delay.
+No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and leaves your mics alone, so there’s no delay. Only the optional AI Judges game listens, through your computer’s or phone’s own microphone.
 
 ### Will there be ads?
 Karaoke videos play through YouTube’s official player, so YouTube may show ads to people who don’t have YouTube Premium. MicDrop Party Karaoke never hides, covers or skips YouTube’s ads or controls.
@@ -3024,7 +3025,7 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 **In the phone app:** the optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address, and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
 
-**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID and email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it. Pro Host is on sale in browsers in the United States only for now, so when you look at it, our website works out your country from your IP address to see if it’s on sale there. We don’t store the answer.
+**In a browser:** Pro Host is sold on our own checkout. **Stripe** takes the payment and **RevenueCat** runs the checkout and remembers that you own Pro Host. You type your card details into Stripe's form, so your full card number never reaches us. Stripe also uses your country or postal code to work out sales tax, and collects device details to stop fraud, as described in the [Stripe Privacy Policy](https://stripe.com/privacy). RevenueCat receives your account ID, or a random purchase number if you aren’t signed in, and your email address. We can see your email address, what you bought, when, the amount and tax, and basic payment details such as the card type and last four digits. We keep these records as long as tax and accounting law asks for them. The checkout loads only when you open it. Pro Host is on sale in browsers in the United States only for now, so when you look at it, our website works out your country from your IP address to see if it’s on sale there. We don’t store the answer.
 
 ## 6. Device Permissions
 
@@ -3060,13 +3061,15 @@ Your choice is saved in your browser (local storage) so we don't ask again; clea
 
 ## 10. Your Optional Account
 
-You only need an account to buy Pro Host in a browser, or to bring it with you to another one. There is no password: you type your email address and we send a 6-digit code.
+You never need an account to sing or to buy Pro Host. You make one only if you want Pro Host back in another browser. There is no password: you type your email address and we send a 6-digit code.
+
+**If you buy Pro Host in a browser without signing in:** we ask for your email address before you pay. Our website then stores a random purchase number and a scrambled version of that address (a one-way hash, not the address itself), kept by our website host, **Netlify**, so you can find your purchase again later. This happens when you continue to the payment step, even if you don’t finish paying. The number is also saved in your browser.
 
 **What we keep:** your email address, a random account ID, when the account was made and last used, and technical details of each sign-in, such as the IP address and browser type. We use them only to sign you in, keep Pro Host linked to you, prevent abuse and answer you if you write to us. Signing in does not add you to our email list.
 
 **Who handles it:** accounts are stored by **Supabase** in its Canada (Central) region ([Supabase Privacy Policy](https://supabase.com/privacy)). The code is emailed by **Resend** ([Resend Privacy Policy](https://resend.com/legal/privacy-policy)). Your songs, Songbooks, scores and parties are never added to your account.
 
-**Sign out or delete it:** tap the gear (top right). **Sign out** and **Delete account** are under **Account**. Deleting removes your email address, account ID and sign-in records for good. See [Delete your account](/delete-account), which also explains what to do if you can't sign in.
+**Sign out or delete it:** tap the gear (top right). **Sign out** and **Delete account** are under **Account**. Deleting removes your email address, account ID, sign-in records and the scrambled address for good. See [Delete your account](/delete-account), which also explains what to do if you can't sign in.
 
 ## 11. Contact Us
 
@@ -3323,7 +3326,7 @@ On a phone, tap instead of click. The questions below cover the phone app too.
 
 ### 1. How do I restore my Pro Host purchase on a new device?
 
-In the phone app: tap the gear (top right), then Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase. In a browser: tap the gear , then Sign in with the email address you bought it with. Pro Host bought in a browser works in browsers only; Pro Host bought in the phone app works in the phone app.
+In the phone app: tap the gear (top right), then Restore Purchases . Make sure your device is signed into the same Apple or Google Play account you used for the original purchase. In a browser: tap the gear , then Sign in . Use the email address you paid with, and type the 6-digit code we send you. If no code comes, check your junk folder. Typed the wrong email when you paid? Write to us and we’ll sort it out. Pro Host bought in a browser works in browsers only; Pro Host bought in the phone app works in the phone app.
 
 ### 2. A video says "Unavailable" or won't play. What should I do?
 
@@ -3351,7 +3354,7 @@ Chaos mode is a Party Room mode the host can turn on or off at any time: tap Gam
 
 ### 8. Do I need to install anything to use it in my browser?
 
-No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you only sign in if you buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
+No. Open micdroppartykaraoke.com/play and start singing: no download and no account. The browser version is free and has the songbook, the queue, Roulette, 2 three-round Showdowns a day and Party Rooms for up to 4 guests. Pro Host is a one-time $4.99 purchase there too, on sale in the US only for now, and you don’t need an account to buy it. Outside the US you’ll see “Not on sale here yet”, and everything free still works.
 
 ### 9. How do I get a refund or delete my account?
 
@@ -3398,7 +3401,7 @@ Pro Host is an optional, one-time purchase. It isn’t a subscription. Features 
 
 **Bought in the phone app:** it’s sold and processed by the Apple App Store or Google Play, and their terms, including refunds, apply. To restore it on another device that uses the same Apple or Google account, tap the gear (top right), then **Restore Purchases**. A purchase from one store doesn’t carry over to the other.
 
-**Bought in a browser:** it’s on sale in the United States only for now. It’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you sign in with. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, sign in there with the same email, wherever you are.
+**Bought in a browser:** it’s on sale in the United States only for now. It’s sold by Blair Apps for $4.99, plus sales tax where it applies, and paid through Stripe. You see the total before you pay. It’s linked to the email address you type before you pay, or the one you’re signed in with, so check it’s right. **It works in the browser version only.** It does not unlock the phone app. To use it in another browser, choose **Restore Pro** there, wherever you are, and enter the 6-digit code we send to that email.
 
 **Refunds for browser purchases:** changed your mind? Email [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com?subject=MicDrop%20Party%20Karaoke%20Refund) within 14 days of buying and we’ll refund you in full, no reason needed. After a refund, Pro Host switches off. This doesn’t limit any rights your local consumer law gives you.
 
