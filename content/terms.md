@@ -5,10 +5,10 @@ accent: violet
 title: Terms of Use | MicDrop Party Karaoke
 description: The MicDrop Party Karaoke terms of use, in plain language: using the app and website, YouTube content, Party Rooms, the Pro Host purchase, and limits.
 h1: Terms of Use
-subtitle: Effective Date: December 26, 2026 • Plain-language terms for the MicDrop Party Karaoke app and website.
+subtitle: Effective Date: December 27, 2026 • Plain-language terms for the MicDrop Party Karaoke app and website.
 crumb: Terms
 teaser: The rules, in plain language.
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 ## 1. Who we are
 

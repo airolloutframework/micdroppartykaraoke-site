@@ -5,10 +5,10 @@ accent: violet
 title: Privacy Policy | MicDrop Party Karaoke
 description: The MicDrop Party Karaoke privacy policy: what stays on your device, YouTube, search, Party Rooms, purchases, the optional account and how to delete it.
 h1: Privacy Policy
-subtitle: Effective Date: December 26, 2026 • App: MicDrop Party Karaoke (iOS, iPadOS, Android &amp; web)
+subtitle: Effective Date: December 27, 2026 • App: MicDrop Party Karaoke (iOS, iPadOS, Android &amp; web)
 crumb: Privacy
 teaser: What we collect (very little) and why.
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 ## 1. Overview & Data Minimization
 

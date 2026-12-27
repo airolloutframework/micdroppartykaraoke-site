@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/privacy
-updated: 2026-12-26
+updated: 2026-12-27
 publisher: Blair Apps
 ---
 

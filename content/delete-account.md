@@ -8,7 +8,7 @@ h1: Delete Your Account
 subtitle: Two taps in the app, or one email to us.
 crumb: Delete account
 teaser: Remove your sign-in for good.
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 Most people have no account: MicDrop Party Karaoke works without one. You have one only if you signed in with your email.
 

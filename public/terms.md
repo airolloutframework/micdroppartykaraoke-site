@@ -1,7 +1,7 @@
 ---
 title: Terms of Use | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/terms
-updated: 2026-12-26
+updated: 2026-12-27
 publisher: Blair Apps
 ---
 
