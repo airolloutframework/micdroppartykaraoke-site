@@ -1,7 +1,7 @@
 // Tests for the MicDrop Party Karaoke region function. Run: node --test tests/region.test.mjs
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import handler, { regionFor, config } from '../netlify/functions/region.mjs'
+import handler, { proSoldIn, regionFor, config } from '../netlify/functions/region.mjs'
 
 const get = (q = '', ctx = {}) => handler(new Request('https://micdroppartykaraoke.com/api/region' + q), ctx)
 const body = async r => (await r.json()).region
@@ -13,6 +13,17 @@ test('EU/EEA, UK, Switzerland and Canada ask first; others do not', () => {
 
 test('unknown or missing country is the safe default', () => {
   for (const c of [undefined, null, '', 'XXX', '1', 42]) assert.equal(regionFor(c), 'eea_uk_ca', String(c))
+})
+
+test('Pro Host is sold in the US only, and never where the country is unknown', async () => {
+  for (const c of ['US', 'us', ' US ']) assert.equal(proSoldIn(c), true, c)
+  for (const c of ['CA', 'GB', 'DE', 'AU', 'PR', 'GU', 'UM', 'USA', '', null, undefined, 1]) assert.equal(proSoldIn(c), false, String(c))
+  const sold = async ctx => (await (await get('', ctx)).json()).pro_sold_here
+  assert.equal(await sold({ geo: { country: { code: 'US' } } }), true)
+  assert.equal(await sold({ geo: { country: { code: 'GB' } } }), false)
+  assert.equal(await sold({}), false)
+  const faked = await get('?simulate=other&country=US', { geo: { country: { code: 'DE' } }, deploy: { context: 'production' } })
+  assert.equal((await faked.json()).pro_sold_here, false)
 })
 
 test('reads Netlify geo and never caches', async () => {
