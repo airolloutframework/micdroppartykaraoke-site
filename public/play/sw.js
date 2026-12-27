@@ -1,7 +1,7 @@
 // MicDrop Party Karaoke: service worker for /play/ only. It keeps the app's own files so it opens
 // fast and survives an update mid-party. Everything else (YouTube, rooms, search, the site) is untouched.
-const CACHE = 'mpk-play-fddf7d8fd8'
-const FILES = ["/play/","/play/assets/PlayApp-B4Qln89_.css","/play/assets/PlayApp-Cb2yDIT7.js","/play/assets/bebas-neue-latin-400-normal-9mHNbWWO.woff2","/play/assets/dist-1zhK-TRt.js","/play/assets/open-CwIdi9gF.js","/play/assets/open-y-7VsOGA.css","/play/assets/play-BBSqSHzp.js","/play/assets/play-hu4kigI1.css","/play/assets/supabaseLink-ZxHoKRxh.js","/play/assets/web-C-UPYEpL.js","/play/assets/web-CEUO-5n0.js","/play/assets/web-DGLakR4D.js","/play/assets/web-Jr4EL8qq.js","/play/assets/web-eewe5vmJ.js"]
+const CACHE = 'mpk-play-6bda88ee07'
+const FILES = ["/play/","/play/assets/PlayApp-B4Qln89_.css","/play/assets/PlayApp-CFn_5HCQ.js","/play/assets/bebas-neue-latin-400-normal-9mHNbWWO.woff2","/play/assets/dist-1zhK-TRt.js","/play/assets/open-c69evge9.js","/play/assets/open-y-7VsOGA.css","/play/assets/play-B6S6-bX2.js","/play/assets/play-hu4kigI1.css","/play/assets/supabaseLink-aQ7-4fCu.js","/play/assets/web-BVOMKnjN.js","/play/assets/web-CNFQon1M.js","/play/assets/web-CNuXHHt0.js","/play/assets/web-DDE-q__A.js","/play/assets/web-DtK7WHfV.js"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)))
