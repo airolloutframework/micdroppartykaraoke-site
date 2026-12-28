@@ -11,7 +11,16 @@
     "plan a karaoke birthday party",
     "how to run a karaoke contest",
     "sing karaoke online free in a browser"
-   ]
+   ],
+   "extensions": {
+    "com.micdroppartykaraoke.officialLinks": {
+     "website": "https://micdroppartykaraoke.com/",
+     "youtube": "https://www.youtube.com/@MicDropPartyKaraoke",
+     "app_store": "https://apps.apple.com/app/id6843828438",
+     "promo_video": "https://www.youtube.com/watch?v=8VDVxH8IlGs"
+    },
+    "com.micdroppartykaraoke.notAVenue": "MicDrop Party Karaoke is an app and website. It is not a karaoke venue and is not affiliated with other businesses or apps named Mic Drop."
+   }
   }
  ]
 }

@@ -1,12 +1,13 @@
 // MicDrop Party Karaoke site checks: `node check.mjs` after `node build.mjs`.
 // Internal links and anchors, canonicals, sitemap, robots.txt, JSON-LD structure, the 3 Kings keyword rule,
 // the naming rule, unique titles/descriptions, image sizes and alt text, and content word counts.
-import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 
 const ROOT = new URL('.', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')
 const OUT = join(ROOT, 'public')
 const SITE = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'))
+const OFFICIAL = Object.values(SITE.officialLinks).filter(l => l.url)
 const errors = [], warns = []
 const err = (f, m) => errors.push(`${f}: ${m}`), warn = (f, m) => warns.push(`${f}: ${m}`)
 const strip = h => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
@@ -57,6 +58,10 @@ for (const f of files) {
   if (h1s.length !== 1) err(f, `${h1s.length} H1 headings`)
   for (const t of ['og:title', 'og:description', 'og:image', 'og:url']) if (!h.includes(`property="${t}"`)) err(f, `missing ${t}`)
   if (!h.includes('name="twitter:card"')) err(f, 'missing twitter:card')
+  for (const t of ['property="og:image"', 'name="twitter:image"']) if (!h.includes(`${t} content="${SITE.url}${SITE.shareImage}"`)) err(f, `${t} is not ${SITE.shareImage}`)
+  const foot = h.split('<footer')[1] || ''
+  for (const l of OFFICIAL.filter(l => l.sameAs)) if (!foot.includes(`href="${l.url}"`)) err(f, `footer does not link to the ${l.label}`)
+  if (/\{\{|\b3[01]0\+? (karaoke )?(songs|tracks)|\b300\+/.test(h)) err(f, 'an unfilled {{marker}} or an old song count (the songbook has 500+)')
   const indexable = !robots.includes('noindex')
   if (indexable) {
     const want = SITE.url + (pathOf(f) === '/' ? '/' : pathOf(f))
@@ -124,6 +129,7 @@ for (const f of files) {
     const refs = JSON.stringify(g).matchAll(/\{"@id":"([^"]+)"\}/g)
     for (const r of refs) if (!idset.has(r[1])) err(f, `JSON-LD reference ${r[1]} is not defined on the page`)
     for (const n of g) {
+      if (['Organization', 'Brand', 'SoftwareApplication'].includes(n['@type'])) for (const l of OFFICIAL.filter(l => l.sameAs)) if (!n.sameAs?.includes(l.url)) err(f, `${n['@type']} sameAs is missing the ${l.label}`)
       switch (n['@type']) {
         case 'Organization': need(f, n, ['name', 'url', 'logo.url', 'email']); break
         case 'WebSite': need(f, n, ['name', 'url']); break
@@ -155,6 +161,17 @@ for (const f of files) for (const m of html[f].matchAll(/"\/play\/\?(song|queue|
   if (!ok) err(f, `play link opens nothing: ${m[0]}`)
 }
 JSON.parse(readFileSync(join(OUT, '.well-known/ai-catalog.json'), 'utf8')); JSON.parse(readFileSync(join(OUT, 'api/facts.json'), 'utf8'))
+
+// ---------- the official links and the "not a venue" line, everywhere assistants look
+for (const f of ['about.html', 'about.md', 'llms.txt', 'llms-full.txt', 'api/facts.json', '.well-known/mcp/server-card.json', '.well-known/ai-catalog.json']) {
+  const s = readFileSync(join(OUT, f), 'utf8')
+  if (!s.includes(SITE.notAVenue)) err(f, 'the "not a karaoke venue" line is missing')
+  for (const l of OFFICIAL) if (!s.includes(l.url)) err(f, `official link missing: ${l.label}`)
+}
+const card = JSON.parse(readFileSync(join(OUT, '.well-known/mcp/server-card.json'), 'utf8')), reg = JSON.parse(readFileSync(join(ROOT, 'server.json'), 'utf8'))
+if (reg.name !== card.name || reg.version !== card.version || reg.remotes[0].url !== card.remotes[0].url || reg.remotes[0].type !== 'streamable-http') err('server.json', 'does not match the MCP server card')
+if (!/^v=MCPv1; k=ed25519; p=[A-Za-z0-9+/]{43}=\n$/.test(readFileSync(join(OUT, '.well-known/mcp-registry-auth'), 'utf8'))) err('.well-known/mcp-registry-auth', 'is not a valid MCP Registry proof line')
+if (statSync(join(OUT, 'og-image.png')).size > 1e6) err('og-image.png', 'is over 1 MB')
 
 // ---------- discovery files present
 for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'site.webmanifest', '_redirects', '_headers', 'favicon.ico', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'og-image.png', `${SITE.indexnowKey}.txt`, 'player.html', 'join-app/join.html'])

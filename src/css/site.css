@@ -428,6 +428,14 @@ p{margin:0 0 1em}
 .doc .prose{max-width:none}
 .todo{display:inline-block;padding:2px 8px;border-radius:6px;background:var(--magenta);color:#fff;font-weight:800;font-size:13px}
 .draft-banner{margin:0 0 28px;padding:16px 20px;border-radius:14px;border:2px dashed var(--gold);background:rgba(217,155,38,.1);color:#fff;font-weight:600}
+/* About: the official links as cards */
+.prose .link-cards{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.prose .link-cards li{position:relative;margin:0;padding:18px 20px;border-radius:16px;color:var(--muted);font-size:15px;line-height:1.5;background:rgba(255,255,255,.04);border:1px solid rgba(255,210,122,.28);transition:transform .2s,border-color .2s,background .2s}
+.prose .link-cards li:hover{transform:translateY(-3px);border-color:var(--gold-hi);background:rgba(217,155,38,.14)}
+.prose .link-cards a{display:block;font:800 16px/1.35 var(--display);color:var(--gold-hi);text-decoration:none;margin-bottom:4px}
+.prose .link-cards span{display:block}
+.prose .link-cards small{display:block;margin-top:6px;font-size:13px;color:var(--dim);overflow-wrap:anywhere}
+.prose .link-cards a::after{content:"";position:absolute;inset:0;border-radius:16px}
 .press-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:1.2em 0}
 .press-grid a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);text-decoration:none;color:#fff;font-weight:700}
 .press-grid img{width:120px;height:120px;border-radius:24px}
@@ -450,6 +458,9 @@ p{margin:0 0 1em}
 .foot a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:859px){.foot ul{grid-template-columns:1fr 1fr;column-gap:16px}}
 .foot a:hover{color:#fff}
+.foot .foot-official{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.foot .foot-official a{gap:9px;padding:0 16px;border-radius:999px;font-weight:700;color:#fff;border:1.5px solid rgba(255,210,122,.45);background:rgba(217,155,38,.12);transition:background .2s,border-color .2s}
+.foot .foot-official a:hover{border-color:var(--gold-hi);background:rgba(217,155,38,.3)}
 .foot .legal{margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.6}
 
 /* ---------- reveal (only when JS is running) ---------- */
@@ -637,7 +648,7 @@ a.genre span{color:var(--muted);white-space:nowrap}
 /* ---------- home page speed: sections far below the screen are laid out only as you get near them.
    The heights are the real ones (phone, then desktop), so links like /#pricing land in the right place. ---------- */
 html:not(.full-layout) .home :is(.sec,.signup,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1000px)}
-.home #promo{--h:375px}.home #how{--h:1180px}.home #features{--h:3375px}.home #chaos{--h:560px}.home #stage{--h:705px}.home #pricing{--h:2095px}.home #faq{--h:850px}.home #signup{--h:775px}.home .foot{--h:1700px}
+.home #promo{--h:375px}.home #how{--h:1180px}.home #features{--h:3375px}.home #chaos{--h:560px}.home #stage{--h:705px}.home #pricing{--h:2095px}.home #faq{--h:850px}.home #signup{--h:775px}.home .foot{--h:1750px}
 @media(min-width:900px){.home #promo{--h:910px}.home #how{--h:1390px}.home #features{--h:3515px}.home #chaos{--h:980px}.home #stage{--h:780px}.home #pricing{--h:1390px}.home #faq{--h:875px}.home #signup{--h:785px}.home .foot{--h:990px}}
 /* The same on the song lists: the reading part and the footer wait, and on phones so do the rows off screen. */
 html:not(.full-layout) .songs :is(.article-grid,.foot){content-visibility:auto;contain-intrinsic-block-size:auto var(--h,1650px)}

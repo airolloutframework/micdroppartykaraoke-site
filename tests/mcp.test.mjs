@@ -86,3 +86,10 @@ test('launch list: needs consent, a valid address and a free slot; never echoes 
     assert.equal(sent, 1); assert.ok(!r.isError); assert.ok(!JSON.stringify(r).includes('a.singer')); assert.ok(!logs.join().includes('@'))
   } finally { globalThis.fetch = real; console.log = log; delete globalThis.Netlify }
 })
+test('facts and card carry the official links and the not-a-venue line', async () => {
+  const f = (await call('get_app_facts', {})).structuredContent
+  assert.equal(f.official_links.youtube, 'https://www.youtube.com/@MicDropPartyKaraoke'); assert.equal(f.official_links.app_store, 'https://apps.apple.com/app/id6843828438')
+  assert.match(f.not_a_venue, /not a karaoke venue and is not affiliated/)
+  const c = await (await h(new Request('https://micdroppartykaraoke.com/mcp/server-card'))).json()
+  assert.deepEqual(c._meta['com.micdroppartykaraoke/official-links'], f.official_links)
+})

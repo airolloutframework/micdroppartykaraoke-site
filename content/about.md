@@ -2,15 +2,61 @@
 slug: about
 layout: trust
 accent: gold
+answer: true
 title: About | MicDrop Party Karaoke
-description: Who makes MicDrop Party Karaoke: Steve, building under the developer name Blair Apps. Why it exists, what it believes about karaoke nights, and how to get in touch.
+description: MicDrop Party Karaoke is a karaoke party app and website by Blair Apps. What it does, who makes it, platforms, price, how guests join and official links.
 h1: About MicDrop Party Karaoke
-subtitle: A karaoke party app made by one person who loves a living-room sing-along.
 crumb: About
-teaser: Who builds MicDrop Party Karaoke, and why.
-updated: 2026-12-23
+teaser: What MicDrop Party Karaoke is, who makes it, and the official links.
+updated: 2026-12-28
+related: karaoke-party, karaoke-at-home, karaoke-on-tv, karaoke-party-games, best-karaoke-songs, guides
 schemaType: AboutPage
 ---
+**MicDrop Party Karaoke is a karaoke party app you can play free in your browser or on an iPhone or iPad.** It plays 500+ karaoke tracks on your computer, phone, tablet or TV, adds party games, and lets guests join from their phones with no app. It is made by Blair Apps.
+
+{{notAVenue}}
+
+## Quick facts
+
+| Fact | Answer |
+|---|---|
+| What it is | A karaoke party app and website |
+| Made by | Steve, under the developer name Blair Apps |
+| Platforms | [Web browser](/play/) and [iPhone and iPad]({{link.appStore}}), available now. Android is coming soon |
+| Price | Free, with an optional one-time $4.99 Pro Host unlock. Not a subscription |
+| Songbook | 500+ karaoke tracks in 10 genres |
+| How guests join | From their phone’s browser with a 4-letter code, no app needed |
+| Contact | [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com) |
+
+## What it does
+
+- **Sing a Song.** Pick from 500+ karaoke tracks, from the 60s to today’s pop, country, R&B, duets and Christmas. The Up Next queue gives everyone a turn. Start with the [best karaoke songs](/best-karaoke-songs).
+- **[Karaoke Roulette](/karaoke-roulette).** A wheel picks the next song from the genres you choose, with no repeats.
+- **MicDrop Showdown.** A multi-round [karaoke contest](/karaoke-contest) that ends on a Champion podium.
+- **AI Judges.** In the browser version, three cartoon judges give 1 to 5 stars after a song, just for fun.
+- **Party Rooms and Chaos mode.** Guests request songs, vote, cheer and heckle from their own phones.
+- **Stage mode.** The karaoke video fills the TV, with a walk-up banner for the next singer. See [karaoke on TV](/karaoke-on-tv).
+
+Karaoke videos play in YouTube’s official player, so ads may play for people without YouTube Premium.
+
+## How guests join
+
+1. **Open a Party Room.** The host gets a 4-letter code and a QR code.
+2. **Guests join from their phones.** They scan the QR code, go to [micdroppartykaraoke.com/join](/join) and type the code, or open the host’s Invite link.
+3. **Everyone plays.** Guests add songs, vote and react in their phone’s browser. They never need the app.
+
+A free room holds up to 4 guests. Pro Host allows more.
+
+## What it costs
+
+The free version has the full songbook and queue, Karaoke Roulette with Party Starters plus a few genre pools, 2 three-round Showdowns a day, Party Rooms for up to 4 guests, and one song for the AI Judges in the browser. Joining as a guest is always free.
+
+**Pro Host is $4.99, one time.** It unlocks every host feature. It is sold inside the iPhone and iPad app, and in the browser version in the United States only for now. For now each purchase works where it was bought. Compare [Free and Pro Host](/#pricing).
+
+## Official links
+
+{{officialLinks}}
+
 ## Who makes it
 
 MicDrop Party Karaoke is built by **Steve**, who publishes apps under the developer name **Blair Apps**.
@@ -29,17 +75,24 @@ That’s what MicDrop Party Karaoke is for.
 - **Pay once, if at all.** The free version runs a great party. Pro Host is a one-time $4.99 unlock, not a subscription.
 - **Collect as little as possible.** No account needed and no tracking in the app. See the [privacy policy](/privacy).
 
-## The details
-
-| | |
-|---|---|
-| App | MicDrop Party Karaoke |
-| Developer | Blair Apps |
-| Made by | Steve |
-| Platforms | Web browser and [iPhone and iPad](https://apps.apple.com/app/id6843828438) (available now), Android (coming soon) |
-| Price | Free, with a one-time $4.99 Pro Host unlock |
-| Contact | [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com) |
-
 ## Get in touch
 
 Questions, bug reports, song suggestions and press requests all go to [support@micdroppartykaraoke.com](mailto:support@micdroppartykaraoke.com). For logos and descriptions, see the [press kit](/press).
+
+## FAQ
+
+### Is MicDrop Party Karaoke a karaoke bar or lounge?
+
+No. {{notAVenue}} You use it wherever your party is.
+
+### Is MicDrop Party Karaoke free?
+
+Yes. You can sing free in your browser with no download and no sign-up, or get the free iPhone and iPad app. Pro Host is an optional one-time $4.99 unlock, not a subscription.
+
+### Do guests need to download the app?
+
+No. Guests join a Party Room from their phone’s browser by scanning the QR code, typing the 4-letter code at [micdroppartykaraoke.com/join](/join), or opening the host’s Invite link.
+
+### Is there an Android app?
+
+Not yet. The Android app is coming soon. Until then, Android phones and tablets can play in the browser at [micdroppartykaraoke.com/play](/play/).

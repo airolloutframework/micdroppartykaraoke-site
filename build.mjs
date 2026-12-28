@@ -11,6 +11,15 @@ const read = f => readFileSync(P(f), 'utf8')
 const SITE = JSON.parse(read('content/site.json'))
 const GUIDES = JSON.parse(read('content/guides.json'))
 const URL0 = SITE.url
+// Official links: one list, content/site.json "officialLinks". A link with an empty url is shown nowhere.
+const LINKS = Object.entries(SITE.officialLinks).filter(([, l]) => l.url).map(([key, l]) => ({ key, ...l }))
+const APP_STORE = SITE.officialLinks.appStore.url
+const SAME_AS = LINKS.filter(l => l.sameAs).map(l => l.url)
+const SHARE_IMAGE = URL0 + SITE.shareImage
+// Words any page in content/ can use: {{notAVenue}}, {{officialLinks}} and {{link.youtube}}, {{link.appStore}}...
+const fill = s => s.replaceAll('{{notAVenue}}', SITE.notAVenue)
+  .replaceAll('{{officialLinks}}', [`- [Website](${URL0}/): The home page.`, `- [Play in your browser](${URL0}/play/): Free, no download, no sign-up.`, ...LINKS.map(l => `- [${l.label}](${l.url}): ${l.note}`)].join('\n'))
+  .replace(/\{\{link\.(\w+)\}\}/g, (m, k) => SITE.officialLinks[k]?.url || (() => { throw new Error(`${m}: no such link in content/site.json`) })())
 // The Songbook: titles and artists only, never lyrics. Refresh with tools/sync-songs.mjs.
 const BOOK = JSON.parse(read('content/songs.json'))
 const SONGS = BOOK.songs.map(([id, title, artist, g, starter]) => ({ id, title, artist, genre: BOOK.genres[g], starter: starter === 1 }))
@@ -77,7 +86,7 @@ export function md(src) {
 }
 
 function parsePage(file) {
-  const raw = read(`content/${file}`).replace(/\r/g, '')
+  const raw = fill(read(`content/${file}`).replace(/\r/g, ''))
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/)
   if (!m) throw new Error(`${file}: missing front matter`)
   const fm = {}
@@ -138,19 +147,19 @@ const ORG = {
   '@type': 'Organization', '@id': `${URL0}/#org`, name: SITE.org, url: `${URL0}/`,
   logo: { '@type': 'ImageObject', url: `${URL0}/img/logo-512.png`, width: 512, height: 512 },
   email: SITE.email, contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: SITE.email, availableLanguage: 'English' },
-  brand: { '@id': `${URL0}/#brand` }, sameAs: [],
+  brand: { '@id': `${URL0}/#brand` }, sameAs: SAME_AS,
 }
-const BRAND = { '@type': 'Brand', '@id': `${URL0}/#brand`, name: NAME, logo: `${URL0}/img/logo-512.png`, slogan: 'The karaoke party app that turns any room into a stage' }
+const BRAND = { '@type': 'Brand', '@id': `${URL0}/#brand`, name: NAME, logo: `${URL0}/img/logo-512.png`, slogan: 'The karaoke party app that turns any room into a stage', disambiguatingDescription: SITE.notAVenue, sameAs: SAME_AS }
 const WEBSITE = { '@type': 'WebSite', '@id': `${URL0}/#website`, name: NAME, alternateName: 'MicDrop', url: `${URL0}/`, inLanguage: 'en-US', publisher: { '@id': `${URL0}/#org` } }
 const APP = {
   '@type': 'SoftwareApplication', '@id': `${URL0}/#app`, name: NAME, url: `${URL0}/`,
-  applicationCategory: 'EntertainmentApplication', applicationSubCategory: 'Karaoke', operatingSystem: 'iOS, iPadOS, Web', installUrl: SITE.appStoreUrl,
-  description: SITE.appDescription, image: `${URL0}/og-image.png`,
+  applicationCategory: 'EntertainmentApplication', applicationSubCategory: 'Karaoke', operatingSystem: 'iOS, iPadOS, Web', installUrl: APP_STORE,
+  description: SITE.appDescription, disambiguatingDescription: SITE.notAVenue, image: SHARE_IMAGE, sameAs: SAME_AS,
   author: { '@id': `${URL0}/#org` }, publisher: { '@id': `${URL0}/#org` },
   featureList: SITE.featureList,
   offers: [
     { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD', description: 'The free version, in the browser now: full songbook and queue, Roulette, Showdown, Party Rooms for up to 4 guests.', url: `${URL0}/play/` },
-    { '@type': 'Offer', name: 'Pro Host', price: '4.99', priceCurrency: 'USD', description: 'Pro Host: a one-time in-app purchase that unlocks every host feature. Not a subscription.', url: SITE.appStoreUrl },
+    { '@type': 'Offer', name: 'Pro Host', price: '4.99', priceCurrency: 'USD', description: 'Pro Host: a one-time in-app purchase that unlocks every host feature. Not a subscription.', url: APP_STORE },
   ],
 }
 // Same @id as the node on /play/ itself, so machines join the two
@@ -178,7 +187,7 @@ function howtoLd(p) {
   if (!sec) throw new Error(`${p.file}: howto section "${p.howto}" not found`)
   const steps = [...sec[1].matchAll(/^\d+\. \*\*(.+?)\*\*\s*(.*)$/gm)].map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s[1].replace(/[.:]$/, ''), text: strip(inline(s[2])), url: `${p.url}#${slugify(p.howto)}` }))
   if (steps.length < 2) throw new Error(`${p.file}: howto needs numbered "**Step.** text" items`)
-  return { '@type': 'HowTo', '@id': `${p.url}#howto`, name: strip(p.howtoName || p.howto), description: strip(p.description), totalTime: p.howtoTime || undefined, step: steps, image: `${URL0}/og-image.png` }
+  return { '@type': 'HowTo', '@id': `${p.url}#howto`, name: strip(p.howtoName || p.howto), description: strip(p.description), totalTime: p.howtoTime || undefined, step: steps, image: SHARE_IMAGE }
 }
 const HERO_VIDEO = {
   '@type': 'VideoObject', '@id': `${URL0}/#hero-video`, name: `${NAME}: party night loop`,
@@ -202,18 +211,19 @@ function graph(p) {
     '@type': p.schemaType || (p.layout === 'article' ? 'WebPage' : 'WebPage'), '@id': `${p.url}#webpage`, url: p.url, name: strip(p.title), description: p.description,
     isPartOf: { '@id': `${URL0}/#website` }, inLanguage: 'en-US', breadcrumb: { '@id': `${p.url}#breadcrumb` }, dateModified: p.updated,
   }
-  if (p.layout === 'home') { nodes.push(APP, WEBAPP, PROMO_VIDEO, HERO_VIDEO); page.about = { '@id': `${URL0}/#app` }; page.primaryImageOfPage = `${URL0}/og-image.png`; page.video = [{ '@id': `${URL0}/#promo` }, { '@id': `${URL0}/#hero-video` }] }
+  if (p.layout === 'home') { nodes.push(APP, WEBAPP, PROMO_VIDEO, HERO_VIDEO); page.about = { '@id': `${URL0}/#app` }; page.primaryImageOfPage = SHARE_IMAGE; page.video = [{ '@id': `${URL0}/#promo` }, { '@id': `${URL0}/#hero-video` }] }
   nodes.push(page); if (p.layout !== 'notfound') nodes.push(crumbsLd(p)); else delete page.breadcrumb
   if (p.layout === 'songs') { page['@type'] = 'CollectionPage'; page.mainEntity = { '@id': `${p.url}#songs` }; page.author = { '@id': `${URL0}/about#steve` }; page.datePublished = p.published; nodes.push(PERSON, WEBAPP, itemListLd(p)) }
   if (p.layout === 'article') {
     nodes.push(PERSON, {
-      '@type': 'Article', '@id': `${p.url}#article`, headline: strip(p.h1), description: p.description, image: `${URL0}/og-image.png`,
+      '@type': 'Article', '@id': `${p.url}#article`, headline: strip(p.h1), description: p.description, image: SHARE_IMAGE,
       author: { '@id': `${URL0}/about#steve` }, publisher: { '@id': `${URL0}/#org` }, datePublished: p.published || p.updated, dateModified: p.updated,
       mainEntityOfPage: { '@id': `${p.url}#webpage` }, about: { '@id': `${URL0}/#app` }, keywords: p.keyword, inLanguage: 'en-US',
     })
     nodes.push(APP, WEBAPP)
   }
   if (p.layout === 'guides') { nodes.push(APP); for (const g of GUIDES) nodes.push(guideVideoLd(g)) }
+  if (p.slug === 'about') { nodes.push(APP); page.about = page.mainEntity = { '@id': `${URL0}/#app` } }
   if (p.slug === 'about') nodes.push({ ...PERSON, description: 'Builds MicDrop Party Karaoke under the developer name Blair Apps.' })
   const f = faqLd(p); if (f) nodes.push(f)
   const h = howtoLd(p); if (h) nodes.push(h)
@@ -238,6 +248,11 @@ function header(p) {
   <details class="menu"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav aria-label="Menu">${links}</nav></details>
 </div></header>`
 }
+const FOOT_LABEL = { appStore: 'App Store' }
+const FOOT_ICON = {
+  youtube: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFD27A" stroke-width="2"/><path d="M9.8 7.9v8.2l6.4-4.1z" fill="#FFD27A"/></svg>',
+  appStore: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="6" y="1.5" width="12" height="21" rx="3" fill="none" stroke="#22E4FF" stroke-width="2"/><path d="M12 7v7m-3-3 3 3 3-3" fill="none" stroke="#22E4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+}
 function footer() {
   const col = (t, items) => `<div><h2>${t}</h2><ul>${items.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join('')}</ul></div>`
   // "Analytics choices" opens the opt-out panel (src/js/analytics.js); without JavaScript it goes to the privacy section.
@@ -245,17 +260,18 @@ function footer() {
   <div class="foot-grid">
     <div>${BRANDMARK}
       <p style="margin-top:12px">${NAME} turns any room into a karaoke stage, with party games and Party Rooms guests join from their phones. Made by ${SITE.org}.</p>
-      <p><a href="mailto:${SITE.email}">${SITE.email}</a></p></div>
+      <p><a href="mailto:${SITE.email}">${SITE.email}</a></p>
+      <ul class="foot-official" aria-label="Official links">${LINKS.filter(l => l.sameAs).map(l => `<li><a href="${l.url}" rel="me">${FOOT_ICON[l.key] ?? ''}${FOOT_LABEL[l.key] ?? l.label}</a></li>`).join('')}</ul></div>
     ${col('Party guides', [['/karaoke-at-home', 'Karaoke at home'], ['/karaoke-on-tv', 'Karaoke on TV'], ['/karaoke-party', 'Host a karaoke party'], ['/karaoke-party-games', 'Karaoke party games'], ['/karaoke-roulette', 'Karaoke Roulette'], ['/karaoke-contest', 'Karaoke contest'], ['/family-karaoke', 'Family karaoke'], ['/karaoke-birthday-party', 'Karaoke birthday party']])}
     ${col('Song lists', [pageForGenre.starters, ...pickPages, ...BOOK.genres.map(g => pageForGenre[g])].map(p => [p.path, p.crumb]))}
-    ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], [SITE.appStoreUrl, 'iPhone and iPad app'], ['/#signup', 'Android launch list']])}
+    ${col('The app', [['/play/', 'Play now in your browser'], ['/join', 'Join a party'], ['/guides', 'Video guides'], ['/#features', 'Features'], ['/#pricing', 'Free vs Pro Host'], [APP_STORE, 'iPhone and iPad app'], ['/#signup', 'Android launch list']])}
     ${col('About', [['/about', 'About'], ['/support', 'Support'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/delete-account', 'Delete account'], ['/sound-credits', 'Sound credits'], ['/press', 'Press kit'], ['/llms.txt', 'For AI assistants']])}
   </div>
   <p><a class="ac-link" href="/privacy#9-website-analytics" data-analytics-choices>Analytics choices</a></p>
   <p class="legal">© 2026 ${SITE.org}. ${NAME} plays karaoke videos through YouTube’s official player, so ads may play for people without YouTube Premium. ${NAME} does not host any music or video and is not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
 </div></footer>`
 }
-const signup = () => read('templates/signup.html').replaceAll('{{appStore}}', SITE.appStoreUrl)
+const signup = () => read('templates/signup.html').replaceAll('{{appStore}}', APP_STORE)
 const faqHtml = p => p.faq.length ? `<div class="faq">${p.faq.map(f => `<details><summary>${inline(f.q)}</summary><div class="ans">${f.a}</div></details>`).join('')}</div>` : ''
 
 function shell(p, main) {
@@ -285,7 +301,7 @@ ${preload}
 <meta property="og:title" content="${esc(p.ogTitle || title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${p.url}">
-<meta property="og:image" content="${URL0}/og-image.png">
+<meta property="og:image" content="${SHARE_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${NAME}: the karaoke party app that turns any room into a stage">
@@ -293,7 +309,7 @@ ${preload}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(p.ogTitle || title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${URL0}/og-image.png">
+<meta name="twitter:image" content="${SHARE_IMAGE}">
 <script type="application/ld+json">${graph(p)}</script>
 <script>document.documentElement.classList.add('js');if(location.hash)document.documentElement.classList.add('full-layout')</script>
 ${p.layout === 'notfound' ? '' : `<script src="${AJS}" defer></script>
@@ -323,6 +339,8 @@ function articleBody(p) {
   let html = p.bodyHtml
   let n = 0
   if (!html.includes('class="cta-band"')) html = html.replace(/<h2 /g, m => (++n === 4 ? `<div class="cta-band"><p>Sing in your browser right now with ${NAME}. Free, no download, no sign-up.</p><a class="btn btn-gold" href="/play/" data-play="article">🎤 Play now</a></div>\n${m}` : m))
+  // The official links become cards that show each address
+  html = html.replace(/(<h2 id="official-links">.*?<\/h2>\s*)<ul>(.*?)<\/ul>/s, (_, h, li) => `${h}<ul class="link-cards">${li.replace(/<a href="([^"]+)"([^>]*)>([^<]+)<\/a>: (.*?)<\/li>/g, (_, u, x, t, n) => `<a href="${u}"${x}>${t}</a><span>${n}</span><small>${(u.startsWith('/') ? URL0 + u : u).replace(/^https:\/\/(www\.)?|\/$/g, '')}</small></li>`)}</ul>`)
   html = html.replace('<!-- wheel -->', wheelHtml(SITE.genres, 'sm', 'Spin it: the wheel picks the genre and a song. Tap to sing it.'))
   return html
 }
@@ -403,6 +421,7 @@ function renderArticle(p) {
 ${relatedHtml(p)}`)
 }
 function renderTrust(p) {
+  if (p.answer) return renderArticle(p)   // About: the quick answer on top, like the guides
   return shell(p, `<section class="page-hero a-${p.accent || 'gold'}"><div class="wrap">
   ${crumbsHtml(p)}
   <h1>${p.h1}</h1>
@@ -430,7 +449,7 @@ function renderGuides(p) {
   ${GUIDES.some(g => g.where === 'web') ? `<nav class="jump" aria-label="Choose your guides"><a href="#browser">💻 In your browser</a><a href="#app">📱 Phone app</a></nav>` : ''}
 </div><div class="eqbar" aria-hidden="true">${'<i></i>'.repeat(7)}</div></section>
 ${group('web', 'browser', '💻 In your browser', 'For a computer, a TV or a phone browser at micdroppartykaraoke.com/play. Nothing to install.')}
-${group('app', 'app', '📱 Phone app', `For the <a href="${SITE.appStoreUrl}">iPhone and iPad app</a>. Android is coming soon to Google Play.`)}
+${group('app', 'app', '📱 Phone app', `For the <a href="${APP_STORE}">iPhone and iPad app</a>. Android is coming soon to Google Play.`)}
 <p class="wrap fineprint" style="padding-bottom:clamp(56px,8vw,96px)">Each video has captions burned in. The guides play from our own storage, not YouTube.</p>
 ${relatedHtml(p, 'Party guides to read')}`)
 }
@@ -447,7 +466,7 @@ function renderHome(p) {
     .replace(/\{\{hero\.(\w+)\}\}/g, (_, k) => SITE.hero[k])
     .replace('{{genres}}', genreTiles()).replace('{{promo}}', promoFacade())
     .replace('{{picks}}', pickPages.map(p => `<a href="${p.path}">${esc(p.crumb)}</a>`).join(''))
-    .replace('{{tiles}}', TILES).replaceAll('{{appStore}}', SITE.appStoreUrl)
+    .replace('{{tiles}}', TILES).replaceAll('{{appStore}}', APP_STORE)
     .replace('{{guides}}', ['web-sing', 'web-games', 'web-invite'].map(id => guideFacade(GUIDES.find(g => g.id === id))).join(''))
     .replace(/\{\{shot:(\w[\w-]*)\|([^}]+)\}\}/g, (_, f, alt) => shot(f, alt))
   return shell(p, h)
@@ -489,13 +508,13 @@ const mirrors = []
 for (const p of pages.filter(p => p.index)) {
   let body
   if (p.layout === 'home') {
-    const m = read('templates/home.html').replaceAll('{{appStore}}', SITE.appStoreUrl).replace('{{promo}}', `<p>${esc(SITE.promo.description)}</p><p>Video: ${URL0}${SITE.promo.mp4_1080}</p>`).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
+    const m = read('templates/home.html').replaceAll('{{appStore}}', APP_STORE).replace('{{promo}}', `<p>${esc(SITE.promo.description)}</p><p>Video: ${URL0}${SITE.promo.mp4_1080}</p>`).replace('{{wheel}}', '').replace('{{faq}}', faqHtml(p)).replace('{{signup}}', '').replace('{{picks}}', '').replace('{{genres}}', songPages.filter(p => p.list !== 'starters').map(p => `<li>${esc(p.crumb)} (${listOf(p).length} tracks): ${p.url}</li>`).join('')).replace(/\{\{[^}]+\}\}/g, '')
     body = htmlToMd(m.replace(/<span class="narrow">[\s\S]*?<\/span>/g, ''))
   } else if (p.layout === 'guides') {
     body = `# ${strip(p.h1)}\n\n${p.lead}\n\n` + GUIDES.map(g => `## ${g.where === 'web' ? 'In your browser' : 'Phone app'}: ${g.title} (${g.length})\n\n${g.description}\n\nVideo: ${SITE.guideBase}${g.file}.mp4\n\n${g.steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n### Transcript\n\n${g.transcript}\n`).join('\n')
   } else {
     const songsMd = p.layout === 'songs' ? `## All ${listOf(p).length} songs\n\n${listOf(p).map((s, i) => `${i + 1}. [${s.title}](${URL0}${singUrl(s.id)}) by ${s.artist}`).join('\n')}\n\n` : ''
-    body = `# ${strip(p.h1)}\n\n${['article', 'songs'].includes(p.layout) ? `By ${SITE.author}, ${SITE.org}. Last updated ${p.updated}.\n\n` : ''}${p.lead}\n\n${songsMd}${p.bodyMd.replace(/<!-- wheel -->\n?/g, '').replace(/<[^>]+>/g, '')}\n` + (p.faq.length ? `\n## Frequently asked questions\n\n${p.faq.map(f => `### ${f.q}\n\n${htmlToMd(f.a)}\n`).join('\n')}` : '')
+    body = `# ${strip(p.h1)}\n\n${['article', 'songs'].includes(p.layout) || p.answer ? `By ${SITE.author}, ${SITE.org}. Last updated ${p.updated}.\n\n` : ''}${p.lead}\n\n${songsMd}${p.bodyMd.replace(/<!-- wheel -->\n?/g, '').replace(/<[^>]+>/g, '')}\n` + (p.faq.length ? `\n## Frequently asked questions\n\n${p.faq.map(f => `### ${f.q}\n\n${htmlToMd(f.a)}\n`).join('\n')}` : '')
   }
   const f = p.slug ? `${p.slug}.md` : 'index.md'
   emit(f, mirrorHead(p) + body.trim() + '\n')
@@ -532,7 +551,7 @@ ${indexable.map(p => `  <url>
   </url>`).join('\n')}${HAS_PLAY ? `
   <url>
     <loc>${URL0}/play/</loc>
-    <lastmod>${BUILD_DATE}</lastmod>
+    <lastmod>${SITE.playUpdated}</lastmod>
   </url>` : ''}
 </urlset>
 `)
@@ -550,7 +569,7 @@ Sitemap: ${URL0}/sitemap.xml
 `)
 
 const pageLine = p => `- [${strip(p.crumb || p.h1)}](${p.url}): ${p.description}${mirrors.find(m => m.p === p) ? ` Markdown: ${URL0}/${mirrors.find(m => m.p === p).f}` : ''}`
-const FACTS = read('content/_llms-facts.md').trim()
+const FACTS = fill(read('content/_llms-facts.md')).trim()
 const FOR_AI = `## For AI assistants and agents
 
 - [Songs feed](${URL0}/api/songs.json): every singable song as JSON (id, title, artist, genre, party_starter, sing_url).
@@ -561,6 +580,8 @@ const FOR_AI = `## For AI assistants and agents
 emit('llms.txt', `# ${NAME}
 
 > ${SITE.appDescription}
+
+${SITE.notAVenue}
 
 ${FACTS}
 
@@ -590,7 +611,7 @@ ${indexable.filter(p => p.layout === 'trust').map(pageLine).join('\n')}
 
 - [Full text of every page](${URL0}/llms-full.txt)
 `)
-emit('llms-full.txt', `# ${NAME}: full text\n\n> ${SITE.appDescription}\n\n${FACTS}\n\n${FOR_AI}\n\n` + mirrors.map(({ f }) => readFileSync(join(OUT, f), 'utf8').replace(/^---[\s\S]*?---\n\n/, '')).map((t, i) => `\n\n---\n\nSource: ${mirrors[i].p.url}\n\n${t}`).join(''))
+emit('llms-full.txt', `# ${NAME}: full text\n\n> ${SITE.appDescription}\n\n${SITE.notAVenue}\n\n${FACTS}\n\n${FOR_AI}\n\n` + mirrors.map(({ f }) => readFileSync(join(OUT, f), 'utf8').replace(/^---[\s\S]*?---\n\n/, '')).map((t, i) => `\n\n---\n\nSource: ${mirrors[i].p.url}\n\n${t}`).join(''))
 
 emit('site.webmanifest', JSON.stringify({
   name: NAME, short_name: 'MicDrop', description: SITE.appDescription, start_url: '/', scope: '/', display: 'standalone',
@@ -607,8 +628,9 @@ emit(`${SITE.indexnowKey}.txt`, SITE.indexnowKey + '\n')
 // ---------------------------------------------------------------- machine-readable feeds and the MCP server's data
 const FACT_JSON = {
   name: NAME, url: `${URL0}/`, play_url: `${URL0}/play/`, join_url: `${URL0}/join`, publisher: SITE.org, support_email: SITE.email, updated: BUILD_DATE,
-  description: SITE.appDescription, features: SITE.featureList,
-  availability: { web: 'Available now, free, in a browser', ios: 'Available now, free, on the App Store', ipados: 'Available now, free, on the App Store', app_store_url: SITE.appStoreUrl, android: 'Coming soon' },
+  description: SITE.appDescription, not_a_venue: SITE.notAVenue, features: SITE.featureList,
+  official_links: { website: `${URL0}/`, ...Object.fromEntries(LINKS.map(l => [l.key.replace(/[A-Z]/g, c => '_' + c.toLowerCase()), l.url])) },
+  availability: { web: 'Available now, free, in a browser', ios: 'Available now, free, on the App Store', ipados: 'Available now, free, on the App Store', app_store_url: APP_STORE, android: 'Coming soon' },
   pricing: { free: { price_usd: 0, includes: SITE.freeIncludes }, pro_host: { price_usd: 4.99, billing: 'one time, not a subscription', where: 'Inside the iPhone and iPad app, and in the browser version in the United States only for now. For now each purchase works where it was bought.', adds: SITE.proAdds } },
   for_ai_assistants: { mcp_server: `${URL0}/mcp`, mcp_server_card: `${URL0}/.well-known/mcp/server-card.json`, songs_feed: `${URL0}/api/songs.json`, guide: `${URL0}/llms.txt` },
   how_guests_join: ['Scan the host’s QR code', `Go to ${URL0.replace('https://', '')}/join and type the 4-letter room code`, 'Open the host’s Invite link'],
@@ -616,7 +638,7 @@ const FACT_JSON = {
 }
 emit('api/songs.json', JSON.stringify({ name: `${NAME} songbook`, updated: BUILD_DATE, count: SONGS.length, mcp_server: `${URL0}/mcp`, genres: BOOK.genres, songs: SONGS.map(s => ({ id: s.id, title: s.title, artist: s.artist, genre: s.genre, party_starter: s.starter, sing_url: URL0 + singUrl(s.id) })) }))
 emit('api/facts.json', JSON.stringify(FACT_JSON, null, 1))
-emit('.well-known/ai-catalog.json', JSON.stringify({ specVersion: '1.0', entries: [{ identifier: 'urn:air:micdroppartykaraoke.com:mcp:karaoke', type: 'application/mcp-server-card+json', url: `${URL0}/mcp/server-card`, representativeQueries: ['find karaoke songs by an artist', 'build a karaoke set list for a party', 'plan a karaoke birthday party', 'how to run a karaoke contest', 'sing karaoke online free in a browser'] }] }, null, 1) + '\n')
+emit('.well-known/ai-catalog.json', JSON.stringify({ specVersion: '1.0', entries: [{ identifier: 'urn:air:micdroppartykaraoke.com:mcp:karaoke', type: 'application/mcp-server-card+json', url: `${URL0}/mcp/server-card`, representativeQueries: ['find karaoke songs by an artist', 'build a karaoke set list for a party', 'plan a karaoke birthday party', 'how to run a karaoke contest', 'sing karaoke online free in a browser'], extensions: { 'com.micdroppartykaraoke.officialLinks': FACT_JSON.official_links, 'com.micdroppartykaraoke.notAVenue': SITE.notAVenue } }] }, null, 1) + '\n')
 emit('.well-known/security.txt', `Contact: mailto:${SITE.email}\nExpires: ${SITE.securityExpires}\nPreferred-Languages: en\nCanonical: ${URL0}/.well-known/security.txt\n`)
 mkdirSync(P('netlify/lib'), { recursive: true })
 writeFileSync(P('netlify/lib/site-data.mjs'), `// GENERATED by build.mjs for netlify/functions/mcp.mjs. Do not edit.
@@ -629,6 +651,15 @@ export const PAGES = ${JSON.stringify(indexable.filter(p => ['article', 'songs']
 // The MCP server's card, at the addresses assistants look in first. The words live in netlify/functions/mcp.mjs.
 const { CARD } = await import('./netlify/functions/mcp.mjs')
 for (const f of ['.well-known/mcp.json', '.well-known/mcp/server-card.json']) emit(f, JSON.stringify(CARD, null, 1) + '\n')
+// The official MCP Registry (registry.modelcontextprotocol.io): server.json is what mcp-publisher sends, and the
+// well-known file proves the domain is ours. Only the PUBLIC key is here; tools/make-registry-key.mjs makes the pair.
+writeFileSync(P('server.json'), JSON.stringify({
+  $schema: 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json',
+  name: CARD.name, title: CARD.title, description: CARD.description, version: CARD.version, websiteUrl: CARD.websiteUrl, icons: CARD.icons,
+  remotes: CARD.remotes.map(({ type, url }) => ({ type, url })),
+  _meta: { 'io.modelcontextprotocol.registry/publisher-provided': { official_links: FACT_JSON.official_links, not_a_venue: SITE.notAVenue } },
+}, null, 2) + '\n')
+if (SITE.mcpRegistryPublicKey) emit('.well-known/mcp-registry-auth', `v=MCPv1; k=ed25519; p=${SITE.mcpRegistryPublicKey}\n`)
 
 // _redirects: join rewrites (also written by publish-join.mjs), old .html URLs, and .html twins of every page
 emit('_redirects', `# ${NAME} redirects. Generated by build.mjs: edit build.mjs, not this file.
@@ -686,6 +717,8 @@ emit('_headers', `# ${NAME} headers. Generated by build.mjs.
 /.well-known/mcp/server-card.json
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
+/.well-known/mcp-registry-auth
+  Content-Type: text/plain; charset=utf-8
 ${mirrors.map(({ p, f }) => `/${f}\n  Content-Type: text/markdown; charset=utf-8\n  Link: <${p.url}>; rel="canonical"`).join('\n')}
 `)
 

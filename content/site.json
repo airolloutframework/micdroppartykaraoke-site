@@ -4,9 +4,18 @@
   "org": "Blair Apps",
   "author": "Steve",
   "email": "support@micdroppartykaraoke.com",
-  "buildDate": "2026-12-26",
+  "buildDate": "2026-12-28",
+  "playUpdated": "2026-12-27",
   "indexnowKey": "5cc57b5bb43cc0d2afee6f981ba6744c",
-  "appStoreUrl": "https://apps.apple.com/app/id6843828438",
+  "mcpRegistryPublicKey": "6ZGCTeui9MkdAwXSNw96JG9zKtmMem2rRZmELXl0qcw=",
+  "officialLinks": {
+    "youtube": { "label": "YouTube channel", "url": "https://www.youtube.com/@MicDropPartyKaraoke", "note": "MicDrop Party Karaoke videos.", "sameAs": true },
+    "appStore": { "label": "iPhone and iPad app", "url": "https://apps.apple.com/app/id6843828438", "note": "Free on the App Store.", "sameAs": true },
+    "promoVideo": { "label": "Promo video", "url": "https://www.youtube.com/watch?v=8VDVxH8IlGs", "note": "See the app in action.", "sameAs": false },
+    "productHunt": { "label": "Product Hunt", "url": "", "note": "MicDrop Party Karaoke on Product Hunt.", "sameAs": true, "TODO": "LAUNCH DAY 2027-01-06: paste the Product Hunt page address into url, then run node build.mjs. While url is empty this link is shown nowhere." }
+  },
+  "notAVenue": "MicDrop Party Karaoke is an app and website. It is not a karaoke venue and is not affiliated with other businesses or apps named Mic Drop.",
+  "shareImage": "/og-image.png?v=2",
   "appDescription": "MicDrop Party Karaoke is a karaoke party app you can play free in your browser or in the iPhone and iPad app, with an Android app coming soon. It plays 500+ karaoke tracks in 10 genres on your computer, phone, tablet or TV, adds party games (Karaoke Roulette, MicDrop Showdown, Chaos mode) and lets guests join a Party Room from their phone's browser with no app. Free, with an optional one-time $4.99 Pro Host unlock.",
   "featureList": [
     "Songbook of 500+ karaoke tracks across 10 genres",
