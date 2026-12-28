@@ -137,6 +137,7 @@ export const CARD = {
   description: 'Find karaoke songs, build a set list that opens ready to sing, and plan a karaoke party.',
   websiteUrl: `${SITE}/`, icons: [{ src: `${SITE}/icon-512.png`, mimeType: 'image/png', sizes: ['512x512'] }],
   remotes: [{ type: 'streamable-http', url: `${SITE}/mcp`, supportedProtocolVersions: [MODERN, ...LEGACY] }],
+  _meta: { 'com.micdroppartykaraoke/official-links': FACTS.official_links, 'com.micdroppartykaraoke/not-a-venue': FACTS.not_a_venue },
 }
 const unB64 = v => { const m = /^=\?base64\?(.*)\?=$/.exec(v ?? ''); return m ? Buffer.from(m[1], 'base64').toString('utf8') : v }
 

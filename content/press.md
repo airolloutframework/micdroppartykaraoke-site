@@ -27,7 +27,7 @@ MicDrop Party Karaoke turns any living room into a karaoke night. It plays a son
 | | |
 |---|---|
 | Developer | Blair Apps |
-| Platforms | Web browser; [iPhone and iPad](https://apps.apple.com/app/id6843828438) (available now); Android (coming soon) |
+| Platforms | Web browser; [iPhone and iPad]({{link.appStore}}) (available now); Android (coming soon) |
 | Price | Free; Pro Host $4.99 one time |
 | Songbook | 500+ karaoke tracks in 10 genres |
 | Guests | Join from any phone browser, no app needed |

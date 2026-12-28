@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.micdroppartykaraoke/karaoke",
+  "title": "MicDrop Party Karaoke",
+  "description": "Find karaoke songs, build a set list that opens ready to sing, and plan a karaoke party.",
+  "version": "1.0.0",
+  "websiteUrl": "https://micdroppartykaraoke.com/",
+  "icons": [
+    {
+      "src": "https://micdroppartykaraoke.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://micdroppartykaraoke.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "official_links": {
+        "website": "https://micdroppartykaraoke.com/",
+        "youtube": "https://www.youtube.com/@MicDropPartyKaraoke",
+        "app_store": "https://apps.apple.com/app/id6843828438",
+        "promo_video": "https://www.youtube.com/watch?v=8VDVxH8IlGs"
+      },
+      "not_a_venue": "MicDrop Party Karaoke is an app and website. It is not a karaoke venue and is not affiliated with other businesses or apps named Mic Drop."
+    }
+  }
+}
