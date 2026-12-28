@@ -1,55 +1,62 @@
-# MicDrop Party Karaoke website
+# MicDrop Party Karaoke
 
-The marketing site for MicDrop Party Karaoke at https://micdroppartykaraoke.com, on Netlify.
-Netlify publishes the `public/` folder as is (see `netlify.toml`). There is no build on Netlify.
+MicDrop Party Karaoke is a karaoke songbook and party game you can play free in your browser or on iPhone and iPad, with Android coming soon.
 
-## Change a page
+## Links
 
-1. Edit the words in `content/` (one Markdown file per page) or the home page in `templates/home.html`.
-2. Run `node build.mjs` (Node 20 or later, no installs needed). It rewrites the pages in `public/`.
-3. Run `node check.mjs`: links, canonicals, sitemap, robots.txt, schema, keywords and the naming rule.
-4. Commit `content/`, `templates/` and `public/` together.
+- Website: https://micdroppartykaraoke.com
+- Play in your browser: https://micdroppartykaraoke.com/play/
+- iPhone and iPad app: https://apps.apple.com/app/id6843828438
+- YouTube: https://www.youtube.com/@MicDropPartyKaraoke
 
-Every page file starts with a short header (title, description, H1, keyword, last updated).
-A `## FAQ` section with `### Question` lines becomes the page's FAQ and its FAQ schema.
+## What it does
 
-## Folders
+- **Songbook:** 500+ karaoke tracks in 10 genres, plus YouTube search for other songs. Videos play in YouTube's official player, so ads may play.
+- **Up Next queue:** line up singers and songs so everyone gets a turn.
+- **Stage mode:** the karaoke video full screen for the TV, with a walk-up banner for the next singer.
+- **Karaoke Roulette:** a wheel picks the song, with no repeats.
+- **MicDrop Showdown:** a multi-round karaoke contest that ends on a Champion podium.
+- **Party Rooms:** guests join from their phone's browser with a 4-letter code or QR code, no app needed.
+- **AI Judges:** three cartoon judges give 1 to 5 stars after a song. Browser version only, and just for fun.
 
-- `content/`: page words, `site.json` (brand facts, nav, hero video links), `guides.json` (the 7 guide videos), `_llms-facts.md` (facts for llms.txt).
-- `templates/`: the home page, the launch signup block (with the MailerLite slot) and the 404 page.
-- `src/css`, `src/js`: the stylesheet and script. The build copies them to `public/` with a hashed name.
-- `public/video/`: the 29-second promo on the home page (wide, 1080 and 720). Made in the app repo with `node scripts/render-promo.mjs wide` in `video/`.
-  Browsers keep these files for a year: a new version needs a new name (`.v2`) here and in `content/site.json`.
-- `tools/make-assets.py`: rebuilds icons, the share image and posters from the app repo (`python tools/make-assets.py C:\micdropparty`).
-  `tools/make-share-image.py` remakes only the share image. After a change, raise the number in `shareImage` in `content/site.json`.
-- `public/`: the finished site. `player.html`, `join-app/` and `play/` are NOT generated: leave them alone.
-  `play/` is the browser version, copied in by `scripts/publish-play.mjs` in the app repo.
+## Price
 
-## Do not break
+Free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription.
 
-- `/player.html` is framed by the iOS and Android apps (protocol v1) and by `/play/`. Only ever add
-  to it, retest the iPhone app after any change, and never add
-  X-Frame-Options or frame-ancestors headers that match it.
-- `/join` and `/join/CODE` are published from the app repo: `npm run build:join`, then
-  `node scripts/publish-join.mjs <this repo folder>`. The script writes into `public/join-app/`.
-- `/support.html` and `/privacy.html` are in the store listings: they 301 to `/support` and `/privacy`.
+- **Free limits include** 2 three-round Showdowns a day, up to 4 guests in a Party Room, and one song for the AI Judges. Joining as a guest is always free.
+- **Where Pro Host is sold:** inside the iPhone and iPad app, and in the browser version in the United States only for now.
+- **Where it works:** for now, each purchase works where it was bought. A browser purchase does not unlock the phone app.
 
-## Official links
+## For AI agents
 
-`officialLinks` in `content/site.json` is the one list. The build puts it in the footer, the schema (`sameAs`), the About page,
-llms.txt, the MCP facts, the server card and the AI catalog. A link with an empty `url` is shown nowhere.
-**Product Hunt launch day, 2027-01-06:** paste the page address into `productHunt.url`, set `buildDate` and the About page's `updated`, then build.
+- **MCP endpoint:** `https://micdroppartykaraoke.com/mcp` (Streamable HTTP, no sign-in)
+- **MCP Registry name:** `com.micdroppartykaraoke/karaoke`
 
-After `publish-play.mjs` copies in a new /play/, set `playUpdated` in `content/site.json` to that day (it is the sitemap date of /play/).
+| Tool | What it does |
+|---|---|
+| `search_karaoke_songs` | Searches the songbook by title, artist or genre. Each result has a link that opens the song ready to sing. |
+| `plan_karaoke_night` | Builds a set list and returns one link that opens the whole queue. |
+| `get_party_guide` | Returns a short guide on karaoke at home, on a TV, parties, games, contests or a genre of songs. |
+| `get_app_facts` | Returns what the app does, where it works, what is free, what Pro Host costs and how guests join. |
+| `notify_me_at_launch` | Adds a person's email to the Android launch list, only with their consent. They confirm by email. |
 
-## Songs, assistants and feeds
+Facts for assistants: https://micdroppartykaraoke.com/llms.txt and the full text at https://micdroppartykaraoke.com/llms-full.txt
 
-- Song lists come from `content/songs.json` (titles and artists only). Refresh from the app's catalog with
-  `node tools/sync-songs.mjs C:/micdropparty`, then build. Song pages use `layout: songs` and `list: <genre>` or `starters`.
-  The build stops if a page names a song that is not in the songbook.
-- `/mcp` is a public MCP server (`netlify/functions/mcp.mjs`, tests in `tests/mcp.test.mjs`). Its data file,
-  `netlify/lib/site-data.mjs`, is generated by `build.mjs`. It logs nothing about requests. Sign-ups through it need
-  consent, use the same double opt-in as the form and stop at 40 a day.
-- `server.json` (generated) is the entry for the official MCP Registry, and `/.well-known/mcp-registry-auth` proves the domain is ours.
-  The private key was made by `tools/make-registry-key.mjs` and lives in `.mcp-registry` in the owner's user folder, never in a repo.
-- `/api/songs.json`, `/api/facts.json` and `/.well-known/ai-catalog.json` are generated by the build.
+## Not a venue
+
+MicDrop Party Karaoke is an app and website. It is not a karaoke venue or bar, and is not affiliated with other businesses or apps named Mic Drop.
+
+## Support
+
+support@micdroppartykaraoke.com
+
+## Building the site
+
+With Node 20 or later and no installs:
+
+```
+node build.mjs
+node check.mjs
+```
+
+The first command writes the finished site into `public/`, the only folder that is published. The second checks it. More in [docs/maintaining.md](docs/maintaining.md).
