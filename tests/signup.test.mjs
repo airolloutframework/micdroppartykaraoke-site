@@ -33,7 +33,7 @@ const post = (body, { stamp = goodStamp(), origin = ORIGIN, type = 'application/
   })
 const json = async r => ({ status: r.status, ...(await r.json()) })
 
-test('valid email: creates the subscriber in the group with no status (account double opt-in applies)', async () => {
+test('valid email: creates the subscriber in the group with no status (the account opt-in setting applies)', async () => {
   const r = await json(await handler(post({ email: EMAIL, consent: true, trap: '' })))
   assert.deepEqual([r.status, r.ok, r.message], [200, true, MESSAGES.ok])
   assert.equal(calls.length, 1)
@@ -48,7 +48,7 @@ test('form-encoded post with a stamp works and returns a small page', async () =
   const r = await handler(post(`email=${encodeURIComponent(EMAIL)}&consent=on&trap_q7=&stamp=${goodStamp()}`, { type: 'application/x-www-form-urlencoded', accept: 'text/html', headers: { referer: 'https://micdroppartykaraoke.com/karaoke-party' } }))
   assert.equal(r.status, 200)
   const html = await r.text()
-  assert.match(html, /Check your inbox to confirm your email\./)
+  assert.match(html, /You’re on the list\. Check your inbox for a welcome email\./)
   assert.match(html, /href="\/karaoke-party#signup"/)
   assert.equal(calls.length, 1)
 })
