@@ -38,7 +38,7 @@ Free, with an optional one-time $4.99 Pro Host unlock. It is not a subscription.
 | `plan_karaoke_night` | Builds a set list and returns one link that opens the whole queue. |
 | `get_party_guide` | Returns a short guide on karaoke at home, on a TV, parties, games, contests or a genre of songs. |
 | `get_app_facts` | Returns what the app does, where it works, what is free, what Pro Host costs and how guests join. |
-| `notify_me_at_launch` | Adds a person's email to the Android launch list, only with their consent. They confirm by email. |
+| `notify_me_at_launch` | Adds a person's email to the Android launch list, only with their consent. They get a welcome email. |
 
 Facts for assistants: https://micdroppartykaraoke.com/llms.txt and the full text at https://micdroppartykaraoke.com/llms-full.txt
 

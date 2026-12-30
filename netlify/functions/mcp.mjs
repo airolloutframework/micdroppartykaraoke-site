@@ -84,7 +84,7 @@ export const TOOLS = [
   },
   {
     name: 'notify_me_at_launch', title: 'Email me when the Android app launches',
-    description: 'Add a person’s email address to the launch list for the Android app (the iPhone and iPad app is already on the App Store). Only use it when the person asked for this, gave the address themselves and agreed to get launch emails. They must click a confirmation email before anything else is sent.',
+    description: 'Add a person’s email address to the launch list for the Android app (the iPhone and iPad app is already on the App Store). Only use it when the person asked for this, gave the address themselves and agreed to get launch emails. They get one welcome email, then launch news only, and can unsubscribe from any email.',
     inputSchema: obj({ email: str('The person’s own email address.', { maxLength: 254 }), person_agreed: { type: 'boolean', const: true, description: 'True only if the person clearly agreed to receive launch emails at this address.' } }, ['email', 'person_agreed']),
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     async run({ email, person_agreed }, deps) {
@@ -93,7 +93,7 @@ export const TOOLS = [
       if (!(await deps.takeNotifySlot())) throw new BadInput(`Sign-ups through assistants are full for today. The person can use the form at ${SITE}/#signup.`)
       const r = await subscribe(email.trim())
       if (r.key !== 'ok') throw new BadInput(MESSAGES[r.key])
-      return ok(`Done. ${MESSAGES.ok}`, { status: 'confirmation_email_requested' })
+      return ok(`Done. ${MESSAGES.ok}`, { status: 'added_to_list' })
     },
   },
 ]

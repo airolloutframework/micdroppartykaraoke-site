@@ -2,9 +2,11 @@
 // The MailerLite key lives only in Netlify environment variables (scope: Functions).
 // Never log an email address, an IP address or the key: logs carry a short result label only.
 //
-// Double opt-in: the subscriber is created WITHOUT a status, so MailerLite applies the account's
-// "Double opt-in for API and integrations" setting: a new subscriber starts as `unconfirmed` and gets
-// the confirmation email. Existing active subscribers are only added to the group; previously
+// Single opt-in: the subscriber is created WITHOUT a status, so MailerLite applies the account's
+// "Double opt-in for API and integrations" setting. That is off (since 2026-12-29), so a new subscriber
+// is active at once and the "MicDrop welcome email" automation writes to them. If it is ever turned on
+// again, change MESSAGES.ok, templates/signup.html, content/privacy.md and the MCP tool to say so.
+// Existing active subscribers are only added to the group; previously
 // unsubscribed people are left as they are (MailerLite answers 422 and we show the normal success).
 //
 // Bot check, invisible to visitors and with nothing about them stored: GET /api/signup hands out a
@@ -20,7 +22,7 @@ export const MAX_AGE_MS = 2 * 60 * 60 * 1000
 const ALLOWED = [/^https:\/\/(www\.)?micdroppartykaraoke\.com$/, /^https:\/\/deploy-preview-\d+--micdroppartykaraoke\.netlify\.app$/]
 
 export const MESSAGES = {
-  ok: 'Check your inbox to confirm your email.',
+  ok: 'You’re on the list. Check your inbox for a welcome email.',
   invalid: 'Please enter a valid email address.',
   consent: 'Please tick the box so we can email you.',
   check: 'We couldn’t check that sign-up. Please refresh the page and try again.',
@@ -80,7 +82,7 @@ function respond(req, status, key) {
   const headers = { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' }
   if (!wantsHtml) return Response.json({ ok, message: MESSAGES[key] }, { status, headers })
   const back = (() => { try { const r = new URL(req.headers.get('referer') || ''); return ALLOWED.some(a => a.test(r.origin)) ? r.pathname : '/' } catch { return '/' } })()
-  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${ok ? 'Almost there' : 'Launch list'} | MicDrop Party Karaoke</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1026;color:#f6f1e7;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px}h1{color:#f5c04a;font-size:28px}a{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px;background:#f5c04a;color:#0b1026;font-weight:700;text-decoration:none}</style></head><body><main><h1>${ok ? 'Almost there!' : 'MicDrop Party Karaoke'}</h1><p>${MESSAGES[key]}</p><a href="${back}#signup">Back to MicDrop Party Karaoke</a></main></body></html>`
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${ok ? 'You’re on the list' : 'Launch list'} | MicDrop Party Karaoke</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1026;color:#f6f1e7;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px}h1{color:#f5c04a;font-size:28px}a{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px;background:#f5c04a;color:#0b1026;font-weight:700;text-decoration:none}</style></head><body><main><h1>${ok ? 'Thanks for joining!' : 'MicDrop Party Karaoke'}</h1><p>${MESSAGES[key]}</p><a href="${back}#signup">Back to MicDrop Party Karaoke</a></main></body></html>`
   return new Response(html, { status, headers: { ...headers, 'content-type': 'text/html; charset=utf-8' } })
 }
 
