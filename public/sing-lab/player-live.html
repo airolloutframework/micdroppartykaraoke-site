@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MicDrop Party Karaoke live player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hidden}
+#player,iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+</style>
+</head>
+<body>
+<div id="player"></div>
+<script>
+/* MicDrop Party Karaoke live player, protocol "mpk.live" v1, for singing with friends in other homes.
+   A separate copy of /player.html, which the released apps use and which must not change. The differences:
+   it reports the song's position ten times a second, each with the time it was read inside this page, it can
+   change speed, and only pages of this same site may talk to it.
+   It never covers, mutes or skips anything: the player is YouTube's own, ads included. */
+(function () {
+  'use strict';
+  var NS = 'mpk.live';
+  var STATES = { '-1': 'unstarted', '0': 'ended', '1': 'playing', '2': 'paused', '3': 'buffering', '5': 'cued' };
+  if (window.parent === window) { return; }
+
+  var helloSeen = false, apiReady = false, apiFailed = false;
+  var player = null, playerReady = false, pendingLoad = null, queued = [];
+  var loadId = null;
+
+  function clock() { return performance.timeOrigin + performance.now(); }
+  function send(msg) { msg.ns = NS; msg.v = 1; window.parent.postMessage(msg, location.origin); }
+  function num(read) { try { var n = read(); return isFinite(n) ? n : 0; } catch (e) { return 0; } }
+  function state() { try { return STATES[String(player.getPlayerState())] || 'unstarted'; } catch (e) { return 'unstarted'; } }
+  function videoId() { try { var d = player.getVideoData && player.getVideoData(); return (d && d.video_id) || ''; } catch (e) { return ''; } }
+
+  function report(type) {
+    var time = num(function () { return player.getCurrentTime(); });
+    var at = clock();
+    send({ type: type, loadId: loadId, time: time, at: at, state: state(), videoId: videoId(),
+      duration: num(function () { return player.getDuration(); }), rate: num(function () { return player.getPlaybackRate(); }) });
+  }
+
+  function maybeReady() {
+    if (!helloSeen) { return; }
+    if (apiReady) { send({ type: 'ready' }); }
+    else if (apiFailed) { send({ type: 'error', loadId: null, kind: 'api-load-failed', code: null }); }
+  }
+
+  function onError(e) {
+    var kinds = { 2: 'invalid-id', 5: 'html5', 100: 'not-found', 101: 'embed-blocked', 150: 'embed-blocked', 153: 'no-referrer' };
+    send({ type: 'error', loadId: loadId, kind: kinds[e.data] || 'unknown', code: e.data });
+  }
+
+  function create(cmd) {
+    var vars = { autoplay: cmd.autoplay ? 1 : 0, controls: 1, playsinline: 1, rel: 0, fs: 1, enablejsapi: 1, origin: location.origin };
+    player = new YT.Player('player', {
+      width: '100%', height: '100%', videoId: cmd.videoId, playerVars: vars,
+      events: {
+        onReady: function () {
+          playerReady = true;
+          var jobs = queued; queued = [];
+          jobs.forEach(function (job) { try { job(); } catch (e) { /* ignore */ } });
+        },
+        onStateChange: function () { report('state'); },
+        onError: onError,
+        onAutoplayBlocked: function () { send({ type: 'autoplay-blocked', loadId: loadId }); }
+      }
+    });
+  }
+
+  function doLoad(cmd) {
+    loadId = cmd.loadId;
+    if (!player) { create(cmd); return; }
+    var args = { videoId: cmd.videoId, startSeconds: 0 };
+    if (cmd.autoplay) { player.loadVideoById(args); } else { player.cueVideoById(args); }
+  }
+
+  function whenReady(fn) { if (playerReady) { fn(); } else { queued.push(fn); } }
+
+  function handle(cmd) {
+    switch (cmd.type) {
+      case 'hello': helloSeen = true; maybeReady(); break;
+      case 'load':
+        if (typeof cmd.loadId !== 'number' || !/^[A-Za-z0-9_-]{11}$/.test(cmd.videoId)) { return; }
+        if (!apiReady) { pendingLoad = cmd; return; }
+        if (player && !playerReady) { queued = []; whenReady(function () { doLoad(cmd); }); return; }
+        doLoad(cmd);
+        break;
+      case 'play': whenReady(function () { player.playVideo(); }); break;
+      case 'pause': whenReady(function () { player.pauseVideo(); }); break;
+      case 'stop': whenReady(function () { player.stopVideo(); }); break;
+      case 'seek':
+        if (typeof cmd.seconds === 'number' && isFinite(cmd.seconds) && cmd.seconds >= 0) { whenReady(function () { player.seekTo(cmd.seconds, true); }); }
+        break;
+      case 'rate':
+        if (typeof cmd.rate === 'number' && cmd.rate >= 0.9 && cmd.rate <= 1.1) { whenReady(function () { player.setPlaybackRate(cmd.rate); }); }
+        break;
+      default: break;
+    }
+  }
+
+  window.addEventListener('message', function (event) {
+    if (event.source !== window.parent || event.origin !== location.origin) { return; }
+    var d = event.data;
+    if (d && typeof d === 'object' && d.ns === NS && d.v === 1 && typeof d.type === 'string') { handle(d); }
+  }, false);
+
+  setInterval(function () { if (player && playerReady && loadId !== null) { report('pos'); } }, 100);
+
+  window.onYouTubeIframeAPIReady = function () {
+    apiReady = true;
+    maybeReady();
+    if (pendingLoad) { var cmd = pendingLoad; pendingLoad = null; doLoad(cmd); }
+  };
+
+  var tag = document.createElement('script');
+  tag.src = 'https://www.youtube.com/iframe_api';
+  tag.async = true;
+  tag.onerror = function () { apiFailed = true; maybeReady(); };
+  document.head.appendChild(tag);
+})();
+</script>
+</body>
+</html>
