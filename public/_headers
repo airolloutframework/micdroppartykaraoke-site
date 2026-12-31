@@ -25,10 +25,10 @@
   X-Robots-Tag: noindex
 /captions/*
   X-Robots-Tag: noindex
-# Hidden test page, published from the app repo by scripts/publish-lab.mjs. Not listed anywhere.
-/sing-lab/*
+# Sing Long Distance, published from the app repo by scripts/publish-lab.mjs. Not in search while it is a Beta.
+/remote/*
   X-Robots-Tag: noindex, nofollow
-/sing-lab/assets/*
+/remote/assets/*
   Cache-Control: public, max-age=31536000, immutable
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8

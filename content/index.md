@@ -23,7 +23,7 @@ Yes. The free version includes the full songbook, the Up Next queue, Roulette, d
 Three cartoon judges in the browser version, Max Static, Rosie Bloom and DJ Boom, who listen through your microphone and give 1 to 5 stars after your song. They are just for fun, your voice is never recorded or sent anywhere, and your first judged song is free. After that they are part of Pro Host.
 
 ### Do I need a karaoke machine or special microphones?
-No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and leaves your mics alone, so there’s no delay. Only the optional AI Judges game listens, through your computer’s or phone’s own microphone.
+No. A TV and a computer, phone or tablet are enough: people can sing along without a mic. If you own wireless microphones, plug them into their own speaker or mixer. MicDrop Party Karaoke plays the backing track and leaves your mics alone, so there’s no delay. Only two optional extras listen, through your computer’s or phone’s own microphone: the AI Judges game, and Sing Long Distance (Beta), which sends your voice live to friends in other homes.
 
 ### Will there be ads?
 Karaoke videos play through YouTube’s official player, so YouTube may show ads to people who don’t have YouTube Premium. MicDrop Party Karaoke never hides, covers or skips YouTube’s ads or controls.

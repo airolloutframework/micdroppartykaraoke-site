@@ -37,3 +37,6 @@
 # Web guest join page (published from the app repo by scripts/publish-join.mjs)
 /join     /join-app/join.html  200
 /join/*   /join-app/join.html  200
+# Sing Long Distance lived here while it was a hidden test page. The part after the # stays with the link.
+/sing-lab     /remote/   301!
+/sing-lab/*   /remote/:splat   301!

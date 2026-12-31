@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy | MicDrop Party Karaoke
 url: https://micdroppartykaraoke.com/privacy
-updated: 2026-12-30
+updated: 2026-12-31
 publisher: Blair Apps
 ---
 
@@ -51,6 +51,22 @@ The host's phone sends everyone in the room the Up Next list (singer nicknames a
 
 The host can remove a guest or lock a room at any time. The host can also mute taunts or turn Chaos mode off at any time. Sounds play only on the host's device.
 
+### Sing Long Distance (Beta)
+
+**Sing Long Distance**, at micdroppartykaraoke.com/remote, lets up to eight friends in different homes sing together in their browsers. It is not in the phone app. No account is needed to join.
+
+**Your voice:** when it is your turn to sing, your browser asks to use your microphone. Your voice goes live, encrypted, straight from your browser to the browsers of the other people in your party. It does not pass through our servers, and we **never record, store or hear it**. The microphone is on only for the sound check and your own song, and turns off when your turn ends. The page does not record, but we can't stop someone in your party from recording what they hear, so sing with people you know.
+
+**IP addresses:** to connect directly, the browsers in a party tell each other their network addresses. This means **the other people in your party may be able to see your IP address**, which can show roughly where you are and which internet company you use. To help the browsers find each other, public connection servers run by **Cloudflare** and **Google** receive your IP address. They don't receive your voice.
+
+**What the party shares:** the nicknames people type, the song list, whose turn it is, the position in the song, star votes, emoji reactions, whether each person is connected and can use a microphone, and random IDs and keys that prove messages are genuine. These travel live through **Supabase**, as in a Party Room, and we do not store them. The host's browser counts the star votes. The screen shows only the average, but a vote is not technically anonymous inside the party.
+
+**The 4-digit code:** typing a code sends your nickname to the party using that code, and the host chooses whether to let you in. Someone else who enters the same code could see that nickname. They can't see the party's private invite.
+
+**What stays in your browser:** your nickname, your microphone and sound settings, and random keys that bring you back to your place after a reload. The host's browser also keeps the party itself, including nicknames and songs, so it can return for up to 8 hours. Ending the party removes the saved party. Clear your browser's site data to remove the rest.
+
+**Other services:** the videos and the song search work as described in section 3. When you start a party, the page asks **RevenueCat** whether you have Pro Host, as described in section 5. The page is served by **Netlify**, which receives your IP address to deliver it and to tell the page the time, so everyone's videos stay in step.
+
 ## 5. Purchases
 
 **In the phone app:** the optional one-time **Pro Host** upgrade is processed by the Apple App Store or Google Play, with **RevenueCat** used to check whether Pro Host is unlocked. The app contacts RevenueCat when it opens, even if you have not bought anything. RevenueCat receives a random ID it creates for the app, your purchase history for this app, your IP address (which it uses to work out your country), and basic app and device details, as described in the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy). We never receive or store your payment card or billing details.
@@ -59,13 +75,13 @@ The host can remove a guest or lock a room at any time. The host can also mute t
 
 ## 6. Device Permissions
 
-- **Microphone:** The phone app never asks for it. In the browser version, only the **AI Judges** game uses it, and your browser asks you first. The page listens only while you sing, and works out loudness, clear notes and energy on your own device, right there in the page. Your voice is **never recorded, saved or sent** to us or anyone else, and no AI service hears it. The microphone switches off when the song ends, when you leave the page, and when you close the game. The judges’ comments are recordings we made in advance with computer voices. You can take the permission back at any time in your browser’s settings.
+- **Microphone:** The phone app never asks for it. In a browser, two features use it, and your browser asks you first: the **AI Judges** game and **Sing Long Distance**. In the **AI Judges** game, the page listens only while you sing, and works out loudness, clear notes and energy on your own device, right there in the page. Your voice is **never recorded, saved or sent** to us or anyone else, and no AI service hears it. The microphone switches off when the song ends, when you leave the page, and when you close the game. The judges’ comments are recordings we made in advance with computer voices. In **Sing Long Distance**, your voice is sent live to the other people in your party and is never recorded by us (see section 4). You can take the permission back at any time in your browser’s settings.
 - **Camera:** Not used. MicDrop Party Karaoke does not ask for camera access. Guests scan a Party Room QR code with their phone's own camera app, which opens the join page.
-- **Network access:** Used to play YouTube videos and guide videos, search karaoke tracks, check Pro Host, and run Party Rooms.
+- **Network access:** Used to play YouTube videos and guide videos, search karaoke tracks, check Pro Host, and run Party Rooms and Sing Long Distance.
 
 ## 7. Children's Privacy
 
-MicDrop Party Karaoke does not knowingly collect personal information from children under 13. Singer nicknames are saved only on the host's device; in a Party Room, guest nicknames are also relayed live to the others in that room, as described above, and are not stored by us.
+MicDrop Party Karaoke does not knowingly collect personal information from children under 13. Singer nicknames are saved only on the host's device; in a Party Room or Sing Long Distance party, guest nicknames are also relayed live to the others there, as described above, and are not stored by us.
 
 ## 8. Launch Email List (Website)
 
@@ -75,7 +91,7 @@ If you join the launch list on micdroppartykaraoke.com, we collect your email ad
 
 ## 9. Website Analytics
 
-On the **micdroppartykaraoke.com marketing pages only**, we use **Google Analytics 4** and **Microsoft Clarity** to learn which pages help people and where the site is confusing. They are **not** used in the MicDrop Party Karaoke app, on the Party Room join page (micdroppartykaraoke.com/join), on /play, or in the video player page the app uses.
+On the **micdroppartykaraoke.com marketing pages only**, we use **Google Analytics 4** and **Microsoft Clarity** to learn which pages help people and where the site is confusing. They are **not** used in the MicDrop Party Karaoke app, on the Party Room join page (micdroppartykaraoke.com/join), on /play, on /remote, or in the video player page the app uses.
 
 **What they collect:** the pages you visit and how you got here, your device type, browser and screen size, your approximate location (country and city, worked out from your IP address; Google Analytics does not log or store IP addresses), and how you interact with the page, such as clicks, scrolling and taps on the signup form or app store buttons. Microsoft Clarity also records session replays of how a page was used; it masks text you type and sensitive content, so your email address is never captured. They set first-party cookies (such as `_ga`, `_clck` and `_clsk`) to recognize repeat visits. We do not send your name or email address to either service.
 

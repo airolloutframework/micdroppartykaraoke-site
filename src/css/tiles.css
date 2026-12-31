@@ -1,4 +1,4 @@
-/* MicDrop Party Karaoke: the four ways to play (Sing a Song, Roulette, Showdown, AI Judges) on the browser
+/* MicDrop Party Karaoke: the ways to play (Sing a Song, Roulette, Showdown, AI Judges, Sing Long Distance) on the browser
    version's first screen, the website's home page and the Games screen.
    The website build reads its copy at src/css/tiles.css: scripts/publish-play.mjs keeps the two the same. */
 .game-tiles {
@@ -324,6 +324,98 @@
   }
 }
 
+/* Sing Long Distance: a wide card under the four. Lit windows joined by a string of lights. */
+.game-tiles .t-wide {
+  grid-column: 1 / -1;
+  animation-delay: 240ms;
+}
+.t-remote {
+  --a: #0f766e;
+  --b: #1e3a8a;
+  --c: #581c87;
+  --glow: #5eead4;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 1.1rem;
+  min-height: 6.4rem;
+  padding: 0.75rem 2.6rem 0.75rem 0.9rem;
+  text-align: left;
+}
+.t-wide .t-remote::after {
+  animation-delay: 1.4s;
+}
+.t-remote .t-art {
+  display: flex;
+  align-items: center;
+  width: auto;
+  height: 3.2em;
+  margin-left: 0.4rem;
+  font-size: 0.8rem;
+}
+.t-remote .t-art i {
+  position: relative;
+  width: 1.75em;
+  height: 1.9em;
+  margin-top: 0.7em;
+  border-radius: 0.15em;
+  background: linear-gradient(#0b1226, #0b1226) 50% 0 / 0.14em 100% no-repeat, linear-gradient(#0b1226, #0b1226) 0 50% / 100% 0.14em no-repeat, var(--w);
+  border: 0.3em solid #0b1226;
+  box-shadow: 0 0 1em var(--w);
+}
+.t-remote .t-art i::before {
+  content: '';
+  position: absolute;
+  left: -0.55em;
+  bottom: calc(100% + 0.25em);
+  border: 1.4em solid transparent;
+  border-top: 0;
+  border-bottom: 0.95em solid #0b1226;
+}
+.t-remote .t-art i:nth-of-type(2) {
+  transform: translateY(-0.3em);
+}
+.t-remote .t-art s {
+  width: 1em;
+  height: 0.7em;
+  border-bottom: 0.18em dotted #ffd476;
+  border-radius: 0 0 50% 50%;
+  animation: tile-twinkle 1.6s ease-in-out infinite;
+}
+.t-remote .t-art s:last-of-type {
+  animation-delay: -0.8s;
+}
+@keyframes tile-twinkle {
+  50% {
+    opacity: 0.35;
+  }
+}
+.t-words {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.t-remote .t-words b {
+  /* Clear of the ribbon: on a phone the name takes two lines. */
+  padding-right: 2.6rem;
+  font-size: clamp(1.5rem, 6.6vw, 2.4rem);
+}
+.t-ribbon {
+  position: absolute;
+  z-index: 1;
+  top: 1.05rem;
+  right: -2.3rem;
+  width: 8.4rem;
+  padding: 0.22rem 0;
+  transform: rotate(45deg);
+  background: #ffd476;
+  color: #231703;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.45);
+  text-align: center;
+  font: 800 0.78rem/1.2 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .gtile:focus-visible {
   outline: 4px solid #fff;
   outline-offset: 3px;
@@ -402,6 +494,11 @@
   .gtile .t-art {
     font-size: 0.72rem;
   }
+  .gtile.t-remote {
+    min-height: 5.4rem;
+    padding: 0.6rem 2.6rem 0.6rem 0.9rem;
+    gap: 1rem;
+  }
 }
 /* Laptops, TVs and phones on their side: all four in one row. */
 @media (min-width: 900px), (min-width: 640px) and (max-height: 480px) {
@@ -426,6 +523,22 @@
   }
   .t-art {
     font-size: clamp(1.1rem, 2.7svh, 1.75rem);
+  }
+  .t-remote {
+    min-height: 7rem;
+    padding: 0.9rem 6rem 0.9rem 1.8rem;
+    gap: 1.6rem;
+  }
+  .t-remote .t-art {
+    font-size: 1.35rem;
+  }
+  .t-remote .t-words b {
+    padding-right: 0;
+    font-size: clamp(2rem, 2.9vw, 3rem);
+  }
+  .t-remote .t-go {
+    margin-left: auto;
+    flex: none;
   }
 }
 @media (max-height: 480px) {
